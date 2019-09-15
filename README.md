@@ -31,6 +31,8 @@
     - [Podcasts](#podcasts)
 - [Processes](#processes)
 - [Videos](#videos)
+    - [YouTube](#youtube)
+    - [Vimeo](#vimeo)
 - [Mock problems](#mock-problems)
 - [Tips and tricks](#tips-and-tricks)
 - [How to build a product](#how-to-build-a-product)
@@ -433,16 +435,21 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 # Videos
 
+## YouTube
+
+1. [Product Strategy is About Saying No - Des Traynor - Business of Software](https://bit.ly/2k4FhPD)
+2. [Amazon&#39;s 14 Leadership Principles via Jeff Bezos](https://bit.ly/2z2wY8j)
+3. [Building Badass Users by Kathy Sierra at Mind the Product 2014](https://bit.ly/2ScnZ1Z)
+4. [Scaling Agile @ Spotify with Henrik Kniberg](https://bit.ly/2kzppVv)
+5. [How to Crack the Product Manager Interview by Gayle McDowell](https://bit.ly/2kkHAyl)
+6. [How to Build New Products by Google Product Manager](https://bit.ly/2lDNYRo)
+7. [Microsoft PM: Jenny Lee&#39;s Take on &quot;How to Get Started on a Side Project&quot; | The PM Guy](https://bit.ly/2lHziR8)
+
+## Vimeo
+
 1. [10x Not 10%: Product management by orders of magnitude by Ken Norton](https://bit.ly/29kEuly)
-2. [Product Strategy is About Saying No - Des Traynor - Business of Software](https://bit.ly/2k4FhPD)
-3. [Amazon&#39;s 14 Leadership Principles via Jeff Bezos](https://bit.ly/2z2wY8j)
-4. [Rapid Prototyping &amp; Product Management by Tom Chi](https://bit.ly/2lCf5fn)
-5. [Marty Cagan](https://bit.ly/2kyrZLA)
-6. [Building Badass Users by Kathy Sierra at Mind the Product 2014](https://bit.ly/2ScnZ1Z)
-7. [Scaling Agile @ Spotify with Henrik Kniberg](https://bit.ly/2kzppVv)
-8. [How to Crack the Product Manager Interview by Gayle McDowell](https://bit.ly/2kkHAyl)
-9. [How to Build New Products by Google Product Manager](https://bit.ly/2lDNYRo)
-10. [Microsoft PM: Jenny Lee&#39;s Take on &quot;How to Get Started on a Side Project&quot; | The PM Guy](https://bit.ly/2lHziR8)
+2. [Rapid Prototyping &amp; Product Management by Tom Chi](https://bit.ly/2lCf5fn)
+3. [Marty Cagan](https://bit.ly/2kyrZLA)
 
 # Mock problems
 
