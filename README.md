@@ -1,4 +1,5 @@
 # Table of contents:
+- [About](#about)
 - [Resume guide](#resume-guide)
 - [Interview approach](#interview-approach)
 - [Interview questions](#interview-questions)
@@ -39,11 +40,17 @@
     - [Dev cycles](#dev-cycles)
     - [Pivot or iterate](#pivot-or-iterate)
 - [The Kano model](#the-kano-model)
+- [Product market fit](#product-market-fit)
 <a name="headers"/>
+
+# About
+
+This project is an effort to collate and publish all the knowledge, tools and resources which can help you grow in the field of Product Management.  
+Curated and managed by ownerof this repository. If you wish to add something to this list write to me [@Floydimus](mailto:hello@prismo.net)
 
 # Resume guide
 
-1. Product Manager Resume - Sample and Complete Guide: [https://bit.ly/2kKJ9FU](https://bit.ly/2kKJ9FU)
+1. [Product Manager Resume - Sample and Complete Guide](https://bit.ly/2kKJ9FU)
 
 # Interview approach
 
@@ -58,9 +65,9 @@
 
 ## My top picks
 
-Cole Mercer: [https://www.colemercer.com/pmquestions](https://www.colemercer.com/pmquestions)  
-Product Management Exercises: [https://productmanagementexercises.com](https://productmanagementexercises.com)  
-Product Management Interview: [https://thepminterview.com](https://thepminterview.com)
+[Cole Mercer](https://www.colemercer.com/pmquestions)  
+[Product Management Exercises](https://productmanagementexercises.com)  
+[Product Management Interview](https://thepminterview.com)
 
 ## Type of questions
 
@@ -280,9 +287,9 @@ The PMs talk data but inherently there are biases that sneak in and it takes yea
 # KPIs and Metrics
 
 1. Which metric to use and what data to capture, solely depends upon to goal to be accomplished
-2. RICE [Reach-Impact-Confidence-Effort]: Simple prioritization for product managers: [https://bit.ly/2QJn3CA](https://bit.ly/2QJn3CA)
-3. Top 10 Metrics Every Product Manager Should Know &amp; Track: [https://bit.ly/2lte5uo](https://bit.ly/2lte5uo)
-4. 15 Key Product Management Metrics and KPIs: [https://bit.ly/2jZJG6w](https://bit.ly/2jZJG6w)
+2. [RICE (Reach-Impact-Confidence-Effort): Simple prioritization for product managers](https://bit.ly/2QJn3CA)
+3. [Top 10 Metrics Every Product Manager Should Know &amp; Track](https://bit.ly/2lte5uo)
+4. [15 Key Product Management Metrics and KPIs](https://bit.ly/2jZJG6w)
 5. How do you monitor performance and success?
 
 A professional product manager will have a strong set of key performance indicators (KPIs) that they will monitor in order to understand their position, growth, progress and success. There are four key categories to listen for, including business metrics, product usage metrics, product development metrics, and product quality metrics. Listen for a solid selection of the following KPIs:
@@ -308,25 +315,25 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 # Tools and resources
 
-1. 311 Free Resources for Product Management: [https://bit.ly/2kzD7aS](https://bit.ly/2kzD7aS)
-2. 75+ Resources for Product Managers: [https://bit.ly/2lJ9q7q](https://bit.ly/2lJ9q7q)
-3. How to Build an App as a Non-Technical Person: [https://bit.ly/2lJqpqf](https://bit.ly/2lJqpqf)
-4. &quot;Open Product Management&quot;, a massive resource centre by Product Hired: [https://bit.ly/2VTCF83](https://bit.ly/2VTCF83)
-5. Open Source PM Tools: [https://bit.ly/2k86dy4](https://bit.ly/2k86dy4)
-6. Best Product Management Resources: [https://bit.ly/2lHDikC](https://bit.ly/2lHDikC)
-7. Little Big Details: [https://bit.ly/2lCNxXy](https://bit.ly/2lCNxXy)
-8. 634 Free Resources for Getting Work Done: [https://bit.ly/2lJcMY4](https://bit.ly/2lJcMY4)
-9. StartupTools: [https://bit.ly/2k9Mz4Q](https://bit.ly/2k9Mz4Q)
-10. Mock Plus: [https://bit.ly/2vyBVUN](https://bit.ly/2vyBVUN)
-11. Balsamiq: [https://bit.ly/1F4F67O](https://bit.ly/1F4F67O)
-12. io: [https://bit.ly/1FfYCeL](https://bit.ly/1FfYCeL)
-13. io: [https://bit.ly/1y5AEEO](https://bit.ly/1y5AEEO)
-14. Free UX resources: [https://bit.ly/2lJvoXZ](https://bit.ly/2lJvoXZ)
-15. Product Management HQ: [https://bit.ly/2m62kub](https://bit.ly/2m62kub)
-16. The Product Management Toolkit: [https://bit.ly/2Nw1e4B](https://bit.ly/2Nw1e4B)
-17. Dark UX patterns: [https://bit.ly/2Fvsxt2](https://bit.ly/2Fvsxt2)
-18. User On-boarding Teardown: [https://bit.ly/1tOARs5](https://bit.ly/1tOARs5)
-19. InVision: [https://bit.ly/1WSvDtn](https://bit.ly/1WSvDtn)
+1. [311 Free Resources for Product Management](https://bit.ly/2kzD7aS)
+2. [75+ Resources for Product Managers](https://bit.ly/2lJ9q7q)
+3. [How to Build an App as a Non-Technical Person](https://bit.ly/2lJqpqf)
+4. [&quot;Open Product Management&quot;, a massive resource centre by Product Hired](https://bit.ly/2VTCF83)
+5. [Open Source PM Tools](https://bit.ly/2k86dy4)
+6. [Best Product Management Resources](https://bit.ly/2lHDikC)
+7. [Little Big Details](https://bit.ly/2lCNxXy)
+8. [634 Free Resources for Getting Work Done](https://bit.ly/2lJcMY4)
+9. [StartupTools](https://bit.ly/2k9Mz4Q)
+10. [Mock Plus](https://bit.ly/2vyBVUN)
+11. [Balsamiq](https://bit.ly/1F4F67O)
+12. [Proto.io](https://bit.ly/1FfYCeL)
+13. [Zeplin.io](https://bit.ly/1y5AEEO)
+14. [Free UX resources](https://bit.ly/2lJvoXZ)
+15. [Product Management HQ](https://bit.ly/2m62kub)
+16. [The Product Management Toolkit](https://bit.ly/2Nw1e4B)
+17. [Dark UX patterns](https://bit.ly/2Fvsxt2)
+18. [User On-boarding Teardown](https://bit.ly/1tOARs5)
+19. [InVision](https://bit.ly/1WSvDtn)
 
 # Communities, Blogs, Newsletters and Podcasts
 
@@ -334,78 +341,78 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 ### Websites
 
-1. Product Coalition: [https://bit.ly/2kLSzRn](https://bit.ly/2kLSzRn)
-2. Product Hunt: [https://bit.ly/1KpGTc5](https://bit.ly/1KpGTc5)
-3. Product Manager HQ: [https://bit.ly/2m62kub](https://bit.ly/2m62kub)
-4. Products that count: [https://bit.ly/2tcSVk8](https://bit.ly/2tcSVk8)
-5. Roadmap: [https://bit.ly/2gXYzmR](https://bit.ly/2gXYzmR)
-6. Zip board: [https://bit.ly/2mieKPP](https://bit.ly/2mieKPP)
+1. [Product Coalition](https://bit.ly/2kLSzRn)
+2. [Product Hunt](https://bit.ly/1KpGTc5)
+3. [Product Manager HQ](https://bit.ly/2m62kub)
+4. [Products that count](https://bit.ly/2tcSVk8)
+5. [Roadmap](https://bit.ly/2gXYzmR)
+6. [Zip board](https://bit.ly/2mieKPP)
 
 ### Facebook
 
-1. B2B Marketers &amp; Founders: [https://bit.ly/2eA487u](https://bit.ly/2eA487u)
-2. HH Product Management: [https://bit.ly/2m9aQZc](https://bit.ly/2m9aQZc)
-3. Product Managers Community: [https://bit.ly/2kKLfpg](https://bit.ly/2kKLfpg)
-4. Software and Web Product Managers: [https://bit.ly/2midhch](https://bit.ly/2midhch)
-5. The Product Group: [https://bit.ly/2m9aS3g](https://bit.ly/2m9aS3g)
+1. [B2B Marketers &amp; Founders](https://bit.ly/2eA487u)
+2. [HH Product Management](https://bit.ly/2m9aQZc)
+3. [Product Managers Community](https://bit.ly/2kKLfpg)
+4. [Software and Web Product Managers](https://bit.ly/2midhch)
+5. [The Product Group](https://bit.ly/2m9aS3g)
 
 ### LinkedIn
 
-1. Creative Product Manager: [https://bit.ly/2kK4VcQ](https://bit.ly/2kK4VcQ)
-2. Mobile Product Management: [https://bit.ly/2kgVr8F](https://bit.ly/2kgVr8F)
-3. Product Management Executives: [https://bit.ly/2lMcK1P](https://bit.ly/2lMcK1P)
-4. Product Manager Jobs: [https://bit.ly/2kzVywq](https://bit.ly/2kzVywq)
-5. Product Managers Community: [https://bit.ly/2mhjOnq](https://bit.ly/2mhjOnq)
-6. Silicon Valley Product Management: [https://bit.ly/2lTOpag](https://bit.ly/2lTOpag)
-7. The Accidental Product Manager: [https://bit.ly/2lQiwzD](https://bit.ly/2lQiwzD)
+1. [Creative Product Manager](https://bit.ly/2kK4VcQ)
+2. [Mobile Product Management](https://bit.ly/2kgVr8F)
+3. [Product Management Executives](https://bit.ly/2lMcK1P)
+4. [Product Manager Jobs](https://bit.ly/2kzVywq)
+5. [Product Managers Community](https://bit.ly/2mhjOnq)
+6. [Silicon Valley Product Management](https://bit.ly/2lTOpag)
+7. [The Accidental Product Manager](https://bit.ly/2lQiwzD)
 
 ### Medium
 
-1. Product Management Insider: [https://bit.ly/2lMc9gB](https://bit.ly/2lMc9gB)
+1. [Product Management Insider](https://bit.ly/2lMc9gB)
 
 ### Quora
 
-1. Product Management: [https://bit.ly/2kgqUrx](https://bit.ly/2kgqUrx)
-2. Product Managers: [https://bit.ly/2mcBfW4](https://bit.ly/2mcBfW4)
+1. [Product Management](https://bit.ly/2kgqUrx)
+2. [Product Managers](https://bit.ly/2mcBfW4)
 
 ### Reddit
 
-1. r/ProductManagement: [https://bit.ly/2kLSFsa](https://bit.ly/2kLSFsa)
+1. [r/ProductManagement](https://bit.ly/2kLSFsa)
 
 ### Slack
 
-1. Mind the Product: [https://bit.ly/2mieWOX](https://bit.ly/2mieWOX)
-2. Product Coalition: [https://bit.ly/2kLSzRn](https://bit.ly/2kLSzRn)
-3. Product Plan: [https://bit.ly/2kJnLRn](https://bit.ly/2kJnLRn)
-4. Product School: [https://bit.ly/2mcACfa](https://bit.ly/2mcACfa)
-5. Start-up Study Group: [https://bit.ly/2km5RnG](https://bit.ly/2km5RnG)
+1. [Mind the Product](https://bit.ly/2mieWOX)
+2. [Product Coalition](https://bit.ly/2kLSzRn)
+3. [Product Plan](https://bit.ly/2kJnLRn)
+4. [Product School](https://bit.ly/2mcACfa)
+5. [Start-up Study Group](https://bit.ly/2km5RnG)
 
 ### Telegram
 
-1. Product Management: [https://bit.ly/2m9c5rk](https://bit.ly/2m9c5rk)
+1. [Product Management](https://bit.ly/2m9c5rk)
 
 ## Blogs and Newsletters
 
-1. Elezea: [https://bit.ly/2mfS2Yr](https://bit.ly/2mfS2Yr)
-2. Growth Hackers: [https://bit.ly/1w9wPae](https://bit.ly/1w9wPae)
-3. Hackernoon: [https://bit.ly/2ndklFe](https://bit.ly/2ndklFe)
-4. Lewis C. Lin: [https://bit.ly/2lTYOCO](https://bit.ly/2lTYOCO)
-5. Mind the Product: [https://bit.ly/2PlxGGn](https://bit.ly/2PlxGGn)
-6. Product Innovation Educators: [https://bit.ly/2lONyYy](https://bit.ly/2lONyYy)
-7. Women in Product: [https://bit.ly/2lQcH54](https://bit.ly/2lQcH54)
+1. [Elezea](https://bit.ly/2mfS2Yr)
+2. [Growth Hackers](https://bit.ly/1w9wPae)
+3. [Hackernoon](https://bit.ly/2ndklFe)
+4. [Lewis C. Lin](https://bit.ly/2lTYOCO)
+5. [Mind the Product](https://bit.ly/2PlxGGn)
+6. [Product Innovation Educators](https://bit.ly/2lONyYy)
+7. [Women in Product](https://bit.ly/2lQcH54)
 
 ## Podcasts
 
-1. Andreessen Horowitz: [https://bit.ly/2jrHukp](https://bit.ly/2jrHukp)
-2. Gimlet Media: [https://bit.ly/2kf26jG](https://bit.ly/2kf26jG)
-3. Inside Intercom Podcast: [https://bit.ly/2kLSSeW](https://bit.ly/2kLSSeW)
-4. Master of Scale: [https://bit.ly/2qCmDgP](https://bit.ly/2qCmDgP)
-5. Product Hunt Radio: [https://bit.ly/2kB6eLh](https://bit.ly/2kB6eLh)
-6. Product Innovation Educators: [https://bit.ly/2kzyWfz](https://bit.ly/2kzyWfz)
-7. Product People: [https://bit.ly/2kKMAwi](https://bit.ly/2kKMAwi)
-8. Rocket Ship: [https://bit.ly/29bwync](https://bit.ly/29bwync)
-9. The Distance: [https://bit.ly/1idaYO2](https://bit.ly/1idaYO2)
-10. This Week in Start-ups: [https://bit.ly/2kK71cI](https://bit.ly/2kK71cI)
+1. [Andreessen Horowitz](https://bit.ly/2jrHukp)
+2. [Gimlet Media](https://bit.ly/2kf26jG)
+3. [Inside Intercom Podcast](https://bit.ly/2kLSSeW)
+4. [Master of Scale](https://bit.ly/2qCmDgP)
+5. [Product Hunt Radio](https://bit.ly/2kB6eLh)
+6. [Product Innovation Educators](https://bit.ly/2kzyWfz)
+7. [Product People](https://bit.ly/2kKMAwi)
+8. [Rocket Ship](https://bit.ly/29bwync)
+9. [The Distance](https://bit.ly/1idaYO2)
+10. [This Week in Start-ups](https://bit.ly/2kK71cI)
 
 # Processes
 
@@ -426,28 +433,28 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 # Videos
 
-1. 10x Not 10%: Product management by orders of magnitude by Ken Norton: [https://bit.ly/29kEuly](https://bit.ly/29kEuly)
-2. Product Strategy is About Saying No - Des Traynor - Business of Software: [https://bit.ly/2k4FhPD](https://bit.ly/2k4FhPD)
-3. Amazon&#39;s 14 Leadership Principles via Jeff Bezos: [https://bit.ly/2z2wY8j](https://bit.ly/2z2wY8j)
-4. Rapid Prototyping &amp; Product Management by Tom Chi: [https://bit.ly/2lCf5fn](https://bit.ly/2lCf5fn)
-5. Marty Cagan: [https://bit.ly/2kyrZLA](https://bit.ly/2kyrZLA)
-6. Building Badass Users by Kathy Sierra at Mind the Product 2014: [https://bit.ly/2ScnZ1Z](https://bit.ly/2ScnZ1Z)
-7. Scaling Agile @ Spotify with Henrik Kniberg: [https://bit.ly/2kzppVv](https://bit.ly/2kzppVv)
-8. How to Crack the Product Manager Interview by Gayle McDowell: [https://bit.ly/2kkHAyl](https://bit.ly/2kkHAyl)
-9. How to Build New Products by Google Product Manager: [https://bit.ly/2lDNYRo](https://bit.ly/2lDNYRo)
-10. Microsoft PM: Jenny Lee&#39;s Take on &quot;How to Get Started on a Side Project&quot; | The PM Guy: [https://bit.ly/2lHziR8](https://bit.ly/2lHziR8)
+1. [10x Not 10%: Product management by orders of magnitude by Ken Norton](https://bit.ly/29kEuly)
+2. [Product Strategy is About Saying No - Des Traynor - Business of Software](https://bit.ly/2k4FhPD)
+3. [Amazon&#39;s 14 Leadership Principles via Jeff Bezos](https://bit.ly/2z2wY8j)
+4. [Rapid Prototyping &amp; Product Management by Tom Chi](https://bit.ly/2lCf5fn)
+5. [Marty Cagan](https://bit.ly/2kyrZLA)
+6. [Building Badass Users by Kathy Sierra at Mind the Product 2014](https://bit.ly/2ScnZ1Z)
+7. [Scaling Agile @ Spotify with Henrik Kniberg](https://bit.ly/2kzppVv)
+8. [How to Crack the Product Manager Interview by Gayle McDowell](https://bit.ly/2kkHAyl)
+9. [How to Build New Products by Google Product Manager](https://bit.ly/2lDNYRo)
+10. [Microsoft PM: Jenny Lee&#39;s Take on &quot;How to Get Started on a Side Project&quot; | The PM Guy](https://bit.ly/2lHziR8)
 
 # Mock problems
 
-1. Improve restaurants search: [https://bit.ly/2knkffs](https://bit.ly/2knkffs)
-2. You have a choice between selling a new oven or an oven mitt. Which one do you choose and why?: [https://bit.ly/2NF3R6i](https://bit.ly/2NF3R6i)
-3. How do you know when to cut corners to get a product out the door?: [https://bit.ly/32lkHez](https://bit.ly/32lkHez)
-4. How do you know a product is well-designed?: [https://bit.ly/2MIPG08](https://bit.ly/2MIPG08)
-5. How to answer the Product Manager Estimation questions: [https://bit.ly/328swUA](https://bit.ly/328swUA)
+1. [Improve restaurants search](https://bit.ly/2knkffs)
+2. [You have a choice between selling a new oven or an oven mitt. Which one do you choose and why?](https://bit.ly/2NF3R6i)
+3. [How do you know when to cut corners to get a product out the door?](https://bit.ly/32lkHez)
+4. [How do you know a product is well-designed?](https://bit.ly/2MIPG08)
+5. [How to answer the Product Manager Estimation questions](https://bit.ly/328swUA)
 
 # Tips and tricks
 
-1. Interview guides: [https://bit.ly/2lCn4tc](https://bit.ly/2lCn4tc)
+1. [Interview guides](https://bit.ly/2lCn4tc)
 2. Feature flags and release trains
 3. Self-service model eliminates hand offs. It is great for scaling but runs on trust. This model enables you to do things yourself. However, other teams support you.
 4. Trust \&gt; Control. You get control indirectly via trust
@@ -532,6 +539,7 @@ You need to build many things because you do not know what will work. So having 
 # The Kano model
 
 <img src="the-kano-model.png" width="500" height="500">
-<br/>
-<br/>
+
+# Product market fit
+
 <img src="product-market-fit.png" width="500" height="350">
