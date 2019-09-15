@@ -531,6 +531,7 @@ You need to build many things because you do not know what will work. So having 
 
 # The Kano model
 
-![The Kano Model](the-kano-model.png)  
-
-![Product Market Fit](product-market-fit.png)
+<img src="the-kano-model.png" width="500" height="500">
+<br/>
+<br/>
+<img src="product-market-fit.png" width="500" height="350">
