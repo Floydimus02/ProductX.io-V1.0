@@ -402,6 +402,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 5. [Mind the Product](https://bit.ly/2PlxGGn)
 6. [Product Innovation Educators](https://bit.ly/2lONyYy)
 7. [Women in Product](https://bit.ly/2lQcH54)
+8. [Introduction to the Product Management Discipline](https://bit.ly/2lQWexy)
 
 ## Podcasts
 
