@@ -32,6 +32,7 @@
     - [Blogs and Newsletters](#blogs-and-newsletters)
     - [Podcasts](#podcasts)
 - [Processes](#processes)
+- [Books](#books)
 - [Videos](#videos)
     - [YouTube](#youtube)
     - [Vimeo](#vimeo)
@@ -459,6 +460,50 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 10. Customer acquisition cost
 11. Average discount
 12. Growth (Revenue, Market Share)
+
+<a href="#top">⮝</a>
+
+# Books
+
+1. 42 Rules of Product Management: Learn the Rules of Product Management from Leading Experts "From" Around the World
+2. Ahead of the Curve: Two Years at Harvard Business School
+3. Algorithms to Live By: The Computer Science of Human Decisions
+4. The Biased Mind: How Evolution Shaped Our Psychology Including Anecdotes and Tips for Making Sound Decisions
+5. Blink: The Power of Thinking Without Thinking
+6. Blitzscaling: The Lightning-Fast Path to Building Massively Valuable Companies
+7. Blue Ocean Strategy: How to Create Uncontested Market Space and Make the Competition Irrelevant
+8. Business Model Generation
+9. Decode and Conquer: Answers to Product Management Interviews
+10. Delivering Happiness: A Path to Profits, Passion, and Purpose
+11. The Design of Everyday Things: Revised and Expanded Edition
+12. Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability
+13. Effective Decision-Making: How to Make Better Decisions Under Uncertainty and Pressure
+14. Experiments with People: Revelations from Social Psychology
+15. Finding Allies, Building Alliances: 8 Elements That Bring--And Keep--People Together
+16. The Five Dysfunctions of a Team: A Leadership Fable
+17. Getting Things Done: The Art of Stress-Free Productivity
+18. The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers
+19. Hooked: A Guide to Building Habit-Forming Technology
+20. How Google Works
+21. INSPIRED: How to Create Tech Products Customers Love
+22. The Invisible Gorilla: And Other Ways Our Intuitions Deceive Us
+23. Making Ideas Happen: Overcoming the Obstacles Between Vision and Reality
+24. Management: Tasks, Responsibilities, Practices
+25. The Mom Test: How to talk to customers & learn if your business is a good idea when everyone is lying to you
+26. Naked Statistics: Stripping the Dread from the Data
+27. The Nature of the Firm: Origins, Evolution, and Development
+28. Originals: How Non-Conformists Move the World
+29. The Power of Habit: Why We Do What We Do in Life and Business
+30. Predictably Irrational: The Hidden Forces That Shape Our Decisions
+31. The Product Book: How to Become a Great Product Manager
+32. Product Leadership: How Top Product Managers Launch Awesome Products and Build Successful Teams
+33. Smart Pricing: How Google, Priceline, and Leading Businesses Use Pricing Innovation for Profitability
+34. Smartcuts: How Hackers, Innovators, and Icons Accelerate Success
+35. Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days
+36. The Subconscious Mind In Business: A Six Hour Day For Executives
+37. Subliminal: How Your Unconscious Mind Rules Your Behavior
+38. Talking to Humans
+39. Traction: A Startup Guide to Getting Customers
 
 <a href="#top">⮝</a>
 
