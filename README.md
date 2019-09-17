@@ -50,7 +50,7 @@
 # About
 
 This project is an effort to collate and publish all the knowledge, tools and resources which can help you grow in the field of Product Management.  
-Curated and managed by ownerof this repository. If you wish to add something to this list write to me [@Floydimus](mailto:hello@prismo.net)
+Curated and managed by owner of this repository. If you wish to add something to this list write to me [![](https://img.shields.io/badge/-%40Floydimus-Black.svg?style=flat)](mailto:hello@prismo.net)
 
 <a href="#top">⮝</a>
 
