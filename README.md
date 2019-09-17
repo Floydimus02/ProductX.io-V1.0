@@ -15,6 +15,8 @@
     - [Miscellaneous questions](#miscellaneous-questions)
     - [Asking questions](#asking-questions)
 - [Some notes of product manager hiring](#some-notes-of-product-manager-hiring)
+- [Courses and Tutorials](#courses-and-tutorials)
+    - [Udemy](#udemy)
 - [KPIs and Metrics](#kpis-and-metrics)
 - [Tools and resources](#tools-and-resources)
 - [Communities, Blogs, Newsletters and Podcasts](#communities,-blogs,-newsletters-and-podcasts)
@@ -50,9 +52,13 @@
 This project is an effort to collate and publish all the knowledge, tools and resources which can help you grow in the field of Product Management.  
 Curated and managed by ownerof this repository. If you wish to add something to this list write to me [@Floydimus](mailto:hello@prismo.net)
 
+<sub><a href="#top">Back to top</a></sub>
+
 # Resume guide
 
 1. [Product Manager Resume - Sample and Complete Guide](https://bit.ly/2kKJ9FU)
+
+<sub><a href="#top">Back to top</a></sub>
 
 # Interview approach
 
@@ -62,6 +68,8 @@ Curated and managed by ownerof this repository. If you wish to add something to 
 4. Prepare as per the job description
 5. Know about the interviewer
 6. Use the product and try to understand the metrics used by the product
+
+<sub><a href="#top">Back to top</a></sub>
 
 # Interview questions
 
@@ -274,6 +282,8 @@ Here are some questions you can ask to learn more about the company and the role
 9. What is the hardest thing about being a product manager here?
 10. How do you on-board new product managers?
 
+<sub><a href="#top">Back to top</a></sub>
+
 # Some notes of product manager hiring
 
 1. Similar industry experience: If you are too rigid on hiring PMs who have done it. Work in past, Beware! She may get to delivery fast but does not give any guarantee that she will fix the unknown product problems of growth, retention and user behaviour etc. for your setup. So, be open for PMs who have done different things and have tried well in solving problems, which they were totally unexposed to in past. PMs job is such that even if you have done the same thing for years, every now and then you will face problems that you have never seen. Remember, most times you want your PMs to be helping build a future that is not seen yet. So ability to solve newer Set of problems with limited context can be better than having all the context in the world (which comes with strong biases as well)
@@ -285,6 +295,16 @@ Here are some questions you can ask to learn more about the company and the role
         b. Diversity gives you coverage.
 
 The PMs talk data but inherently there are biases that sneak in and it takes years for PMs to realise how biased they are while building products. A diverse set of people allow you to build products with more perspectives.
+
+<sub><a href="#top">Back to top</a></sub>
+
+# Courses and tutorials
+
+## Udemy
+
+1. [Become a Product Manager | Learn the Skills & Get the Job - Cole Mercer and Evan Kimbrell](https://bit.ly/2YLNA63)
+
+<sub><a href="#top">Back to top</a></sub>
 
 # KPIs and Metrics
 
@@ -315,6 +335,8 @@ As a follow up, ask them what they did when they found a KPI that was not moving
 
 Product managers should also be using KPIs to plan for growth, perhaps in their NetOps environments or of on-boarding resources to meet more demand. Likewise, if the support and maintenance metrics are reducing, look for an adjustment of engineering resources as an appropriate data-driven management decision.
 
+<sub><a href="#top">Back to top</a></sub>
+
 # Tools and resources
 
 1. [311 Free Resources for Product Management](https://bit.ly/2kzD7aS)
@@ -336,6 +358,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 17. [Dark UX patterns](https://bit.ly/2Fvsxt2)
 18. [User On-boarding Teardown](https://bit.ly/1tOARs5)
 19. [InVision](https://bit.ly/1WSvDtn)
+
+<sub><a href="#top">Back to top</a></sub>
 
 # Communities, Blogs, Newsletters and Podcasts
 
@@ -417,6 +441,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 9. [The Distance](https://bit.ly/1idaYO2)
 10. [This Week in Start-ups](https://bit.ly/2kK71cI)
 
+<sub><a href="#top">Back to top</a></sub>
+
 # Processes
 
 1. The product, target user and product market fit
@@ -433,6 +459,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 10. Customer acquisition cost
 11. Average discount
 12. Growth (Revenue, Market Share)
+
+<sub><a href="#top">Back to top</a></sub>
 
 # Videos
 
@@ -452,6 +480,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 2. [Rapid Prototyping &amp; Product Management by Tom Chi](https://bit.ly/2lCf5fn)
 3. [Marty Cagan](https://bit.ly/2kyrZLA)
 
+<sub><a href="#top">Back to top</a></sub>
+
 # Mock problems
 
 1. [Improve restaurants search](https://bit.ly/2knkffs)
@@ -459,6 +489,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 3. [How do you know when to cut corners to get a product out the door?](https://bit.ly/32lkHez)
 4. [How do you know a product is well-designed?](https://bit.ly/2MIPG08)
 5. [How to answer the Product Manager Estimation questions](https://bit.ly/328swUA)
+
+<sub><a href="#top">Back to top</a></sub>
 
 # Tips and tricks
 
@@ -486,6 +518,8 @@ How do you do that?
         a. Do not make any encountered difficulties the user&#39;s fault.  
         b. Give users faith that you know what it is really like to figure out your product.  
         c. Design all aspects of the product, documentation, marketing, etc., to be in line with user&#39;s experiences.
+
+<sub><a href="#top">Back to top</a></sub>
 
 # How to build a product
 
@@ -544,9 +578,13 @@ You need to build many things because you do not know what will work. So having 
 5. Don&#39;t be fake Steve Jobs; iterate and talk to customers
 6. Ask a specific customer what they want and make it (if it makes sense for your KPI)
 
+<sub><a href="#top">Back to top</a></sub>
+
 # The Kano model
 
 <img src="the-kano-model.png" width="500" height="500">
+
+<sub><a href="#top">Back to top</a></sub>
 
 # Product market fit
 
