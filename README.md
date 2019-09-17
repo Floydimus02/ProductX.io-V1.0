@@ -52,13 +52,13 @@
 This project is an effort to collate and publish all the knowledge, tools and resources which can help you grow in the field of Product Management.  
 Curated and managed by ownerof this repository. If you wish to add something to this list write to me [@Floydimus](mailto:hello@prismo.net)
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # Resume guide
 
 1. [Product Manager Resume - Sample and Complete Guide](https://bit.ly/2kKJ9FU)
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # Interview approach
 
@@ -69,7 +69,7 @@ Curated and managed by ownerof this repository. If you wish to add something to 
 5. Know about the interviewer
 6. Use the product and try to understand the metrics used by the product
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # Interview questions
 
@@ -282,7 +282,7 @@ Here are some questions you can ask to learn more about the company and the role
 9. What is the hardest thing about being a product manager here?
 10. How do you on-board new product managers?
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # Some notes of product manager hiring
 
@@ -296,7 +296,7 @@ Here are some questions you can ask to learn more about the company and the role
 
 The PMs talk data but inherently there are biases that sneak in and it takes years for PMs to realise how biased they are while building products. A diverse set of people allow you to build products with more perspectives.
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # Courses and tutorials
 
@@ -304,7 +304,7 @@ The PMs talk data but inherently there are biases that sneak in and it takes yea
 
 1. [Become a Product Manager | Learn the Skills & Get the Job - Cole Mercer and Evan Kimbrell](https://bit.ly/2YLNA63)
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # KPIs and Metrics
 
@@ -335,7 +335,7 @@ As a follow up, ask them what they did when they found a KPI that was not moving
 
 Product managers should also be using KPIs to plan for growth, perhaps in their NetOps environments or of on-boarding resources to meet more demand. Likewise, if the support and maintenance metrics are reducing, look for an adjustment of engineering resources as an appropriate data-driven management decision.
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # Tools and resources
 
@@ -359,7 +359,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 18. [User On-boarding Teardown](https://bit.ly/1tOARs5)
 19. [InVision](https://bit.ly/1WSvDtn)
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # Communities, Blogs, Newsletters and Podcasts
 
@@ -441,7 +441,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 9. [The Distance](https://bit.ly/1idaYO2)
 10. [This Week in Start-ups](https://bit.ly/2kK71cI)
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # Processes
 
@@ -460,7 +460,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 11. Average discount
 12. Growth (Revenue, Market Share)
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # Videos
 
@@ -480,7 +480,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 2. [Rapid Prototyping &amp; Product Management by Tom Chi](https://bit.ly/2lCf5fn)
 3. [Marty Cagan](https://bit.ly/2kyrZLA)
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # Mock problems
 
@@ -490,7 +490,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 4. [How do you know a product is well-designed?](https://bit.ly/2MIPG08)
 5. [How to answer the Product Manager Estimation questions](https://bit.ly/328swUA)
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # Tips and tricks
 
@@ -519,7 +519,7 @@ How do you do that?
         b. Give users faith that you know what it is really like to figure out your product.  
         c. Design all aspects of the product, documentation, marketing, etc., to be in line with user&#39;s experiences.
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # How to build a product
 
@@ -578,13 +578,13 @@ You need to build many things because you do not know what will work. So having 
 5. Don&#39;t be fake Steve Jobs; iterate and talk to customers
 6. Ask a specific customer what they want and make it (if it makes sense for your KPI)
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # The Kano model
 
 <img src="the-kano-model.png" width="500" height="500">
 
-<sub><a href="#top">Back to top</a></sub>
+<a href="#top">⮝</a>
 
 # Product market fit
 
