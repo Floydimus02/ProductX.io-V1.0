@@ -428,6 +428,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 6. [Product Innovation Educators](https://bit.ly/2lONyYy)
 7. [Women in Product](https://bit.ly/2lQcH54)
 8. [Introduction to the Product Management Discipline](https://bit.ly/2lQWexy)
+9. [Silicon Valley Product Group | Insight blog](https://bit.ly/2lZG19e)
 
 ## Podcasts
 
@@ -465,45 +466,80 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 # Books
 
-1. 42 Rules of Product Management: Learn the Rules of Product Management from Leading Experts "From" Around the World
-2. Ahead of the Curve: Two Years at Harvard Business School
-3. Algorithms to Live By: The Computer Science of Human Decisions
-4. The Biased Mind: How Evolution Shaped Our Psychology Including Anecdotes and Tips for Making Sound Decisions
-5. Blink: The Power of Thinking Without Thinking
-6. Blitzscaling: The Lightning-Fast Path to Building Massively Valuable Companies
-7. Blue Ocean Strategy: How to Create Uncontested Market Space and Make the Competition Irrelevant
-8. Business Model Generation
-9. Decode and Conquer: Answers to Product Management Interviews
-10. Delivering Happiness: A Path to Profits, Passion, and Purpose
-11. The Design of Everyday Things: Revised and Expanded Edition
-12. Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability
-13. Effective Decision-Making: How to Make Better Decisions Under Uncertainty and Pressure
-14. Experiments with People: Revelations from Social Psychology
-15. Finding Allies, Building Alliances: 8 Elements That Bring--And Keep--People Together
-16. The Five Dysfunctions of a Team: A Leadership Fable
-17. Getting Things Done: The Art of Stress-Free Productivity
-18. The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers
-19. Hooked: A Guide to Building Habit-Forming Technology
-20. How Google Works
-21. INSPIRED: How to Create Tech Products Customers Love
-22. The Invisible Gorilla: And Other Ways Our Intuitions Deceive Us
-23. Making Ideas Happen: Overcoming the Obstacles Between Vision and Reality
-24. Management: Tasks, Responsibilities, Practices
-25. The Mom Test: How to talk to customers & learn if your business is a good idea when everyone is lying to you
-26. Naked Statistics: Stripping the Dread from the Data
-27. The Nature of the Firm: Origins, Evolution, and Development
-28. Originals: How Non-Conformists Move the World
-29. The Power of Habit: Why We Do What We Do in Life and Business
-30. Predictably Irrational: The Hidden Forces That Shape Our Decisions
-31. The Product Book: How to Become a Great Product Manager
-32. Product Leadership: How Top Product Managers Launch Awesome Products and Build Successful Teams
-33. Smart Pricing: How Google, Priceline, and Leading Businesses Use Pricing Innovation for Profitability
-34. Smartcuts: How Hackers, Innovators, and Icons Accelerate Success
-35. Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days
-36. The Subconscious Mind In Business: A Six Hour Day For Executives
-37. Subliminal: How Your Unconscious Mind Rules Your Behavior
-38. Talking to Humans
-39. Traction: A Startup Guide to Getting Customers
+1.	42 Rules of Product Management: Learn the Rules of Product Management from Leading Experts from Around the World Book by Brian Lawley and Greg Cohen
+2.	Ahead of the Curve: Two Years at Harvard Business School Book by Philip Delves Broughton
+3.	Algorithms to Live By: The Computer Science of Human Decisions Book by Brian Christian and Tom Griffiths
+4.	An Astronaut's Guide to Life on Earth Book by Chris Hadfield
+5.	Badass: Making Users Awesome Book by Kathy Sierra
+6.	Blink: The Power of Thinking Without Thinking Book by Malcolm Gladwell
+7.	Blitzscaling: The Lightning-Fast Path to Building Massively Valuable Companies Book by Chris Yeh and Reid Hoffman
+8.	Blue Ocean Strategy Book by Renée Mauborgne and W. Chan Kim
+9.	Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers Book by Alexander Osterwalder and Yves Pigneur
+10.	Contagious: Why Things Catch On Book by Jonah Berger
+11.	Critical Chain Novel by Eliyahu M. Goldratt
+12.	Dare to Lead: Brave Work. Tough Conversations. Whole Hearts. Book by Brené Brown
+13.	Dataclysm: Love, Sex, Race, and Identity--What Our Online Lives Tell Us about Our Offline Selves Book by Christian Rudder
+14.	Decode and Conquer: Answers to Product Management Interviews Book by Lewis C. Lin
+15.	Delivering Happiness: A Path to Profits, Passion, and Purpose Book by Tony Hsieh
+16.	Design of Business - Roger Martin
+17.	Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability Book by Steve Krug
+18.	Drive: The Surprising Truth About What Motivates Us - Daniel H. Pink
+19.	Effective Decision-Making: How to make better decisions under uncertainty and pressure Book by Edoardo Binda Zane
+20.	Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future Book by Ashlee Vance
+21.	Empire: The Life, Legend, and Madness of Howard Hughes Book by Donald L. Barlett and James B. Steele
+22.	Escaping the Build Trap: How Effective Product Management Creates Real Value - Melissa Perri
+23.	Essentialism: The Disciplined Pursuit of Less Book by Greg McKeown
+24.	Experiments with People: Revelations from Social Psychology Book by Aiden P. Gregg, Kurt P. Frey, and Robert Abelson
+25.	Finding Allies, Building Alliances: 8 Elements that Bring - and Keep - People Together book by  Mike Leavitt, Rich McKeown, Bloodworth and Clayton M. Christensen
+26.	Getting Things Done: The Art of Stress-Free Productivity Book by David Allen
+27.	Good Strategy Bad Strategy: The Difference and Why It Matters Book by Richard P. Rumelt
+28.	Hacking Growth: How Today's Fastest-Growing Companies Drive Breakout Success Book by Morgan Brown and Sean Ellis
+29.	Hooked: A Guide to Building Habit-Forming Technology - Nir Eyal
+30.	How Google Works book by Eric Schmidt and Jonathan Rosenberg
+31.	In The Plex: How Google Thinks, Works, and Shapes Our Lives Book by Steven Levy
+32.	INSPIRED: How to Create Tech Products Customers Love Book by Marty Cagan
+33.	Jack Welch and the G.E. Way: Management Insights and Leadership Secrets of the Legendary CEO Book by Robert Slater
+34.	Lean Analytics: Use Data to Build a Better Startup Faster Book by Alistair Croll and Benjamin Yoskovitz
+35.	Lean UX: Designing Great Products with Agile Teams Book by Jeff Gothelf and Josh Seiden
+36.	Loyalty 3.0 - Rajat Paharia
+37.	Making Ideas Happen: Overcoming the Obstacles Between Vision and Reality Book by Scott Belsky
+38.	Management: Tasks, Responsibilities, Practices Book by Peter Drucker
+39.	Multipliers, Revised and Updated: How the Best Leaders Make Everyone Smarter Book by Liz Wiseman
+40.	Naked Statistics: Stripping the Dread from the Data Book by Charles Wheelan
+41.	Nudge: Improving Decisions About Health, Wealth, and Happiness Book by Cass Sunstein and Richard Thaler
+42.	Originals: How Non-Conformists Move the World Book by Adam Grant
+43.	Playing to Win: How Strategy Really Works - Alan G. Lafley and Roger Martin
+44.	Predictably Irrational: The Hidden Forces That Shape Our Decisions Book by Dan Ariely
+45.	Product Leadership: How Top Product Managers Launch Awesome Products and Build Successful Teams Book by Martin Eriksson, Nate Walkingshaw, and Richard Banfield
+46.	Product Roadmaps Relaunched: How to Set Direction while Embracing Uncertainty Book by Bruce McCarthy, C. Todd Lombardo, Evan Ryan, and Michael Connors
+47.	Running Lean: Iterate from Plan A to a Plan That Works Book by Ash Maurya
+48.	Smart Pricing: How Google, Priceline, and Leading Businesses Use Pricing Innovation for Profitability Book by Jagmohan Raju and Z. John Zhang
+49.	Smartcuts: How Hackers, Innovators, and Icons Accelerate Success Book by Shane Snow
+50.	Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days Book by Jake Knapp
+51.	Steve Jobs Book by Walter Isaacson
+52.	Subliminal: How Your Unconscious Mind Rules Your Behavior Book by Leonard Mlodinow
+53.	Subscription Marketing: Strategies for Nurturing Customers in a World of Churn Book by Anne Janzer
+54.	Talking to Humans: Success Starts with Understanding Your Customers Book by Frank Rimalovski and Giff Constable
+55.	The Biased Mind: How Evolution Shaped Our Psychology Including Anecdotes and Tips for Making Sound Decisions Book by Jérôme Boutang and Michel De Lara
+56.	The Design of Everyday Things Book by Don Norman
+57.	The Everything Store: Jeff Bezos and the Age of Amazon Book by Brad Stone
+58.	The Five Dysfunctions of a Team: A Leadership Fable Book by Patrick Lencioni
+59.	The Goal Novel by Eliyahu M. Goldratt
+60.	The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers Book by Ben Horowitz
+61.	The innovator's dilemma Book by Clayton M. Christensen
+62.	The Invisible Gorilla: And Other Ways Our Intuitions Deceive Us Book by Christopher Chabris, Daniel J. Simons, and Daniel Simons
+63.	The Lean Product Playbook: How to Innovate with Minimum Viable Products and Rapid Customer Feedback Book by Dan Olsen
+64.	The Mom Test: How to talk to customers & learn if your business is a good idea when everyone is lying to you Book by Rob Fitzpatrick
+65.	The Nature of the Firm: Origins, Evolution, and Development Book by Ronald Coase
+66.	The PayPal Wars Book by Eric M. Jackson
+67.	The Phoenix Project Novel by Gene Kim, George Spafford, and Kevin Behr
+68.	The Power of Habit: Why We Do What We Do in Life and Business Book by Charles Duhigg
+69.	The Product Book: How to Become a Great Product Manager Book by Carlos González de Villaumbrosia and Josh Anon
+70.	The Product Manager's Survival Guide: Everything You Need to Know to Succeed as a Product Manager Book by Steven Haines
+71.	The Subconscious Mind In Business: A Six Hour Day For Executives Book by Robert Updegraff
+72.	Traction: A Startup Guide to Getting Customers Book by Gabriel Weinberg and Justin Mares
+73.	UX for Beginners: A Crash Course in 100 Short Lessons Book by Joel Marsh
+74.	Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy Book by Cathy O'Neil
 
 <a href="#top">⮝</a>
 
