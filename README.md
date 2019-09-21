@@ -31,6 +31,8 @@
         - [Telegram](#telegram)
     - [Blogs and Newsletters](#blogs-and-newsletters)
     - [Podcasts](#podcasts)
+- [Product Thinkers](#product-thinkers)
+    - [Twitter](#twitter)
 - [Processes](#processes)
 - [Books](#books)
 - [Videos](#videos)
@@ -442,6 +444,19 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 8. [Rocket Ship](https://bit.ly/29bwync)
 9. [The Distance](https://bit.ly/1idaYO2)
 10. [This Week in Start-ups](https://bit.ly/2kK71cI)
+
+<a href="#top">⮝</a>
+
+# Product Thinkers
+
+## Twitter
+
+1. [Luke Wroblewski](https://bit.ly/2qPGI2U)
+2. [John Cutler](https://bit.ly/2mtWweb)
+3. [Rich Mironov](https://bit.ly/2kV89u7)
+4. [Theresa Torres](https://bit.ly/2msf3HJ)
+5. []()
+6. []()
 
 <a href="#top">⮝</a>
 
