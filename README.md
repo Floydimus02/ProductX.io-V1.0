@@ -457,6 +457,12 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 4. [Theresa Torres](https://bit.ly/2msf3HJ)
 5. []()
 6. []()
+7. []()
+8. []()
+9. []()
+10. []()
+11. []()
+12. []()
 
 <a href="#top">⮝</a>
 
