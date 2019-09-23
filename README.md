@@ -16,7 +16,6 @@
     - [Asking questions](#asking-questions)
 - [Some notes of product manager hiring](#some-notes-of-product-manager-hiring)
 - [Courses and Tutorials](#courses-and-tutorials)
-    - [Udemy](#udemy)
 - [KPIs and Metrics](#kpis-and-metrics)
 - [Tools and resources](#tools-and-resources)
 - [Communities, Blogs, Newsletters and Podcasts](#communities,-blogs,-newsletters-and-podcasts)
@@ -303,9 +302,9 @@ The PMs talk data but inherently there are biases that sneak in and it takes yea
 
 # Courses and tutorials
 
-## Udemy
-
 1. [Become a Product Manager | Learn the Skills & Get the Job - Cole Mercer and Evan Kimbrell](https://bit.ly/2YLNA63)
+2. [Practice Product Management interviews](https://bit.ly/2yxJH6q)
+3. [Exponent](https://bit.ly/2kZxhjg)
 
 <a href="#top">⮝</a>
 
@@ -676,6 +675,8 @@ How do you do that?
         a. Do not make any encountered difficulties the user&#39;s fault.  
         b. Give users faith that you know what it is really like to figure out your product.  
         c. Design all aspects of the product, documentation, marketing, etc., to be in line with user&#39;s experiences.
+14. [The Ultimate Product Manager Interview Cheat Sheet](https://bit.ly/2kxFgEf)
+15. [Lewis C. Lin's 2 Week Product Management Interview Preparation Plan (Provided by Decode and Conquer: Answers to PM Interviews)](http://bit.ly/2kNrAVS)
 
 <a href="#top">⮝</a>
 
