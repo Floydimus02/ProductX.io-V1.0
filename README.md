@@ -18,20 +18,18 @@
 - [Courses and Tutorials](#courses-and-tutorials)
 - [KPIs and Metrics](#kpis-and-metrics)
 - [Tools and resources](#tools-and-resources)
-- [Communities, Blogs, Newsletters and Podcasts](#communities,-blogs,-newsletters-and-podcasts)
-    - [Communities](#communities)
-        - [Websites](#websites)
-        - [Facebook](#facebook)
-        - [LinkedIn](#linkedin)
-        - [Medium](#medium)
-        - [Quora](#quora)
-        - [Reddit](#reddit)
-        - [Slack](#slack)
-        - [Telegram](#telegram)
-    - [Blogs and Newsletters](#blogs-and-newsletters)
-    - [Podcasts](#podcasts)
+- [Communities](#communities)
+    - [Websites](#websites)
+    - [Facebook](#facebook)
+    - [LinkedIn](#linkedin)
+    - [Medium](#medium)
+    - [Quora](#quora)
+    - [Reddit](#reddit)
+    - [Slack](#slack)
+    - [Telegram](#telegram)
+- [Blogs and Newsletters](#blogs-and-newsletters)
+- [Podcasts](#podcasts)
 - [Product Thinkers](#product-thinkers)
-    - [Twitter](#twitter)
 - [Processes](#processes)
 - [Books](#books)
 - [Videos](#videos)
@@ -363,11 +361,9 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 <a href="#top">⮝</a>
 
-# Communities, Blogs, Newsletters and Podcasts
+# Communities
 
-## Communities
-
-### Websites
+## Websites
 
 1. [Product Coalition](https://bit.ly/2kLSzRn)
 2. [Product Hunt](https://bit.ly/1KpGTc5)
@@ -376,7 +372,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 5. [Roadmap](https://bit.ly/2gXYzmR)
 6. [Zip board](https://bit.ly/2mieKPP)
 
-### Facebook
+## Facebook
 
 1. [B2B Marketers &amp; Founders](https://bit.ly/2eA487u)
 2. [HH Product Management](https://bit.ly/2m9aQZc)
@@ -384,7 +380,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 4. [Software and Web Product Managers](https://bit.ly/2midhch)
 5. [The Product Group](https://bit.ly/2m9aS3g)
 
-### LinkedIn
+## LinkedIn
 
 1. [Creative Product Manager](https://bit.ly/2kK4VcQ)
 2. [Mobile Product Management](https://bit.ly/2kgVr8F)
@@ -394,20 +390,20 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 6. [Silicon Valley Product Management](https://bit.ly/2lTOpag)
 7. [The Accidental Product Manager](https://bit.ly/2lQiwzD)
 
-### Medium
+## Medium
 
 1. [Product Management Insider](https://bit.ly/2lMc9gB)
 
-### Quora
+## Quora
 
 1. [Product Management](https://bit.ly/2kgqUrx)
 2. [Product Managers](https://bit.ly/2mcBfW4)
 
-### Reddit
+## Reddit
 
 1. [r/ProductManagement](https://bit.ly/2kLSFsa)
 
-### Slack
+## Slack
 
 1. [Mind the Product](https://bit.ly/2mieWOX)
 2. [Product Coalition](https://bit.ly/2kLSzRn)
@@ -415,11 +411,13 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 4. [Product School](https://bit.ly/2mcACfa)
 5. [Start-up Study Group](https://bit.ly/2km5RnG)
 
-### Telegram
+## Telegram
 
 1. [Product Management](https://bit.ly/2m9c5rk)
 
-## Blogs and Newsletters
+<a href="#top">⮝</a>
+
+# Blogs and Newsletters
 
 1. [Elezea](https://bit.ly/2mfS2Yr)
 2. [Growth Hackers](https://bit.ly/1w9wPae)
@@ -431,7 +429,9 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 8. [Introduction to the Product Management Discipline](https://bit.ly/2lQWexy)
 9. [Silicon Valley Product Group | Insight blog](https://bit.ly/2lZG19e)
 
-## Podcasts
+<a href="#top">⮝</a>
+
+# Podcasts
 
 1. [Andreessen Horowitz](https://bit.ly/2jrHukp)
 2. [Gimlet Media](https://bit.ly/2kf26jG)
@@ -447,8 +447,6 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 <a href="#top">⮝</a>
 
 # Product Thinkers
-
-## Twitter
 
 1. [Andrew Chen](https://bit.ly/1fbXgLa)
 2. [April Dunford](https://bit.ly/2kV9YqX)
@@ -678,7 +676,7 @@ How do you do that?
 14. [The Ultimate Product Manager Interview Cheat Sheet](https://bit.ly/2kxFgEf)
 15. [Lewis C. Lin's 2 Week Product Management Interview Preparation Plan (Provided by Decode and Conquer: Answers to PM Interviews)](http://bit.ly/2kNrAVS)
 16. A good product roadmap is a polestar for product teams. It keeps us connected to the longer-term vision so that we don’t get lost in the day-to-day. It’s the strategic counterpart to task lists and opportunity backlogs.
-17. [Cracking the PM interview by Gayle Laakmann McDowell](https://gitlab.com/Floydimus/PM/blob/master/cracking-the-pm-interview-by-Gayle-Laakmann-McDowell.pptx)
+17. [Cracking the PM interview by Gayle Laakmann McDowell](https://gitlab.com/Floydimus/PM/raw/master/cracking-the-pm-interview-by-Gayle-Laakmann-McDowell.pptx)
 
 <a href="#top">⮝</a>
 
