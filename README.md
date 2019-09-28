@@ -677,6 +677,7 @@ How do you do that?
         c. Design all aspects of the product, documentation, marketing, etc., to be in line with user&#39;s experiences.
 14. [The Ultimate Product Manager Interview Cheat Sheet](https://bit.ly/2kxFgEf)
 15. [Lewis C. Lin's 2 Week Product Management Interview Preparation Plan (Provided by Decode and Conquer: Answers to PM Interviews)](http://bit.ly/2kNrAVS)
+16. A good product roadmap is a polestar for product teams. It keeps us connected to the longer-term vision so that we don’t get lost in the day-to-day. It’s the strategic counterpart to task lists and opportunity backlogs.
 
 <a href="#top">⮝</a>
 
