@@ -628,6 +628,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 5. [How to Crack the Product Manager Interview by Gayle McDowell](https://bit.ly/2kkHAyl)
 6. [How to Build New Products by Google Product Manager](https://bit.ly/2lDNYRo)
 7. [Microsoft PM: Jenny Lee&#39;s Take on &quot;How to Get Started on a Side Project&quot; | The PM Guy](https://bit.ly/2lHziR8)
+8. [Infoshare 2019: Johnny Quach - Growth Culture at AirHelp](http://bit.ly/2n5qndr)
+9. [Why Product Managers Hate Product Management](http://bit.ly/2oI3lK0)
 
 ## Vimeo
 
