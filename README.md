@@ -45,6 +45,7 @@
     - [Pivot or iterate](#pivot-or-iterate)
 - [The Kano model](#the-kano-model)
 - [Product market fit](#product-market-fit)
+- [Case studies](#case-studies)
 <a name="headers"/>
 
 # About
@@ -750,3 +751,9 @@ You need to build many things because you do not know what will work. So having 
 # Product market fit
 
 <img src="product-market-fit.png" width="500" height="350">
+
+# Case studies
+
+1. [Real-Time Payments Systems & Third Party Access - A perspective from Google Payments](Real-Time-Payments-Systems-&-Third-Party-Access-A-perspective-from-Google-Payments.pdf)
+
+<a href="#top">⮝</a>
