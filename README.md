@@ -754,6 +754,6 @@ You need to build many things because you do not know what will work. So having 
 
 # Case studies
 
-1. [Real-Time Payments Systems & Third Party Access - A perspective from Google Payments](Real-Time-Payments-Systems-&-Third-Party-Access-A-perspective-from-Google-Payments.pdf)
+1. [Real-Time Payments Systems & Third Party Access - A perspective from Google Payments](https://gitlab.com/Floydimus/PM/raw/master/Real-Time-Payments-Systems-&-Third-Party-Access-A-perspective-from-Google-Payments.pdf)
 
 <a href="#top">⮝</a>
