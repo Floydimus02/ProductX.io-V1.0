@@ -414,7 +414,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 ## Telegram
 
-1. [Product Management](https://bit.ly/2m9c5rk)
+1. [Creators of Product](https://bit.ly/2SvD1Qc)
+2. [Product Management](https://bit.ly/2m9c5rk)
 
 <a href="#top">⮝</a>
 
