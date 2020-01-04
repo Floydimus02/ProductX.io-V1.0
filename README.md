@@ -315,6 +315,7 @@ The PMs talk data but inherently there are biases that sneak in and it takes yea
 3. [Top 10 Metrics Every Product Manager Should Know &amp; Track](https://bit.ly/2lte5uo)
 4. [15 Key Product Management Metrics and KPIs](https://bit.ly/2jZJG6w)
 5. How do you monitor performance and success?
+6. [Prioritization and Stakeholder Management](https://gitlab.com/Floydimus/PM/raw/master/Prioritization-and-Stakeholder-Management.pptx) - Presentation by [Akhil Jayprakash](https://bit.ly/2rPGbmW)
 
 A professional product manager will have a strong set of key performance indicators (KPIs) that they will monitor in order to understand their position, growth, progress and success. There are four key categories to listen for, including business metrics, product usage metrics, product development metrics, and product quality metrics. Listen for a solid selection of the following KPIs:
 
