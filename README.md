@@ -29,6 +29,7 @@
     - [Telegram](#telegram)
 - [Blogs and Newsletters](#blogs-and-newsletters)
 - [Podcasts](#podcasts)
+- [Articles](#articles)
 - [Product Thinkers](#product-thinkers)
 - [Processes](#processes)
 - [Books](#books)
@@ -415,7 +416,6 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 ## Telegram
 
 1. [Creators of Product](https://bit.ly/2SvD1Qc)
-2. [Product Management](https://bit.ly/2m9c5rk)
 
 <a href="#top">⮝</a>
 
@@ -445,6 +445,19 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 8. [Rocket Ship](https://bit.ly/29bwync)
 9. [The Distance](https://bit.ly/1idaYO2)
 10. [This Week in Start-ups](https://bit.ly/2kK71cI)
+
+<a href="#top">⮝</a>
+
+# Articles
+
+1. [How to measure if users love your product using cohorts and revisit rates](https://bit.ly/2SQE2CL)
+2. [How Superhuman Built an Engine to Find Product/Market Fit](https://bit.ly/2QJ5IH4)
+3. [Truecaller’s Growth Machine: Reaching 300M Users](https://bit.ly/2FlPbmU)
+4. [Best product management metrics wrong answers only](https://bit.ly/2uaPH4S)
+5. [“It Won’t Be Pretty”: How the Next Decade’s Technological Tsunami Will Change Life as We Know It](https://bit.ly/2Qr0fFX)
+6. [A product manager’s bookshelf](https://bit.ly/2sLiJYC)
+7. [So You Just Became a Product Manager…](https://bit.ly/2ZMLHU4)
+8. [How Story Telling Taught Me My First Product Management Skill?](https://bit.ly/35nJ4cu)
 
 <a href="#top">⮝</a>
 
@@ -616,6 +629,26 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 72.	Traction: A Startup Guide to Getting Customers Book by Gabriel Weinberg and Justin Mares
 73.	UX for Beginners: A Crash Course in 100 Short Lessons Book by Joel Marsh
 74.	Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy Book by Cathy O'Neil
+75.	Secrets of Sand Hill Road: Venture Capital and How to Get It Book by Scott Kupor
+76.	The Moonshot Game: Adventures of an Indian Venture Capitalist Book by Rahul Chandra
+77.	User Story Mapping: Discover the Whole Story, Build the Right Product Book by Jeff Patton and Peter Economy
+78.	High output management Book by Andrew Grove
+79.	Shoe Dog: A Memoir by the Creator of Nike Book by Phil Knight
+80.	Creativity, Inc.: Overcoming the Unseen Forces That Stand in the Way of True Inspiration Book by Amy Wallace and Edwin Catmull
+81.	Bad Blood: Secrets and Lies in a Silicon Valley Startup Book by John Carreyrou
+82.	Doing Data Science: Straight Talk from the Frontline Book by Cathy O'Neil and Rachel Schutt
+83.	Everybody Lies: Big Data, New Data, and What the Internet Can Tell Us About Who We Really Are Book by Seth Stephens-Davidowitz
+84.	Zero to One Book by Blake Masters and Peter Thiel
+85.	Competing Against Luck: The Story of Innovation and Customer Choice Book by Clayton Christensen, Taddy Hall, Karen Dillon and David S. Duncan
+86.	The Innovator's Solution: Creating and Sustaining Successful Growth Book by Clayton Christensen and Michael E. Raynor
+87.	Crossing the Chasm Book by Geoffrey Moore
+88.	Scaling Lean: Mastering the Key Metrics for Startup Growth Book by Ash Maurya
+89.	Measure What Matters: OKRs: The Simple Idea that Drives 10x Growth Book by John Doerr
+90.	Influence: Science and Practice Book by Robert Cialdini
+91.	Thinking, Fast and Slow Book by Daniel Kahneman
+92.	The Lean Startup Book by Eric Ries
+93.	Radical Candor: How to Get What You Want by Saying What You Mean Book by Kim Scott
+94.	Unlocking the Customer Value Chain: How Decoupling Drives Consumer Disruption Book by Greg Piechota and Thales S. Teixeira
 
 <a href="#top">⮝</a>
 
