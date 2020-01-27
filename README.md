@@ -49,10 +49,11 @@
 This project is an effort to collate and publish all the knowledge, tools and resources which can help you enter and grow in the field of Product Management. Curated and managed by owner of this repository - [![](https://img.shields.io/badge/Kashish%20Shah-Black.svg?style=flat)](https://www.linkedin.com/in/Floydimus)
 
 I have tried to best of my ability to link content to original soruce and mention credits wherever possible. To err is to human and there can be flaws in this repo too. So do write to me [![](https://img.shields.io/badge/-hello%40prismo.net-Black.svg?style=flat)](mailto:hello@prismo.net?subject=Product%20Management%20Repository) for any of the below incidents:
-- Add content (by you or something cool and helpful you came across on internet).
-- Notify me about any broken link.
-- Missing source or credits.
-- Typos and/or formatting mistakes.
+- Add content (by you or something cool and helpful you came across on internet)
+- Notify me about any broken link
+- Outdated content
+- Missing source or credits
+- Typos and/or formatting mistakes
 
 
 Thank you and happy learning! :)
