@@ -13,10 +13,17 @@
     - [Technical](#technical)
     - [Analytical](#analytical)
     - [Miscellaneous](#miscellaneous)
+    - [Mock problems](#mock-problems)
     - [Asking questions](#asking-questions)
 - [Courses and Tutorials](#courses-and-tutorials)
 - [KPIs and Metrics](#kpis-and-metrics)
 - [Tools and resources](#tools-and-resources)
+- [Books](#books)
+- [Videos](#videos)
+- [Case studies and reports](#case-studies-and-reports)
+- [Blogs and Newsletters](#blogs-and-newsletters)
+- [Podcasts](#podcasts)
+- [Articles](#articles)
 - [Communities](#communities)
     - [Websites](#websites)
     - [Facebook](#facebook)
@@ -26,16 +33,8 @@
     - [Reddit](#reddit)
     - [Slack](#slack)
     - [Telegram](#telegram)
-- [Blogs and Newsletters](#blogs-and-newsletters)
-- [Podcasts](#podcasts)
-- [Articles](#articles)
 - [Product Thinkers](#product-thinkers)
 - [Processes](#processes)
-- [Books](#books)
-- [Videos](#videos)
-    - [YouTube](#youtube)
-    - [Vimeo](#vimeo)
-- [Mock problems](#mock-problems)
 - [Tips and tricks](#tips-and-tricks)
 - [How to build a product](#how-to-build-a-product)
     - [The business works because](#the-business-works-because)
@@ -43,16 +42,18 @@
     - [Metrics](#metrics)
     - [Dev cycles](#dev-cycles)
     - [Pivot or iterate](#pivot-or-iterate)
-- [The Kano model](#the-kano-model)
-- [Product market fit](#product-market-fit)
-- [Case studies](#case-studies)
 <a name="headers"/>
 
 # About
 
-This project is an effort to collate and publish all the knowledge, tools and resources which can help you enter and grow in the field of Product Management. Curated and managed by owner of this repository.  
+This project is an effort to collate and publish all the knowledge, tools and resources which can help you enter and grow in the field of Product Management. Curated and managed by owner of this repository - [![](https://img.shields.io/badge/Kashish%20Shah-Black.svg?style=flat)](https://www.linkedin.com/in/Floydimus)
 
-I have made sure to link content to their original source. However, due to human error, chances are I might have missed some. So if you find any such content which needs to be linked to original source, mention credits, rectify typos or mistakes or add something new to this list write to me [![](https://img.shields.io/badge/-%40Floydimus-Black.svg?style=flat)](mailto:hello@prismo.net)
+I have tried to best of my ability to link content to original soruce and mention credits wherever possible. To err is to human and there can be flaws in this repo too. So do write to me [![](https://img.shields.io/badge/-hello%40prismo.net-Black.svg?style=flat)](mailto:hello@prismo.net?subject=Product%20Management%20Repository) for any of the below incidents:
+- Add content (by you or something cool and helpful you came across on internet).
+- Notify me about any broken link.
+- Missing source or credits.
+- Typos and/or formatting mistakes.
+
 
 Thank you and happy learning! :)
 
@@ -281,6 +282,15 @@ You will be amazed on many people cannot talk without jargons. IMO, PM should ha
         a. How will you get users (Growth)  
         b. Signals to track &amp; what will you build based on that. IF this Then that (Future thinking)
 
+## Mock problems
+
+1. [Improve restaurants search](https://bit.ly/2knkffs)
+2. [You have a choice between selling a new oven or an oven mitt. Which one do you choose and why?](https://bit.ly/2NF3R6i)
+3. [How do you know when to cut corners to get a product out the door?](https://bit.ly/32lkHez)
+4. [How do you know a product is well-designed?](https://bit.ly/2MIPG08)
+5. [How to answer the Product Manager Estimation questions](https://bit.ly/328swUA)
+6. [4 Practice Case-Studies for your Product Management interview](https://bit.ly/2t1mM3d)
+
 ## Asking questions
 
 At the end of the interview, you will often be asked, &quot;What questions do you have for me?&quot; This is your opportunity to demonstrate curiosity and gather insights — so you can determine if this is a job you really want.
@@ -318,7 +328,7 @@ Here are some questions you can ask to learn more about the company and the role
 3. [Top 10 Metrics Every Product Manager Should Know &amp; Track](https://bit.ly/2lte5uo)
 4. [15 Key Product Management Metrics and KPIs](https://bit.ly/2jZJG6w)
 5. How do you monitor performance and success?
-6. [Prioritization and Stakeholder Management](https://gitlab.com/Floydimus/PM/raw/master/Prioritization-and-Stakeholder-Management.pptx) - Presentation by [Akhil Jayprakash](https://bit.ly/2rPGbmW)
+6. [Prioritization and Stakeholder Management](https://gitlab.com/Floydimus/PM/raw/master/Assets/Prioritization-and-Stakeholder-Management.pptx) - Presentation by [Akhil Jayprakash](https://bit.ly/2rPGbmW)
 
 A professional product manager will have a strong set of key performance indicators (KPIs) that they will monitor in order to understand their position, growth, progress and success. There are four key categories to listen for, including business metrics, product usage metrics, product development metrics, and product quality metrics. Listen for a solid selection of the following KPIs:
 
@@ -371,210 +381,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 24. [Moz: There's a smarter way to do SEO.](https://bit.ly/30UG3jn)
 25. [ahrefs: Tools to grow your search traffic, research your competitors and monitor your niche](http://bit.ly/36vSFP4)
 26. [Majestic: Backlink checker](http://bit.ly/30X0qw5)
-
-<a href="#top">⮝</a>
-
-# Communities
-
-## Websites
-
-1. [Product Coalition](https://bit.ly/2kLSzRn)
-2. [Product Hunt](https://bit.ly/1KpGTc5)
-3. [Product Manager HQ](https://bit.ly/2m62kub)
-4. [Products that count](https://bit.ly/2tcSVk8)
-5. [Roadmap](https://bit.ly/2gXYzmR)
-6. [Zip board](https://bit.ly/2mieKPP)
-
-## Facebook
-
-1. [B2B Marketers &amp; Founders](https://bit.ly/2eA487u)
-2. [HH Product Management](https://bit.ly/2m9aQZc)
-3. [Product Managers Community](https://bit.ly/2kKLfpg)
-4. [Software and Web Product Managers](https://bit.ly/2midhch)
-5. [The Product Group](https://bit.ly/2m9aS3g)
-
-## LinkedIn
-
-1. [Creative Product Manager](https://bit.ly/2kK4VcQ)
-2. [Mobile Product Management](https://bit.ly/2kgVr8F)
-3. [Product Management Executives](https://bit.ly/2lMcK1P)
-4. [Product Manager Jobs](https://bit.ly/2kzVywq)
-5. [Product Managers Community](https://bit.ly/2mhjOnq)
-6. [Silicon Valley Product Management](https://bit.ly/2lTOpag)
-7. [The Accidental Product Manager](https://bit.ly/2lQiwzD)
-
-## Medium
-
-1. [Product Management Insider](https://bit.ly/2lMc9gB)
-
-## Quora
-
-1. [Product Management](https://bit.ly/2kgqUrx)
-2. [Product Managers](https://bit.ly/2mcBfW4)
-
-## Reddit
-
-1. [r/ProductManagement](https://bit.ly/2kLSFsa)
-
-## Slack
-
-1. [Mind the Product](https://bit.ly/2mieWOX)
-2. [Product Coalition](https://bit.ly/2kLSzRn)
-3. [Product Plan](https://bit.ly/2kJnLRn)
-4. [Product School](https://bit.ly/2mcACfa)
-5. [Start-up Study Group](https://bit.ly/2km5RnG)
-
-## Telegram
-
-1. [Creators of Product](https://bit.ly/2SvD1Qc)
-
-<a href="#top">⮝</a>
-
-# Blogs and Newsletters
-
-1. [Elezea](https://bit.ly/2mfS2Yr)
-2. [Growth Hackers](https://bit.ly/1w9wPae)
-3. [Hackernoon](https://bit.ly/2ndklFe)
-4. [Lewis C. Lin](https://bit.ly/2lTYOCO)
-5. [Mind the Product](https://bit.ly/2PlxGGn)
-6. [Product Innovation Educators](https://bit.ly/2lONyYy)
-7. [Women in Product](https://bit.ly/2lQcH54)
-8. [Introduction to the Product Management Discipline](https://bit.ly/2lQWexy)
-9. [Silicon Valley Product Group | Insight blog](https://bit.ly/2lZG19e)
-10. [Xplainerr - Consume Information & Not News](https://bit.ly/38LAs1v)
-11. [Think. Share. Learn. by StellarPeers](https://bit.ly/2NZyXVk)
-12. [The Ken](https://bit.ly/2Rrw8yq)
-13. [Product Management Insider](https://bit.ly/38B8jKi)
-
-<a href="#top">⮝</a>
-
-# Podcasts
-
-1. [Andreessen Horowitz](https://bit.ly/2jrHukp)
-2. [Gimlet Media](https://bit.ly/2kf26jG)
-3. [Inside Intercom Podcast](https://bit.ly/2kLSSeW)
-4. [Master of Scale](https://bit.ly/2qCmDgP)
-5. [Product Hunt Radio](https://bit.ly/2kB6eLh)
-6. [Product Innovation Educators](https://bit.ly/2kzyWfz)
-7. [Product People](https://bit.ly/2kKMAwi)
-8. [Rocket Ship](https://bit.ly/29bwync)
-9. [The Distance](https://bit.ly/1idaYO2)
-10. [This Week in Start-ups](https://bit.ly/2kK71cI)
-
-<a href="#top">⮝</a>
-
-# Articles
-
-1. [How to measure if users love your product using cohorts and revisit rates](https://bit.ly/2SQE2CL)
-2. [How Superhuman Built an Engine to Find Product/Market Fit](https://bit.ly/2QJ5IH4)
-3. [Truecaller’s Growth Machine: Reaching 300M Users](https://bit.ly/2FlPbmU)
-4. [Best product management metrics wrong answers only](https://bit.ly/2uaPH4S)
-5. [“It Won’t Be Pretty”: How the Next Decade’s Technological Tsunami Will Change Life as We Know It](https://bit.ly/2Qr0fFX)
-6. [A product manager’s bookshelf](https://bit.ly/2sLiJYC)
-7. [So You Just Became a Product Manager…](https://bit.ly/2ZMLHU4)
-8. [How Story Telling Taught Me My First Product Management Skill?](https://bit.ly/35nJ4cu)
-9. [How Uber is driving the welfare of driver-partners](https://bit.ly/38Juzl8)
-10. [Uber zooms focus on safety; pilots new features in India including audio recording](https://bit.ly/2TX8Mm4)
-11. [India1, Avocado Startups & Product-Market Fit](https://bit.ly/2GpqRBd)
-12. [India2, English Tax and Building for the Next Billion Users](https://bit.ly/2TYpj9l)
-13. [Making Your Product A Habit: The Hook Framework](https://bit.ly/36qbpiZ)
-14. [Your first 90 days as CTO or VP Engineering](https://bit.ly/2uDRuj2)
-15. [Your Life is Driven by Network Effects](https://bit.ly/38KOtfY)
-16. [Productivity (without a good memory)](https://bit.ly/2TUhsJY)
-17. [12 Things about Product-Market Fit](https://bit.ly/2RurYWE)
-18. [Where Will the Next Big Wave of Internet Users Come From?](https://bit.ly/2uF3ZuL)
-
-<a href="#top">⮝</a>
-
-# Product Thinkers
-
-1. [Andrew Chen](https://bit.ly/1fbXgLa)
-2. [April Dunford](https://bit.ly/2kV9YqX)
-3. [Ben Thompson](https://bit.ly/2koIKZs)
-4. [Bhavika Shah](https://bit.ly/2m58Pxq)
-5. [Bo Ren](https://bit.ly/2lY5OyJ)
-6. [Brian Norgard](https://bit.ly/2koIhGG)
-7. [Brianne Kimmel](https://bit.ly/2uIN4p6)
-8. [Brittany Cheng](https://bit.ly/2m58PNW)
-9. [C Todd Lombardo](https://bit.ly/2ml25vc)
-10. [Catherine Shyu](https://bit.ly/2kXSmKW)
-11. [Christina Wodtke](https://bit.ly/2m2VfdJ)
-12. [Cindy Alvarez](https://bit.ly/2m0ouxW)
-13. [Dave Gerhardt](https://bit.ly/2kY4RGp)
-14. [David Cancel](https://bit.ly/2kMJeZR)
-15. [DHH](https://bit.ly/2m0XE8M)
-16. [Hiten Shah](https://bit.ly/2msgvKe)
-17. [hunterwalk](https://bit.ly/2kJb5dn)
-18. [Inga Chen](https://bit.ly/2ksRXQy)
-19. [Janna Bastow](https://bit.ly/2m2lGAe)
-20. [Jared Dallas](https://bit.ly/2ml4ndM)
-21. [Jason Evanish](https://bit.ly/2kVyuZ3)
-22. [Jason Fried](https://bit.ly/2c6RvO0)
-23. [Jeff Morris Jr.](https://bit.ly/2lY6hRv)
-24. [Jeff Patton](https://bit.ly/2kWAIr8)
-25. [Jessica Barnett](https://bit.ly/2kLEm7j)
-26. [John Cutler](https://bit.ly/2mtWweb)
-27. [Julie Zhuo](https://bit.ly/2kV9ktx)
-28. [Justin Jackson](https://bit.ly/2kXSkmi)
-29. [Justin Kan](https://bit.ly/2gOeXXR)
-30. [Katie McCann](https://bit.ly/2kLQGEA)
-31. [Kunal Shah](https://bit.ly/2kMHRdF)
-32. [Laura Klein](https://bit.ly/2m0obTO)
-33. [Lenny Rachitsky](https://bit.ly/2m0ozSg)
-34. [Levels.io](https://bit.ly/2DR5ckv)
-35. [Lisa Zhu](https://bit.ly/2mtlJ8w)
-36. [Louie Mantia Jr.](https://bit.ly/2m2AhvH)
-37. [Luke Wroblewski](https://bit.ly/2qPGI2U)
-38. [Maggie Crowley](https://bit.ly/2m2mt4a)
-39. [Marie Prokopets](https://bit.ly/2kxHhQO)
-40. [Marty Cagan](https://bit.ly/2kXQr9d)
-41. [Melissa Perri](https://bit.ly/2kMHFLt)
-42. [Merci Victoria Grace](https://bit.ly/2kLVOZk)
-43. [Mikael Cho](https://bit.ly/2m76Qby)
-44. [Naval](https://bit.ly/2lY6Bjb)
-45. [Nils Davis](https://bit.ly/2kt7909)
-46. [Nir Eyal](https://bit.ly/1FXruyl)
-47. [Patrick Campbell](https://bit.ly/1IO2NCx)
-48. [Patrick Collison](https://bit.ly/2kXT0rQ)
-49. [Paul Graham](https://bit.ly/21g52bb)
-50. [Prerna Singh](https://bit.ly/2msfkdM)
-51. [Product Habits](https://bit.ly/2m6UpMV)
-52. [Rahul Vohra](https://bit.ly/2kYHEnF)
-53. [Rajesh Setty](https://bit.ly/2mtXcQL)
-54. [Rich Mironov](https://bit.ly/2kV89u7)
-55. [Ryan Hoover](https://bit.ly/2ftUMxX)
-56. [Ryan Singer](https://bit.ly/2kwaTOs)
-57. [Sahil Lavingia](https://bit.ly/2kMIi7N)
-58. [Sean Ellis](https://bit.ly/1DNUkQX)
-59. [Semil](https://bit.ly/2kVyXdL)
-60. [Shilpi Roongta](https://bit.ly/2kt5BDf)
-61. [Simon Wardley](https://bit.ly/2m66vpA)
-62. [Suhail](https://bit.ly/2m5WxEI)
-63. [The Product Folks](https://bit.ly/2kw91VW)
-64. [Theresa Torres](https://bit.ly/2msf3HJ)
-65. [Tim Herbig](https://bit.ly/2m76im0)
-66. [Tobi Lütke](https://bit.ly/2pX9t0k)
-67. [Tren Griffin](https://bit.ly/2lZaQev)
-68. [Venkatesh Rao](https://bit.ly/2m5W7y8)
-
-<a href="#top">⮝</a>
-
-# Processes
-
-1. The product, target user and product market fit
-2. User stories  
-        a. As a \_\_\_\_\_, I want to \_\_\_\_\_, so that I can \_\_\_\_\_.  
-        b. Epics are larger story that can be further broken down into multiple smaller user stories.  
-3. JIRA/Trello
-4. Agile/SDLC/Kanban/Scrum
-5. Total Addressable Market and Market share
-6. Customer retention/churn rate
-7. Win/loss rate
-8. Product NPS score
-9. Revenue (recurring, non-recurring), OpEx and Gross Margin
-10. Customer acquisition cost
-11. Average discount
-12. Growth (Revenue, Market Share)
+27. [KANO Model](https://gitlab.com/Floydimus/PM/raw/master/Assets/the-kano-model.png)
+28. [Product Market Fit](https://gitlab.com/Floydimus/PM/raw/master/Assets/product-market-fit.png)
 
 <a href="#top">⮝</a>
 
@@ -701,14 +509,219 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 <a href="#top">⮝</a>
 
-# Mock problems
+# Case studies and reports
 
-1. [Improve restaurants search](https://bit.ly/2knkffs)
-2. [You have a choice between selling a new oven or an oven mitt. Which one do you choose and why?](https://bit.ly/2NF3R6i)
-3. [How do you know when to cut corners to get a product out the door?](https://bit.ly/32lkHez)
-4. [How do you know a product is well-designed?](https://bit.ly/2MIPG08)
-5. [How to answer the Product Manager Estimation questions](https://bit.ly/328swUA)
-6. [4 Practice Case-Studies for your Product Management interview](https://bit.ly/2t1mM3d)
+1. [Real-Time Payments Systems And Third Party Access - A perspective from Google Payments](https://gitlab.com/Floydimus/PM/raw/master/Assets/Real-Time-Payments-Systems-And-Third-Party-Access-A-perspective-from-Google-Payments.pdf)
+2. [Douyin (Chinese Tiktok) Data Report](https://bit.ly/38ELEwL) via [Katherine Wu](https://bit.ly/2RSKB5x)
+3. [Overview of the innovative B2C business models in China](https://bit.ly/2RQtiCi) via [Fung Business Intelligence](https://bit.ly/2U0f58k)
+4. [Uber Eats: How To Ethically Use Scarcity To Increase Sales](https://bit.ly/36sJ1wG) via [Growth.Design](https://bit.ly/2vpBHFc)
+5. [The State Of Startup Funding In India: DataLabs’ Annual Indian Tech Startup Funding Report Decodes It All](https://bit.ly/30UM2V6)
+6. [Story of a Feature 20200115v1](https://gitlab.com/Floydimus/PM/raw/master/Assets/story-of-a-feature-20200115v1.pdf) by [Amul Badjatya](https://bit.ly/37woloz)
+7. [Holobase: Analysis of Chinese startups in English](https://bit.ly/2tJnQcr)
+
+<a href="#top">⮝</a>
+
+# Blogs and Newsletters
+
+1. [Elezea](https://bit.ly/2mfS2Yr)
+2. [Growth Hackers](https://bit.ly/1w9wPae)
+3. [Hackernoon](https://bit.ly/2ndklFe)
+4. [Lewis C. Lin](https://bit.ly/2lTYOCO)
+5. [Mind the Product](https://bit.ly/2PlxGGn)
+6. [Product Innovation Educators](https://bit.ly/2lONyYy)
+7. [Women in Product](https://bit.ly/2lQcH54)
+8. [Introduction to the Product Management Discipline](https://bit.ly/2lQWexy)
+9. [Silicon Valley Product Group | Insight blog](https://bit.ly/2lZG19e)
+10. [Xplainerr - Consume Information & Not News](https://bit.ly/38LAs1v)
+11. [Think. Share. Learn. by StellarPeers](https://bit.ly/2NZyXVk)
+12. [The Ken](https://bit.ly/2Rrw8yq)
+13. [Product Management Insider](https://bit.ly/38B8jKi)
+
+<a href="#top">⮝</a>
+
+# Podcasts
+
+1. [Andreessen Horowitz](https://bit.ly/2jrHukp)
+2. [Gimlet Media](https://bit.ly/2kf26jG)
+3. [Inside Intercom Podcast](https://bit.ly/2kLSSeW)
+4. [Master of Scale](https://bit.ly/2qCmDgP)
+5. [Product Hunt Radio](https://bit.ly/2kB6eLh)
+6. [Product Innovation Educators](https://bit.ly/2kzyWfz)
+7. [Product People](https://bit.ly/2kKMAwi)
+8. [Rocket Ship](https://bit.ly/29bwync)
+9. [The Distance](https://bit.ly/1idaYO2)
+10. [This Week in Start-ups](https://bit.ly/2kK71cI)
+
+<a href="#top">⮝</a>
+
+# Articles
+
+1. [How to measure if users love your product using cohorts and revisit rates](https://bit.ly/2SQE2CL)
+2. [How Superhuman Built an Engine to Find Product/Market Fit](https://bit.ly/2QJ5IH4)
+3. [Truecaller’s Growth Machine: Reaching 300M Users](https://bit.ly/2FlPbmU)
+4. [Best product management metrics wrong answers only](https://bit.ly/2uaPH4S)
+5. [“It Won’t Be Pretty”: How the Next Decade’s Technological Tsunami Will Change Life as We Know It](https://bit.ly/2Qr0fFX)
+6. [A product manager’s bookshelf](https://bit.ly/2sLiJYC)
+7. [So You Just Became a Product Manager…](https://bit.ly/2ZMLHU4)
+8. [How Story Telling Taught Me My First Product Management Skill?](https://bit.ly/35nJ4cu)
+9. [How Uber is driving the welfare of driver-partners](https://bit.ly/38Juzl8)
+10. [Uber zooms focus on safety; pilots new features in India including audio recording](https://bit.ly/2TX8Mm4)
+11. [India1, Avocado Startups & Product-Market Fit](https://bit.ly/2GpqRBd)
+12. [India2, English Tax and Building for the Next Billion Users](https://bit.ly/2TYpj9l)
+13. [Making Your Product A Habit: The Hook Framework](https://bit.ly/36qbpiZ)
+14. [Your first 90 days as CTO or VP Engineering](https://bit.ly/2uDRuj2)
+15. [Your Life is Driven by Network Effects](https://bit.ly/38KOtfY)
+16. [Productivity (without a good memory)](https://bit.ly/2TUhsJY)
+17. [12 Things about Product-Market Fit](https://bit.ly/2RurYWE)
+18. [Where Will the Next Big Wave of Internet Users Come From?](https://bit.ly/2uF3ZuL)
+
+<a href="#top">⮝</a>
+
+# Communities
+
+## Websites
+
+1. [Product Coalition](https://bit.ly/2kLSzRn)
+2. [Product Hunt](https://bit.ly/1KpGTc5)
+3. [Product Manager HQ](https://bit.ly/2m62kub)
+4. [Products that count](https://bit.ly/2tcSVk8)
+5. [Roadmap](https://bit.ly/2gXYzmR)
+6. [Zip board](https://bit.ly/2mieKPP)
+
+## Facebook
+
+1. [B2B Marketers &amp; Founders](https://bit.ly/2eA487u)
+2. [HH Product Management](https://bit.ly/2m9aQZc)
+3. [Product Managers Community](https://bit.ly/2kKLfpg)
+4. [Software and Web Product Managers](https://bit.ly/2midhch)
+5. [The Product Group](https://bit.ly/2m9aS3g)
+
+## LinkedIn
+
+1. [Creative Product Manager](https://bit.ly/2kK4VcQ)
+2. [Mobile Product Management](https://bit.ly/2kgVr8F)
+3. [Product Management Executives](https://bit.ly/2lMcK1P)
+4. [Product Manager Jobs](https://bit.ly/2kzVywq)
+5. [Product Managers Community](https://bit.ly/2mhjOnq)
+6. [Silicon Valley Product Management](https://bit.ly/2lTOpag)
+7. [The Accidental Product Manager](https://bit.ly/2lQiwzD)
+
+## Medium
+
+1. [Product Management Insider](https://bit.ly/2lMc9gB)
+
+## Quora
+
+1. [Product Management](https://bit.ly/2kgqUrx)
+2. [Product Managers](https://bit.ly/2mcBfW4)
+
+## Reddit
+
+1. [r/ProductManagement](https://bit.ly/2kLSFsa)
+
+## Slack
+
+1. [Mind the Product](https://bit.ly/2mieWOX)
+2. [Product Coalition](https://bit.ly/2kLSzRn)
+3. [Product Plan](https://bit.ly/2kJnLRn)
+4. [Product School](https://bit.ly/2mcACfa)
+5. [Start-up Study Group](https://bit.ly/2km5RnG)
+
+## Telegram
+
+1. [Creators of Product](https://bit.ly/2SvD1Qc)
+
+<a href="#top">⮝</a>
+
+# Product Thinkers
+
+1. [Andrew Chen](https://bit.ly/1fbXgLa)
+2. [April Dunford](https://bit.ly/2kV9YqX)
+3. [Ben Thompson](https://bit.ly/2koIKZs)
+4. [Bhavika Shah](https://bit.ly/2m58Pxq)
+5. [Bo Ren](https://bit.ly/2lY5OyJ)
+6. [Brian Norgard](https://bit.ly/2koIhGG)
+7. [Brianne Kimmel](https://bit.ly/2uIN4p6)
+8. [Brittany Cheng](https://bit.ly/2m58PNW)
+9. [C Todd Lombardo](https://bit.ly/2ml25vc)
+10. [Catherine Shyu](https://bit.ly/2kXSmKW)
+11. [Christina Wodtke](https://bit.ly/2m2VfdJ)
+12. [Cindy Alvarez](https://bit.ly/2m0ouxW)
+13. [Dave Gerhardt](https://bit.ly/2kY4RGp)
+14. [David Cancel](https://bit.ly/2kMJeZR)
+15. [DHH](https://bit.ly/2m0XE8M)
+16. [Hiten Shah](https://bit.ly/2msgvKe)
+17. [hunterwalk](https://bit.ly/2kJb5dn)
+18. [Inga Chen](https://bit.ly/2ksRXQy)
+19. [Janna Bastow](https://bit.ly/2m2lGAe)
+20. [Jared Dallas](https://bit.ly/2ml4ndM)
+21. [Jason Evanish](https://bit.ly/2kVyuZ3)
+22. [Jason Fried](https://bit.ly/2c6RvO0)
+23. [Jeff Morris Jr.](https://bit.ly/2lY6hRv)
+24. [Jeff Patton](https://bit.ly/2kWAIr8)
+25. [Jessica Barnett](https://bit.ly/2kLEm7j)
+26. [John Cutler](https://bit.ly/2mtWweb)
+27. [Julie Zhuo](https://bit.ly/2kV9ktx)
+28. [Justin Jackson](https://bit.ly/2kXSkmi)
+29. [Justin Kan](https://bit.ly/2gOeXXR)
+30. [Katie McCann](https://bit.ly/2kLQGEA)
+31. [Kunal Shah](https://bit.ly/2kMHRdF)
+32. [Laura Klein](https://bit.ly/2m0obTO)
+33. [Lenny Rachitsky](https://bit.ly/2m0ozSg)
+34. [Levels.io](https://bit.ly/2DR5ckv)
+35. [Lisa Zhu](https://bit.ly/2mtlJ8w)
+36. [Louie Mantia Jr.](https://bit.ly/2m2AhvH)
+37. [Luke Wroblewski](https://bit.ly/2qPGI2U)
+38. [Maggie Crowley](https://bit.ly/2m2mt4a)
+39. [Marie Prokopets](https://bit.ly/2kxHhQO)
+40. [Marty Cagan](https://bit.ly/2kXQr9d)
+41. [Melissa Perri](https://bit.ly/2kMHFLt)
+42. [Merci Victoria Grace](https://bit.ly/2kLVOZk)
+43. [Mikael Cho](https://bit.ly/2m76Qby)
+44. [Naval](https://bit.ly/2lY6Bjb)
+45. [Nils Davis](https://bit.ly/2kt7909)
+46. [Nir Eyal](https://bit.ly/1FXruyl)
+47. [Patrick Campbell](https://bit.ly/1IO2NCx)
+48. [Patrick Collison](https://bit.ly/2kXT0rQ)
+49. [Paul Graham](https://bit.ly/21g52bb)
+50. [Prerna Singh](https://bit.ly/2msfkdM)
+51. [Product Habits](https://bit.ly/2m6UpMV)
+52. [Rahul Vohra](https://bit.ly/2kYHEnF)
+53. [Rajesh Setty](https://bit.ly/2mtXcQL)
+54. [Rich Mironov](https://bit.ly/2kV89u7)
+55. [Ryan Hoover](https://bit.ly/2ftUMxX)
+56. [Ryan Singer](https://bit.ly/2kwaTOs)
+57. [Sahil Lavingia](https://bit.ly/2kMIi7N)
+58. [Sean Ellis](https://bit.ly/1DNUkQX)
+59. [Semil](https://bit.ly/2kVyXdL)
+60. [Shilpi Roongta](https://bit.ly/2kt5BDf)
+61. [Simon Wardley](https://bit.ly/2m66vpA)
+62. [Suhail](https://bit.ly/2m5WxEI)
+63. [The Product Folks](https://bit.ly/2kw91VW)
+64. [Theresa Torres](https://bit.ly/2msf3HJ)
+65. [Tim Herbig](https://bit.ly/2m76im0)
+66. [Tobi Lütke](https://bit.ly/2pX9t0k)
+67. [Tren Griffin](https://bit.ly/2lZaQev)
+68. [Venkatesh Rao](https://bit.ly/2m5W7y8)
+
+<a href="#top">⮝</a>
+
+# Processes
+
+1. The product, target user and product market fit
+2. User stories  
+        a. As a \_\_\_\_\_, I want to \_\_\_\_\_, so that I can \_\_\_\_\_.  
+        b. Epics are larger story that can be further broken down into multiple smaller user stories.  
+3. JIRA/Trello
+4. Agile/SDLC/Kanban/Scrum
+5. Total Addressable Market and Market share
+6. Customer retention/churn rate
+7. Win/loss rate
+8. Product NPS score
+9. Revenue (recurring, non-recurring), OpEx and Gross Margin
+10. Customer acquisition cost
+11. Average discount
+12. Growth (Revenue, Market Share)
 
 <a href="#top">⮝</a>
 
@@ -741,7 +754,7 @@ How do you do that?
 14. [The Ultimate Product Manager Interview Cheat Sheet](https://bit.ly/2kxFgEf)
 15. [Lewis C. Lin's 2 Week Product Management Interview Preparation Plan (Provided by Decode and Conquer: Answers to PM Interviews)](http://bit.ly/2kNrAVS)
 16. A good product roadmap is a polestar for product teams. It keeps us connected to the longer-term vision so that we don’t get lost in the day-to-day. It’s the strategic counterpart to task lists and opportunity backlogs.
-17. [Cracking the PM interview by Gayle Laakmann McDowell](https://gitlab.com/Floydimus/PM/raw/master/cracking-the-pm-interview-by-Gayle-Laakmann-McDowell.pptx)
+17. [Cracking the PM interview by Gayle Laakmann McDowell](https://gitlab.com/Floydimus/PM/raw/master/Assets/cracking-the-pm-interview-by-Gayle-Laakmann-McDowell.pptx)
 18. [A Product Manager’s Guide to Saying No](https://bit.ly/37vfDXJ)
 
 <a href="#top">⮝</a>
@@ -802,27 +815,5 @@ You need to build many things because you do not know what will work. So having 
 4. Identifying the problem is the genius
 5. Don&#39;t be fake Steve Jobs; iterate and talk to customers
 6. Ask a specific customer what they want and make it (if it makes sense for your KPI)
-
-<a href="#top">⮝</a>
-
-# The Kano model
-
-<img src="the-kano-model.png" width="500" height="500">
-
-<a href="#top">⮝</a>
-
-# Product market fit
-
-<img src="product-market-fit.png" width="500" height="350">
-
-# Case studies and reports
-
-1. [Real-Time Payments Systems And Third Party Access - A perspective from Google Payments](https://gitlab.com/Floydimus/PM/raw/master/Real-Time-Payments-Systems-And-Third-Party-Access-A-perspective-from-Google-Payments.pdf)
-2. [Douyin (Chinese Tiktok) Data Report](https://bit.ly/38ELEwL) via [Katherine Wu](https://bit.ly/2RSKB5x)
-3. [Overview of the innovative B2C business models in China](https://bit.ly/2RQtiCi) via [Fung Business Intelligence](https://bit.ly/2U0f58k)
-4. [Uber Eats: How To Ethically Use Scarcity To Increase Sales](https://bit.ly/36sJ1wG) via [Growth.Design](https://bit.ly/2vpBHFc)
-5. [The State Of Startup Funding In India: DataLabs’ Annual Indian Tech Startup Funding Report Decodes It All](https://bit.ly/30UM2V6)
-6. [Story of a Feature 20200115v1](https://gitlab.com/Floydimus/PM/raw/master/story-of-a-feature-20200115v1.pdf) by [Amul Badjatya](https://bit.ly/37woloz)
-7. [Holobase: Analysis of Chinese startups in English](https://bit.ly/2tJnQcr)
 
 <a href="#top">⮝</a>
