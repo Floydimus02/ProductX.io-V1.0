@@ -9,12 +9,11 @@
     - [Product management skills and experience](#product-management-skills-and-experience)
     - [Behavioural](#behavioural)
     - [Leadership skills](#leadership-skills)
-    - [Product questions](#product-questions)
+    - [Product ](#product)
     - [Technical](#technical)
     - [Analytical](#analytical)
-    - [Miscellaneous questions](#miscellaneous-questions)
+    - [Miscellaneous](#miscellaneous)
     - [Asking questions](#asking-questions)
-- [Some notes of product manager hiring](#some-notes-of-product-manager-hiring)
 - [Courses and Tutorials](#courses-and-tutorials)
 - [KPIs and Metrics](#kpis-and-metrics)
 - [Tools and resources](#tools-and-resources)
@@ -51,8 +50,11 @@
 
 # About
 
-This project is an effort to collate and publish all the knowledge, tools and resources which can help you grow in the field of Product Management.  
-Curated and managed by owner of this repository. If you wish to add something to this list write to me [![](https://img.shields.io/badge/-%40Floydimus-Black.svg?style=flat)](mailto:hello@prismo.net)
+This project is an effort to collate and publish all the knowledge, tools and resources which can help you enter and grow in the field of Product Management. Curated and managed by owner of this repository.  
+
+I have made sure to link content to their original source. However, due to human error, chances are I might have missed some. So if you find any such content which needs to be linked to original source, mention credits, rectify typos or mistakes or add something new to this list write to me [![](https://img.shields.io/badge/-%40Floydimus-Black.svg?style=flat)](mailto:hello@prismo.net)
+
+Thank you and happy learning! :)
 
 <a href="#top">⮝</a>
 
@@ -77,9 +79,17 @@ Curated and managed by owner of this repository. If you wish to add something to
 
 ## My top picks
 
-[Cole Mercer](https://www.colemercer.com/pmquestions)  
-[Product Management Exercises](https://productmanagementexercises.com)  
-[Product Management Interview](https://thepminterview.com)
+1. [Cole Mercer](https://www.colemercer.com/pmquestions)  
+2. [Product Management Exercises](https://productmanagementexercises.com)  
+3. [Product Management Interview](https://thepminterview.com)  
+4. [Some notes of product manager hiring by Diwakar Kaushik](https://bit.ly/2O0TtoE)
+5. [How to crush product management case interviews (pt.1/2) by Sarthak Handa](https://bit.ly/36AgxkI)
+6. [How to crush product management case interviews (pt.2/2) by Sarthak Handa](https://bit.ly/2GslFN6)
+7. [Pramp: Practive Live Interviews](https://bit.ly/2uDSxQ0)
+8. [Associate Product Manager (APM) programs](https://bit.ly/30UMtyI)
+9. [Perfect PM Interview Practice — Ryan Hill, Founder of APMList](https://bit.ly/37FL5mt)
+10. [11 Revealing Product Manager Interview Questions](https://bit.ly/2GsNuEN)
+
 
 ## Type of questions
 
@@ -172,7 +182,7 @@ Successful product managers must be skilled at leading a cross-functional team. 
 18. What would you do to get a team to stick to a schedule?
 19. What is the difference between leadership and management?
 
-## Product questions
+## Product
 
 1. How would you prioritize resources when you have two important things to do but can&#39;t do them both?
 2. Describe a scenario, which required you to say no to an idea or project.
@@ -198,11 +208,15 @@ Successful product managers must be skilled at leading a cross-functional team. 
 
 ## Technical
 
-1. Our engineering teams are pretty used to employing x methodologies. What is your opinion of them? Have you used them in the past?
-2. What is the importance of engineers and technical teams as stakeholders? How do you integrate them into the overall product vision?
-3. Can you provide an example where a technical solution you or your team designed became a commercial product?
-4. How do you ensure that market-oriented teams fully understand technical challenges?
-5. When are Bayesian methods more appropriate than &quot;Artificial Intelligence&quot; techniques for predictive analytics?
+1. [Designing Instagram](https://bit.ly/37upHjD)
+2. [Designing a URL Shortening service like TinyURL](https://bit.ly/36sJDSP)
+3. [General Technical questions](https://bit.ly/2Gsjk4y)
+4. [The System Design Primer](https://bit.ly/3aIDyFb)
+5. How do you ensure that market-oriented teams fully understand technical challenges?
+6. When are Bayesian methods more appropriate than &quot;Artificial Intelligence&quot; techniques for predictive analytics?
+7. Our engineering teams are pretty used to employing x methodologies. What is your opinion of them? Have you used them in the past?
+8. What is the importance of engineers and technical teams as stakeholders? How do you integrate them into the overall product vision?
+9. Can you provide an example where a technical solution you or your team designed became a commercial product?
 
 ## Analytical
 
@@ -214,7 +228,7 @@ Successful product managers must be skilled at leading a cross-functional team. 
 6. If you want to build the world&#39;s most popular mobile messaging product, and you need to estimate how much network bandwidth would be used in a year. How would you go about doing this?
 7. \_\_\_\_ metrics are down. How would you go about determining the root cause?
 
-## Miscellaneous questions
+## Miscellaneous
 
 1. When launching a new feature, how do you manage risk?
 2. How do you say no to people?
@@ -277,7 +291,7 @@ Here are some questions you can ask to learn more about the company and the role
 2. How do you develop your product roadmap?
 3. How does product management work with executive leadership?
 4. What type of customer research do you conduct and how often?
-5. What do your customers say they [love most](https://blog.aha.io/the-10-building-blocks-of-lovability/) (and least) about the product?
+5. What do your customers say they [love most](https://bit.ly/30Twv8c) (and least) about the product?
 6. How are releases managed?
 7. How often are new features released?
 8. What is the best thing about being a product manager here?
@@ -286,25 +300,14 @@ Here are some questions you can ask to learn more about the company and the role
 
 <a href="#top">⮝</a>
 
-# Some notes of product manager hiring
-
-1. Similar industry experience: If you are too rigid on hiring PMs who have done it. Work in past, Beware! She may get to delivery fast but does not give any guarantee that she will fix the unknown product problems of growth, retention and user behaviour etc. for your setup. So, be open for PMs who have done different things and have tried well in solving problems, which they were totally unexposed to in past. PMs job is such that even if you have done the same thing for years, every now and then you will face problems that you have never seen. Remember, most times you want your PMs to be helping build a future that is not seen yet. So ability to solve newer Set of problems with limited context can be better than having all the context in the world (which comes with strong biases as well)
-2. Product management Experience: Past PM, experience gets PMs to speed fast but hiring only Ex-PMs is blinding yourself to a large group of potential PMs out there. There are variety of problem-solving roles with different names, especially in small &amp; mid-sized companies. Entrepreneurs make great PM, So do operations ninjas who understand tech and are 1st principles driven, Engineers who get excited by business and growth too, Designers who understand the user and design vs art too. Therefore, if you are looking at the term &#39;product manager&#39; in CVs and rejecting people on not finding it, you are missing a large chunk of brilliant folks out there.
-3. Interview Process (hard skills): Many a times, start-ups have random interview process for PMs where a lot of people meet PMs, ask them for guesstimates, ask them problems related to their product, ask them to build some app and assess how &#39;smart&#39; one is. The process is either too easy/generic which makes anyone a PM or it is too specific/tough where we are Seeking exact ideas and answers. The trick here is the homework before hunting PMs. Try to be as clear as you can be on the kind of problem this role will solve. PM needs to work with variety of aspects - data, research; engineering, design, strategy, project management, operations, business and each PM will have only some of those skills. Most times PMs do most of it, but not being clear beforehand will not help you with the hiring. Once you know this, it is easier to define the interview process, and set expectations, and chances of getting a right fit are more. In addition, make the PM meet as many people that she will be expected to work with.
-4. Interview process (soft skills): Do not ignore fitment at all and be very open about explaining the (true) culture of your organisation. If you are an early age company, it is certain that the setup would be messy and those who look for an organised place will suffer. If you have a flat org, those who are looking for fancy growth designations will suffer. So, be clear. Interestingly, if you try to paint the real scary picture, you will find people who get excited.
-5. Be diverse: Force fit diversity rules in your process! If you have teams in different areas, do not just hire for a location. Try to get at both areas. Same with gender, try to interview both women and men for your roles. Why, 2 reasons:  
-        a. This is the right thing to do!  
-        b. Diversity gives you coverage.
-
-The PMs talk data but inherently there are biases that sneak in and it takes years for PMs to realise how biased they are while building products. A diverse set of people allow you to build products with more perspectives.
-
-<a href="#top">⮝</a>
-
 # Courses and tutorials
 
 1. [Become a Product Manager | Learn the Skills & Get the Job - Cole Mercer and Evan Kimbrell](https://bit.ly/2YLNA63)
 2. [Practice Product Management interviews](https://bit.ly/2yxJH6q)
 3. [Exponent](https://bit.ly/2kZxhjg)
+4. [A Guide to Assembling a Product Roadmap](https://bit.ly/2TZwlKQ)
+5. [Learn & Become a (Better) Product Manager](https://bit.ly/36nlUn6)
+6. [Growth Loops are the New Funnels](https://bit.ly/2uzW81E)
 
 <a href="#top">⮝</a>
 
@@ -361,6 +364,13 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 17. [Dark UX patterns](https://bit.ly/2Fvsxt2)
 18. [User On-boarding Teardown](https://bit.ly/1tOARs5)
 19. [InVision](https://bit.ly/1WSvDtn)
+20. [Most popular product management tools](https://bit.ly/312iwwP)
+21. [Product Board](https://bit.ly/2O1oc4Z)
+22. [Template to refine the idea](https://bit.ly/36zG4ul)
+23. [The Top 10 Productivity apps to help make 2020 the best year of your life!](https://bit.ly/37sI5tu)
+24. [Moz: There's a smarter way to do SEO.](https://bit.ly/30UG3jn)
+25. [ahrefs: Tools to grow your search traffic, research your competitors and monitor your niche](http://bit.ly/36vSFP4)
+26. [Majestic: Backlink checker](http://bit.ly/30X0qw5)
 
 <a href="#top">⮝</a>
 
@@ -431,6 +441,10 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 7. [Women in Product](https://bit.ly/2lQcH54)
 8. [Introduction to the Product Management Discipline](https://bit.ly/2lQWexy)
 9. [Silicon Valley Product Group | Insight blog](https://bit.ly/2lZG19e)
+10. [Xplainerr - Consume Information & Not News](https://bit.ly/38LAs1v)
+11. [Think. Share. Learn. by StellarPeers](https://bit.ly/2NZyXVk)
+12. [The Ken](https://bit.ly/2Rrw8yq)
+13. [Product Management Insider](https://bit.ly/38B8jKi)
 
 <a href="#top">⮝</a>
 
@@ -459,6 +473,16 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 6. [A product manager’s bookshelf](https://bit.ly/2sLiJYC)
 7. [So You Just Became a Product Manager…](https://bit.ly/2ZMLHU4)
 8. [How Story Telling Taught Me My First Product Management Skill?](https://bit.ly/35nJ4cu)
+9. [How Uber is driving the welfare of driver-partners](https://bit.ly/38Juzl8)
+10. [Uber zooms focus on safety; pilots new features in India including audio recording](https://bit.ly/2TX8Mm4)
+11. [India1, Avocado Startups & Product-Market Fit](https://bit.ly/2GpqRBd)
+12. [India2, English Tax and Building for the Next Billion Users](https://bit.ly/2TYpj9l)
+13. [Making Your Product A Habit: The Hook Framework](https://bit.ly/36qbpiZ)
+14. [Your first 90 days as CTO or VP Engineering](https://bit.ly/2uDRuj2)
+15. [Your Life is Driven by Network Effects](https://bit.ly/38KOtfY)
+16. [Productivity (without a good memory)](https://bit.ly/2TUhsJY)
+17. [12 Things about Product-Market Fit](https://bit.ly/2RurYWE)
+18. [Where Will the Next Big Wave of Internet Users Come From?](https://bit.ly/2uF3ZuL)
 
 <a href="#top">⮝</a>
 
@@ -650,12 +674,14 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 92.	The Lean Startup Book by Eric Ries
 93.	Radical Candor: How to Get What You Want by Saying What You Mean Book by Kim Scott
 94.	Unlocking the Customer Value Chain: How Decoupling Drives Consumer Disruption Book by Greg Piechota and Thales S. Teixeira
+95.	Hello, My Name Is Awesome: How to Create Brand Names That Stick by Alexandra Watkins
+96.	Start at the End: How to Build Products That Create Change by Matt Wallaert
+97.	[Intercom on Product Management](https://bit.ly/2U5rfgt)
+98.	The Professional Product Owner: Leveraging Scrum as a Competitive Advantage by Don McGreal and Ralph Jocham
 
 <a href="#top">⮝</a>
 
 # Videos
-
-## YouTube
 
 1. [Product Strategy is About Saying No - Des Traynor - Business of Software](https://bit.ly/2k4FhPD)
 2. [Amazon&#39;s 14 Leadership Principles via Jeff Bezos](https://bit.ly/2z2wY8j)
@@ -666,12 +692,12 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 7. [Microsoft PM: Jenny Lee&#39;s Take on &quot;How to Get Started on a Side Project&quot; | The PM Guy](https://bit.ly/2lHziR8)
 8. [Infoshare 2019: Johnny Quach - Growth Culture at AirHelp](http://bit.ly/2n5qndr)
 9. [Why Product Managers Hate Product Management](http://bit.ly/2oI3lK0)
-
-## Vimeo
-
-1. [10x Not 10%: Product management by orders of magnitude by Ken Norton](https://bit.ly/29kEuly)
-2. [Rapid Prototyping &amp; Product Management by Tom Chi](https://bit.ly/2lCf5fn)
-3. [Marty Cagan](https://bit.ly/2kyrZLA)
+10. [10x Not 10%: Product management by orders of magnitude by Ken Norton](https://bit.ly/29kEuly)
+11. [Rapid Prototyping &amp; Product Management by Tom Chi](https://bit.ly/2lCf5fn)
+12. [Marty Cagan](https://bit.ly/2kyrZLA)
+13. [Embrace Your Imposter Syndrome](https://bit.ly/37FJ1uJ)
+14. [Why design should include everyone](https://bit.ly/2GqiDZF)
+15. [Design presentation from founder of Sakchi at Pune Design Festival](https://bit.ly/38EFZGY)
 
 <a href="#top">⮝</a>
 
@@ -682,6 +708,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 3. [How do you know when to cut corners to get a product out the door?](https://bit.ly/32lkHez)
 4. [How do you know a product is well-designed?](https://bit.ly/2MIPG08)
 5. [How to answer the Product Manager Estimation questions](https://bit.ly/328swUA)
+6. [4 Practice Case-Studies for your Product Management interview](https://bit.ly/2t1mM3d)
 
 <a href="#top">⮝</a>
 
@@ -715,6 +742,7 @@ How do you do that?
 15. [Lewis C. Lin's 2 Week Product Management Interview Preparation Plan (Provided by Decode and Conquer: Answers to PM Interviews)](http://bit.ly/2kNrAVS)
 16. A good product roadmap is a polestar for product teams. It keeps us connected to the longer-term vision so that we don’t get lost in the day-to-day. It’s the strategic counterpart to task lists and opportunity backlogs.
 17. [Cracking the PM interview by Gayle Laakmann McDowell](https://gitlab.com/Floydimus/PM/raw/master/cracking-the-pm-interview-by-Gayle-Laakmann-McDowell.pptx)
+18. [A Product Manager’s Guide to Saying No](https://bit.ly/37vfDXJ)
 
 <a href="#top">⮝</a>
 
@@ -787,8 +815,14 @@ You need to build many things because you do not know what will work. So having 
 
 <img src="product-market-fit.png" width="500" height="350">
 
-# Case studies
+# Case studies and reports
 
 1. [Real-Time Payments Systems And Third Party Access - A perspective from Google Payments](https://gitlab.com/Floydimus/PM/raw/master/Real-Time-Payments-Systems-And-Third-Party-Access-A-perspective-from-Google-Payments.pdf)
+2. [Douyin (Chinese Tiktok) Data Report](https://bit.ly/38ELEwL) via [Katherine Wu](https://bit.ly/2RSKB5x)
+3. [Overview of the innovative B2C business models in China](https://bit.ly/2RQtiCi) via [Fung Business Intelligence](https://bit.ly/2U0f58k)
+4. [Uber Eats: How To Ethically Use Scarcity To Increase Sales](https://bit.ly/36sJ1wG) via [Growth.Design](https://bit.ly/2vpBHFc)
+5. [The State Of Startup Funding In India: DataLabs’ Annual Indian Tech Startup Funding Report Decodes It All](https://bit.ly/30UM2V6)
+6. [Story of a Feature 20200115v1](https://gitlab.com/Floydimus/PM/raw/master/story-of-a-feature-20200115v1.pdf) by [Amul Badjatya](https://bit.ly/37woloz)
+7. [Holobase: Analysis of Chinese startups in English](https://bit.ly/2tJnQcr)
 
 <a href="#top">⮝</a>
