@@ -262,8 +262,7 @@ Best to lead conversations with empathy and know the narrative you are driving. 
 6. We noticed that (X metric) has dropped X%, what do you do?  
 (Really looking for the interviewee to ask me more details rather than conjure up a solution)
 7. Walk me through a time when you had to learn an industry on the job, be specific.
-8. You are working with a SME expert and suspect/confirm that that person is being withholding because they fear a process change, how do you respond?
-9. If not listed on the resume, I will ask them to walk me through metrics they were responsible for.
+8. You are working with a SME expert and suspect/confirm that that person is being withholding because they fear a process change, how do you respond? If not listed on the resume, I will ask them to walk me through metrics they were responsible for.
 10. Why our company? Why this product?
 11. I will frame up two different enhancements we may be considering and ask the interviewee which of the two they would choose and why.  
 (Again hoping they ask questions for clarity but can independently navigate this enough to prove they did some homework ahead of the interview).
@@ -731,7 +730,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 1. [Interview guides](https://bit.ly/2lCn4tc)
 2. Feature flags and release trains
 3. Self-service model eliminates hand offs. It is great for scaling but runs on trust. This model enables you to do things yourself. However, other teams support you.
-4. Trust \&gt; Control. You get control indirectly via trust
+4. Trust > Control. You get control indirectly via trust
 5. If everything is under control then you are going too slow
 6. Limit blast radius and roll out to 1% of users so not everybody is impacted. Therefore, whatever happens happens to small part of product to a small number of users for a short period
 7. A product with zero bugs is a bad product.
