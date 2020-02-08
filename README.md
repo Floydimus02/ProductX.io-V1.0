@@ -838,3 +838,5 @@ You need to build many things because you do not know what will work. So having 
 6. Ask a specific customer what they want and make it (if it makes sense for your KPI)
 
 <a href="#top">⮝</a>
+
+[.](<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPHEMB39WY"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());  gtag('config', 'G-YPHEMB39WY');</script>)
