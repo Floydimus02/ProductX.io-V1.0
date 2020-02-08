@@ -85,12 +85,15 @@ Thank you and happy learning! :)
 2. [Product Management Exercises](https://productmanagementexercises.com)  
 3. [Product Management Interview](https://thepminterview.com)  
 4. [Some notes of product manager hiring by Diwakar Kaushik](https://bit.ly/2O0TtoE)
-5. [How to crush product management case interviews (pt.1/2) by Sarthak Handa](https://bit.ly/36AgxkI)
-6. [How to crush product management case interviews (pt.2/2) by Sarthak Handa](https://bit.ly/2GslFN6)
+5. How to crush product management case interviews by Sarthak Handa [Part 1/2](https://bit.ly/36AgxkI) and [Part 2/2](https://bit.ly/2GslFN6)
+6. [How to prepare for Product Management interviews?](https://bit.ly/3blTPAo)
 7. [Pramp: Practive Live Interviews](https://bit.ly/2uDSxQ0)
 8. [Associate Product Manager (APM) programs](https://bit.ly/30UMtyI)
 9. [Perfect PM Interview Practice — Ryan Hill, Founder of APMList](https://bit.ly/37FL5mt)
 10. [11 Revealing Product Manager Interview Questions](https://bit.ly/2GsNuEN)
+11. [Product Design question on Twitter by Sriram Krishnan](https://bit.ly/2viwdM9)
+12. [Some engineering hot takes](https://bit.ly/39jwDRu)
+13. [Breakout List 2019: Great Companies To Apply To](https://bit.ly/3bkSJEX)
 
 
 ## Type of questions
@@ -219,6 +222,7 @@ Successful product managers must be skilled at leading a cross-functional team. 
 7. Our engineering teams are pretty used to employing x methodologies. What is your opinion of them? Have you used them in the past?
 8. What is the importance of engineers and technical teams as stakeholders? How do you integrate them into the overall product vision?
 9. Can you provide an example where a technical solution you or your team designed became a commercial product?
+10. [40 Key Computer Science Concepts Explained In Layman’s Terms](https://bit.ly/2S7bILE)
 
 ## Analytical
 
@@ -383,6 +387,11 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 26. [Majestic: Backlink checker](http://bit.ly/30X0qw5)
 27. [KANO Model](https://gitlab.com/Floydimus/PM/raw/master/Assets/the-kano-model.png)
 28. [Product Market Fit](https://gitlab.com/Floydimus/PM/raw/master/Assets/product-market-fit.png)
+29. [Customer Journey Map PowerPoint Templates](https://bit.ly/37bbDdW)
+30. [Google Search Engine for Datasets](https://bit.ly/3bg58dj)
+31. [Guide to User Interview Questions](https://bit.ly/39tDV5h)
+32. [Open Product Management by Product Hired](https://bit.ly/2SqvbG5)
+33. [Turn great ideas into great ads. Creative hub by Facebook](https://bit.ly/377Ps8z)
 
 <a href="#top">⮝</a>
 
@@ -486,6 +495,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 96.	Start at the End: How to Build Products That Create Change by Matt Wallaert
 97.	[Intercom on Product Management](https://bit.ly/2U5rfgt)
 98.	The Professional Product Owner: Leveraging Scrum as a Competitive Advantage by Don McGreal and Ralph Jocham
+99.	[The Growth Handbook](https://bit.ly/31DpQiA)
 
 <a href="#top">⮝</a>
 
@@ -518,6 +528,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 5. [The State Of Startup Funding In India: DataLabs’ Annual Indian Tech Startup Funding Report Decodes It All](https://bit.ly/30UM2V6)
 6. [Story of a Feature 20200115v1](https://gitlab.com/Floydimus/PM/raw/master/Assets/story-of-a-feature-20200115v1.pdf) by [Amul Badjatya](https://bit.ly/37woloz)
 7. [Holobase: Analysis of Chinese startups in English](https://bit.ly/2tJnQcr)
+8. [Our World in Data](https://bit.ly/38e8pI4)
+9. [Tech in 2020: Standing On The Shoulders Of Giants](https://bit.ly/39otPTb)
 
 <a href="#top">⮝</a>
 
@@ -536,6 +548,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 11. [Think. Share. Learn. by StellarPeers](https://bit.ly/2NZyXVk)
 12. [The Ken](https://bit.ly/2Rrw8yq)
 13. [Product Management Insider](https://bit.ly/38B8jKi)
+14. [Breakout Startups](https://bit.ly/38bIG2O)
 
 <a href="#top">⮝</a>
 
@@ -574,6 +587,11 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 16. [Productivity (without a good memory)](https://bit.ly/2TUhsJY)
 17. [12 Things about Product-Market Fit](https://bit.ly/2RurYWE)
 18. [Where Will the Next Big Wave of Internet Users Come From?](https://bit.ly/2uF3ZuL)
+19. [Can A ‘Doubt Button’ On WhatsApp Curb Fake News Menace?](https://bit.ly/2SrS1NB)
+20. [WhatsApp fake news detection system (UX approach)](https://bit.ly/3bo8PNS)
+21. [How to redesign, step by step guide](https://bit.ly/2H5Pe7o)
+22. [First principle approach in building startups and products](https://bit.ly/2vjTvRR)
+23. [The Deep Tech Behind Estimating Food Preparation Time](https://bit.ly/2H3ZblA)
 
 <a href="#top">⮝</a>
 
@@ -703,6 +721,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 66. [Tobi Lütke](https://bit.ly/2pX9t0k)
 67. [Tren Griffin](https://bit.ly/2lZaQev)
 68. [Venkatesh Rao](https://bit.ly/2m5W7y8)
+69. [Mj](https://bit.ly/2SqpAzz)
 
 <a href="#top">⮝</a>
 
@@ -756,6 +775,8 @@ How do you do that?
 16. A good product roadmap is a polestar for product teams. It keeps us connected to the longer-term vision so that we don’t get lost in the day-to-day. It’s the strategic counterpart to task lists and opportunity backlogs.
 17. [Cracking the PM interview by Gayle Laakmann McDowell](https://gitlab.com/Floydimus/PM/raw/master/Assets/cracking-the-pm-interview-by-Gayle-Laakmann-McDowell.pptx)
 18. [A Product Manager’s Guide to Saying No](https://bit.ly/37vfDXJ)
+19. [Product Launches and Risk: A Tough Teacher](https://bit.ly/2SaLmbm)
+20. In Product Design or favourite Product quesstion, it is also a good idea to prepare 1/2 prodcuts tha are not well-known. If you're allowed to pick a product to discuss, it's a good idea to go for one of those - the interviewer has less information about it and it's easier for them to assess your approach as novel. Also, for well-know products, the interviewer has probably head the same ideas from dozens of candidates before, so it's hard for you to stand out.
 
 <a href="#top">⮝</a>
 
