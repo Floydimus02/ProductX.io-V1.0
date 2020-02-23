@@ -24,6 +24,7 @@
 - [Blogs and Newsletters](#blogs-and-newsletters)
 - [Podcasts](#podcasts)
 - [Articles](#articles)
+- [Interesting social threads](#interesting-social-threads)
 - [Communities](#communities)
     - [Websites](#websites)
     - [Facebook](#facebook)
@@ -392,110 +393,115 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 31. [Guide to User Interview Questions](https://bit.ly/39tDV5h)
 32. [Open Product Management by Product Hired](https://bit.ly/2SqvbG5)
 33. [Turn great ideas into great ads. Creative hub by Facebook](https://bit.ly/377Ps8z)
+34. [Heedzy: Download app reviews from the iTunes app store & Google Play](https://bit.ly/2Vg5ESQ)
+35. [Building great products is hard](https://bit.ly/2SRq4jG)
+36. [Weekly schedule template for Product Managers](https://bit.ly/39U7ddl)
 
 <a href="#top">⮝</a>
 
 # Books
 
-1.	42 Rules of Product Management: Learn the Rules of Product Management from Leading Experts from Around the World Book by Brian Lawley and Greg Cohen
-2.	Ahead of the Curve: Two Years at Harvard Business School Book by Philip Delves Broughton
-3.	Algorithms to Live By: The Computer Science of Human Decisions Book by Brian Christian and Tom Griffiths
-4.	An Astronaut's Guide to Life on Earth Book by Chris Hadfield
-5.	Badass: Making Users Awesome Book by Kathy Sierra
-6.	Blink: The Power of Thinking Without Thinking Book by Malcolm Gladwell
-7.	Blitzscaling: The Lightning-Fast Path to Building Massively Valuable Companies Book by Chris Yeh and Reid Hoffman
-8.	Blue Ocean Strategy Book by Renée Mauborgne and W. Chan Kim
-9.	Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers Book by Alexander Osterwalder and Yves Pigneur
-10.	Contagious: Why Things Catch On Book by Jonah Berger
+1.	42 Rules of Product Management: Learn the Rules of Product Management from Leading Experts from Around the World by Brian Lawley and Greg Cohen
+2.	Ahead of the Curve: Two Years at Harvard Business School by Philip Delves Broughton
+3.	Algorithms to Live By: The Computer Science of Human Decisions by Brian Christian and Tom Griffiths
+4.	An Astronaut's Guide to Life on Earth by Chris Hadfield
+5.	Badass: Making Users Awesome by Kathy Sierra
+6.	Blink: The Power of Thinking Without Thinking by Malcolm Gladwell
+7.	Blitzscaling: The Lightning-Fast Path to Building Massively Valuable Companies by Chris Yeh and Reid Hoffman
+8.	Blue Ocean Strategy by Renée Mauborgne and W. Chan Kim
+9.	Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers by Alexander Osterwalder and Yves Pigneur
+10.	Contagious: Why Things Catch On by Jonah Berger
 11.	Critical Chain Novel by Eliyahu M. Goldratt
-12.	Dare to Lead: Brave Work. Tough Conversations. Whole Hearts. Book by Brené Brown
-13.	Dataclysm: Love, Sex, Race, and Identity--What Our Online Lives Tell Us about Our Offline Selves Book by Christian Rudder
-14.	Decode and Conquer: Answers to Product Management Interviews Book by Lewis C. Lin
-15.	Delivering Happiness: A Path to Profits, Passion, and Purpose Book by Tony Hsieh
+12.	Dare to Lead: Brave Work. Tough Conversations. Whole Hearts. by Brené Brown
+13.	Dataclysm: Love, Sex, Race, and Identity--What Our Online Lives Tell Us about Our Offline Selves by Christian Rudder
+14.	Decode and Conquer: Answers to Product Management Interviews by Lewis C. Lin
+15.	Delivering Happiness: A Path to Profits, Passion, and Purpose by Tony Hsieh
 16.	Design of Business - Roger Martin
-17.	Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability Book by Steve Krug
+17.	Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability by Steve Krug
 18.	Drive: The Surprising Truth About What Motivates Us - Daniel H. Pink
-19.	Effective Decision-Making: How to make better decisions under uncertainty and pressure Book by Edoardo Binda Zane
-20.	Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future Book by Ashlee Vance
-21.	Empire: The Life, Legend, and Madness of Howard Hughes Book by Donald L. Barlett and James B. Steele
+19.	Effective Decision-Making: How to make better decisions under uncertainty and pressure by Edoardo Binda Zane
+20.	Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future by Ashlee Vance
+21.	Empire: The Life, Legend, and Madness of Howard Hughes by Donald L. Barlett and James B. Steele
 22.	Escaping the Build Trap: How Effective Product Management Creates Real Value - Melissa Perri
-23.	Essentialism: The Disciplined Pursuit of Less Book by Greg McKeown
-24.	Experiments with People: Revelations from Social Psychology Book by Aiden P. Gregg, Kurt P. Frey, and Robert Abelson
-25.	Finding Allies, Building Alliances: 8 Elements that Bring - and Keep - People Together book by  Mike Leavitt, Rich McKeown, Bloodworth and Clayton M. Christensen
-26.	Getting Things Done: The Art of Stress-Free Productivity Book by David Allen
-27.	Good Strategy Bad Strategy: The Difference and Why It Matters Book by Richard P. Rumelt
-28.	Hacking Growth: How Today's Fastest-Growing Companies Drive Breakout Success Book by Morgan Brown and Sean Ellis
+23.	Essentialism: The Disciplined Pursuit of Less by Greg McKeown
+24.	Experiments with People: Revelations from Social Psychology by Aiden P. Gregg, Kurt P. Frey, and Robert Abelson
+25.	Finding Allies, Building Alliances: 8 Elements that Bring - and Keep - People Together by  Mike Leavitt, Rich McKeown, Bloodworth and Clayton M. Christensen
+26.	Getting Things Done: The Art of Stress-Free Productivity by David Allen
+27.	Good Strategy Bad Strategy: The Difference and Why It Matters by Richard P. Rumelt
+28.	Hacking Growth: How Today's Fastest-Growing Companies Drive Breakout Success by Morgan Brown and Sean Ellis
 29.	Hooked: A Guide to Building Habit-Forming Technology - Nir Eyal
-30.	How Google Works book by Eric Schmidt and Jonathan Rosenberg
-31.	In The Plex: How Google Thinks, Works, and Shapes Our Lives Book by Steven Levy
-32.	INSPIRED: How to Create Tech Products Customers Love Book by Marty Cagan
-33.	Jack Welch and the G.E. Way: Management Insights and Leadership Secrets of the Legendary CEO Book by Robert Slater
-34.	Lean Analytics: Use Data to Build a Better Startup Faster Book by Alistair Croll and Benjamin Yoskovitz
-35.	Lean UX: Designing Great Products with Agile Teams Book by Jeff Gothelf and Josh Seiden
+30.	How Google Works by Eric Schmidt and Jonathan Rosenberg
+31.	In The Plex: How Google Thinks, Works, and Shapes Our Lives by Steven Levy
+32.	INSPIRED: How to Create Tech Products Customers Love by Marty Cagan
+33.	Jack Welch and the G.E. Way: Management Insights and Leadership Secrets of the Legendary CEO by Robert Slater
+34.	Lean Analytics: Use Data to Build a Better Startup Faster by Alistair Croll and Benjamin Yoskovitz
+35.	Lean UX: Designing Great Products with Agile Teams by Jeff Gothelf and Josh Seiden
 36.	Loyalty 3.0 - Rajat Paharia
-37.	Making Ideas Happen: Overcoming the Obstacles Between Vision and Reality Book by Scott Belsky
-38.	Management: Tasks, Responsibilities, Practices Book by Peter Drucker
-39.	Multipliers, Revised and Updated: How the Best Leaders Make Everyone Smarter Book by Liz Wiseman
-40.	Naked Statistics: Stripping the Dread from the Data Book by Charles Wheelan
-41.	Nudge: Improving Decisions About Health, Wealth, and Happiness Book by Cass Sunstein and Richard Thaler
-42.	Originals: How Non-Conformists Move the World Book by Adam Grant
+37.	Making Ideas Happen: Overcoming the Obstacles Between Vision and Reality by Scott Belsky
+38.	Management: Tasks, Responsibilities, Practices by Peter Drucker
+39.	Multipliers, Revised and Updated: How the Best Leaders Make Everyone Smarter by Liz Wiseman
+40.	Naked Statistics: Stripping the Dread from the Data by Charles Wheelan
+41.	Nudge: Improving Decisions About Health, Wealth, and Happiness by Cass Sunstein and Richard Thaler
+42.	Originals: How Non-Conformists Move the World by Adam Grant
 43.	Playing to Win: How Strategy Really Works - Alan G. Lafley and Roger Martin
-44.	Predictably Irrational: The Hidden Forces That Shape Our Decisions Book by Dan Ariely
-45.	Product Leadership: How Top Product Managers Launch Awesome Products and Build Successful Teams Book by Martin Eriksson, Nate Walkingshaw, and Richard Banfield
-46.	Product Roadmaps Relaunched: How to Set Direction while Embracing Uncertainty Book by Bruce McCarthy, C. Todd Lombardo, Evan Ryan, and Michael Connors
-47.	Running Lean: Iterate from Plan A to a Plan That Works Book by Ash Maurya
-48.	Smart Pricing: How Google, Priceline, and Leading Businesses Use Pricing Innovation for Profitability Book by Jagmohan Raju and Z. John Zhang
-49.	Smartcuts: How Hackers, Innovators, and Icons Accelerate Success Book by Shane Snow
-50.	Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days Book by Jake Knapp
-51.	Steve Jobs Book by Walter Isaacson
-52.	Subliminal: How Your Unconscious Mind Rules Your Behavior Book by Leonard Mlodinow
-53.	Subscription Marketing: Strategies for Nurturing Customers in a World of Churn Book by Anne Janzer
-54.	Talking to Humans: Success Starts with Understanding Your Customers Book by Frank Rimalovski and Giff Constable
-55.	The Biased Mind: How Evolution Shaped Our Psychology Including Anecdotes and Tips for Making Sound Decisions Book by Jérôme Boutang and Michel De Lara
-56.	The Design of Everyday Things Book by Don Norman
-57.	The Everything Store: Jeff Bezos and the Age of Amazon Book by Brad Stone
-58.	The Five Dysfunctions of a Team: A Leadership Fable Book by Patrick Lencioni
+44.	Predictably Irrational: The Hidden Forces That Shape Our Decisions by Dan Ariely
+45.	Product Leadership: How Top Product Managers Launch Awesome Products and Build Successful Teams by Martin Eriksson, Nate Walkingshaw, and Richard Banfield
+46.	Product Roadmaps Relaunched: How to Set Direction while Embracing Uncertainty by Bruce McCarthy, C. Todd Lombardo, Evan Ryan, and Michael Connors
+47.	Running Lean: Iterate from Plan A to a Plan That Works by Ash Maurya
+48.	Smart Pricing: How Google, Priceline, and Leading Businesses Use Pricing Innovation for Profitability by Jagmohan Raju and Z. John Zhang
+49.	Smartcuts: How Hackers, Innovators, and Icons Accelerate Success by Shane Snow
+50.	Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days by Jake Knapp
+51.	Steve Jobs by Walter Isaacson
+52.	Subliminal: How Your Unconscious Mind Rules Your Behavior by Leonard Mlodinow
+53.	Subscription Marketing: Strategies for Nurturing Customers in a World of Churn by Anne Janzer
+54.	Talking to Humans: Success Starts with Understanding Your Customers by Frank Rimalovski and Giff Constable
+55.	The Biased Mind: How Evolution Shaped Our Psychology Including Anecdotes and Tips for Making Sound Decisions by Jérôme Boutang and Michel De Lara
+56.	The Design of Everyday Things by Don Norman
+57.	The Everything Store: Jeff Bezos and the Age of Amazon by Brad Stone
+58.	The Five Dysfunctions of a Team: A Leadership Fable by Patrick Lencioni
 59.	The Goal Novel by Eliyahu M. Goldratt
-60.	The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers Book by Ben Horowitz
-61.	The innovator's dilemma Book by Clayton M. Christensen
-62.	The Invisible Gorilla: And Other Ways Our Intuitions Deceive Us Book by Christopher Chabris, Daniel J. Simons, and Daniel Simons
-63.	The Lean Product Playbook: How to Innovate with Minimum Viable Products and Rapid Customer Feedback Book by Dan Olsen
-64.	The Mom Test: How to talk to customers & learn if your business is a good idea when everyone is lying to you Book by Rob Fitzpatrick
-65.	The Nature of the Firm: Origins, Evolution, and Development Book by Ronald Coase
-66.	The PayPal Wars Book by Eric M. Jackson
+60.	The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers by Ben Horowitz
+61.	The innovator's dilemma by Clayton M. Christensen
+62.	The Invisible Gorilla: And Other Ways Our Intuitions Deceive Us by Christopher Chabris, Daniel J. Simons, and Daniel Simons
+63.	The Lean Product Playbook: How to Innovate with Minimum Viable Products and Rapid Customer Feedback by Dan Olsen
+64.	The Mom Test: How to talk to customers & learn if your business is a good idea when everyone is lying to you by Rob Fitzpatrick
+65.	The Nature of the Firm: Origins, Evolution, and Development by Ronald Coase
+66.	The PayPal Wars by Eric M. Jackson
 67.	The Phoenix Project Novel by Gene Kim, George Spafford, and Kevin Behr
-68.	The Power of Habit: Why We Do What We Do in Life and Business Book by Charles Duhigg
-69.	The Product Book: How to Become a Great Product Manager Book by Carlos González de Villaumbrosia and Josh Anon
-70.	The Product Manager's Survival Guide: Everything You Need to Know to Succeed as a Product Manager Book by Steven Haines
-71.	The Subconscious Mind In Business: A Six Hour Day For Executives Book by Robert Updegraff
-72.	Traction: A Startup Guide to Getting Customers Book by Gabriel Weinberg and Justin Mares
-73.	UX for Beginners: A Crash Course in 100 Short Lessons Book by Joel Marsh
-74.	Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy Book by Cathy O'Neil
-75.	Secrets of Sand Hill Road: Venture Capital and How to Get It Book by Scott Kupor
-76.	The Moonshot Game: Adventures of an Indian Venture Capitalist Book by Rahul Chandra
-77.	User Story Mapping: Discover the Whole Story, Build the Right Product Book by Jeff Patton and Peter Economy
-78.	High output management Book by Andrew Grove
-79.	Shoe Dog: A Memoir by the Creator of Nike Book by Phil Knight
-80.	Creativity, Inc.: Overcoming the Unseen Forces That Stand in the Way of True Inspiration Book by Amy Wallace and Edwin Catmull
-81.	Bad Blood: Secrets and Lies in a Silicon Valley Startup Book by John Carreyrou
-82.	Doing Data Science: Straight Talk from the Frontline Book by Cathy O'Neil and Rachel Schutt
-83.	Everybody Lies: Big Data, New Data, and What the Internet Can Tell Us About Who We Really Are Book by Seth Stephens-Davidowitz
-84.	Zero to One Book by Blake Masters and Peter Thiel
-85.	Competing Against Luck: The Story of Innovation and Customer Choice Book by Clayton Christensen, Taddy Hall, Karen Dillon and David S. Duncan
-86.	The Innovator's Solution: Creating and Sustaining Successful Growth Book by Clayton Christensen and Michael E. Raynor
-87.	Crossing the Chasm Book by Geoffrey Moore
-88.	Scaling Lean: Mastering the Key Metrics for Startup Growth Book by Ash Maurya
-89.	Measure What Matters: OKRs: The Simple Idea that Drives 10x Growth Book by John Doerr
-90.	Influence: Science and Practice Book by Robert Cialdini
-91.	Thinking, Fast and Slow Book by Daniel Kahneman
-92.	The Lean Startup Book by Eric Ries
-93.	Radical Candor: How to Get What You Want by Saying What You Mean Book by Kim Scott
-94.	Unlocking the Customer Value Chain: How Decoupling Drives Consumer Disruption Book by Greg Piechota and Thales S. Teixeira
+68.	The Power of Habit: Why We Do What We Do in Life and Business by Charles Duhigg
+69.	The Product Book: How to Become a Great Product Manager by Carlos González de Villaumbrosia and Josh Anon
+70.	The Product Manager's Survival Guide: Everything You Need to Know to Succeed as a Product Manager by Steven Haines
+71.	The Subconscious Mind In Business: A Six Hour Day For Executives by Robert Updegraff
+72.	Traction: A Startup Guide to Getting Customers by Gabriel Weinberg and Justin Mares
+73.	UX for Beginners: A Crash Course in 100 Short Lessons by Joel Marsh
+74.	Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy by Cathy O'Neil
+75.	Secrets of Sand Hill Road: Venture Capital and How to Get It by Scott Kupor
+76.	The Moonshot Game: Adventures of an Indian Venture Capitalist by Rahul Chandra
+77.	User Story Mapping: Discover the Whole Story, Build the Right Product by Jeff Patton and Peter Economy
+78.	High output management by Andrew Grove
+79.	Shoe Dog: A Memoir by the Creator of Nike by Phil Knight
+80.	Creativity, Inc.: Overcoming the Unseen Forces That Stand in the Way of True Inspiration by Amy Wallace and Edwin Catmull
+81.	Bad Blood: Secrets and Lies in a Silicon Valley Startup by John Carreyrou
+82.	Doing Data Science: Straight Talk from the Frontline by Cathy O'Neil and Rachel Schutt
+83.	Everybody Lies: Big Data, New Data, and What the Internet Can Tell Us About Who We Really Are by Seth Stephens-Davidowitz
+84.	Zero to One by Blake Masters and Peter Thiel
+85.	Competing Against Luck: The Story of Innovation and Customer Choice by Clayton Christensen, Taddy Hall, Karen Dillon and David S. Duncan
+86.	The Innovator's Solution: Creating and Sustaining Successful Growth by Clayton Christensen and Michael E. Raynor
+87.	Crossing the Chasm by Geoffrey Moore
+88.	Scaling Lean: Mastering the Key Metrics for Startup Growth by Ash Maurya
+89.	Measure What Matters: OKRs: The Simple Idea that Drives 10x Growth by John Doerr
+90.	Influence: Science and Practice by Robert Cialdini
+91.	Thinking, Fast and Slow by Daniel Kahneman
+92.	The Lean Startup by Eric Ries
+93.	Radical Candor: How to Get What You Want by Saying What You Mean by Kim Scott
+94.	Unlocking the Customer Value Chain: How Decoupling Drives Consumer Disruption by Greg Piechota and Thales S. Teixeira
 95.	Hello, My Name Is Awesome: How to Create Brand Names That Stick by Alexandra Watkins
 96.	Start at the End: How to Build Products That Create Change by Matt Wallaert
 97.	[Intercom on Product Management](https://bit.ly/2U5rfgt)
 98.	The Professional Product Owner: Leveraging Scrum as a Competitive Advantage by Don McGreal and Ralph Jocham
 99.	[The Growth Handbook](https://bit.ly/31DpQiA)
+100.    Nudge theory by Cass Sunstein and Richard Thaler
+101.    Games of Strategy by Avinash Dixit and Susan Skeath
 
 <a href="#top">⮝</a>
 
@@ -516,6 +522,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 13. [Embrace Your Imposter Syndrome](https://bit.ly/37FJ1uJ)
 14. [Why design should include everyone](https://bit.ly/2GqiDZF)
 15. [Design presentation from founder of Sakchi at Pune Design Festival](https://bit.ly/38EFZGY)
+16. [How to Build a Product Roadmap by Walmart Senior Product Manager](https://bit.ly/2T7o9pZ)
 
 <a href="#top">⮝</a>
 
@@ -549,6 +556,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 12. [The Ken](https://bit.ly/2Rrw8yq)
 13. [Product Management Insider](https://bit.ly/38B8jKi)
 14. [Breakout Startups](https://bit.ly/38bIG2O)
+15. [SVPG: Silicon Valley Product Group](https://bit.ly/2HNMgVC)
 
 <a href="#top">⮝</a>
 
@@ -592,6 +600,23 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 21. [How to redesign, step by step guide](https://bit.ly/2H5Pe7o)
 22. [First principle approach in building startups and products](https://bit.ly/2vjTvRR)
 23. [The Deep Tech Behind Estimating Food Preparation Time](https://bit.ly/2H3ZblA)
+24. [The Future of Product Management in the 2020s](https://bit.ly/2PwQ8P5)
+25. [The Alternative to Roadmaps](https://bit.ly/2HNdHib)
+26. [Great PMs don’t spend their time on solutions](https://bit.ly/32lepwI)
+27. [Developing a Product Mindset: A story of how we built Zivame.com's next-gen eCommerce experience](https://bit.ly/37QieLd)
+28. [Google’s Approach: How to Grow to 100 Million Users](https://bit.ly/2vbAqSa)
+29. [How to Write a Painless Product Requirements Document](https://bit.ly/2SRzGLl)
+30. [Problem Solving as a Product Manager](https://bit.ly/2SRJoNA)
+31. [The Silent Meeting Manifesto v1: Making meeting suck a little less](https://bit.ly/2PePqpu)
+32. [Finding Product Culture Fit](https://bit.ly/2HLLGY6)
+
+<a href="#top">⮝</a>
+
+# Interesting social threads
+
+1. [Aviral Bhatnagar on Swiggy's model via Linkedin](https://bit.ly/2wFoXLg)
+2. [Aviral Bhatnagar on OYO's model via Linkedin](https://bit.ly/38XZZFi)
+3. [Dhairya Gupta on OYO's model via Linkedin](https://bit.ly/38S83Hl)
 
 <a href="#top">⮝</a>
 
@@ -777,6 +802,7 @@ How do you do that?
 18. [A Product Manager’s Guide to Saying No](https://bit.ly/37vfDXJ)
 19. [Product Launches and Risk: A Tough Teacher](https://bit.ly/2SaLmbm)
 20. In Product Design or favourite Product quesstion, it is also a good idea to prepare 1/2 prodcuts tha are not well-known. If you're allowed to pick a product to discuss, it's a good idea to go for one of those - the interviewer has less information about it and it's easier for them to assess your approach as novel. Also, for well-know products, the interviewer has probably head the same ideas from dozens of candidates before, so it's hard for you to stand out.
+21. [Cracking the Product Manager Skills Cheat Sheet](https://gitlab.com/Floydimus/PM/raw/master/Assets/cracking-the-product-manager-skills-cheat-sheet.png)
 
 <a href="#top">⮝</a>
 
