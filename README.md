@@ -1,20 +1,5 @@
 # Table of contents:
 - [About](#about)
-- [Resume guide](#resume-guide)
-- [Interview approach](#interview-approach)
-- [Interview questions](#interview-questions)
-    - [My top picks](#my-top-picks)
-    - [Type of questions](#type-of-questions)
-    - [General background](#general-background)
-    - [Product management skills and experience](#product-management-skills-and-experience)
-    - [Behavioural](#behavioural)
-    - [Leadership skills](#leadership-skills)
-    - [Product ](#product)
-    - [Technical](#technical)
-    - [Analytical](#analytical)
-    - [Miscellaneous](#miscellaneous)
-    - [Mock problems](#mock-problems)
-    - [Asking questions](#asking-questions)
 - [Courses and Tutorials](#courses-and-tutorials)
 - [KPIs and Metrics](#kpis-and-metrics)
 - [Tools and resources](#tools-and-resources)
@@ -43,275 +28,37 @@
     - [Metrics](#metrics)
     - [Dev cycles](#dev-cycles)
     - [Pivot or iterate](#pivot-or-iterate)
+- [Get a job as a Product Manager](#get-a-job-as-a-product-manager)
+    - [Resume guide](#resume-guide)
+    - [Preparing for interview](#preparing-for-interview)
+    - [Where to apply](#where-to-apply)
+    - [How to apply](#how-to-apply)
+    - [Type of questions](#type-of-questions)
+    - [General background](#general-background)
+    - [Product management skills and experience](#product-management-skills-and-experience)
+    - [Behavioural](#behavioural)
+    - [Leadership skills](#leadership-skills)
+    - [Product ](#product)
+    - [Technical](#technical)
+    - [Analytical](#analytical)
+    - [Miscellaneous](#miscellaneous)
+    - [Asking questions](#asking-questions)
+    - [Mock problems](#mock-problems)
 <a name="headers"/>
 
 # About
 
 This project is an effort to collate and publish all the knowledge, tools and resources which can help you enter and grow in the field of Product Management. Curated and managed by owner of this repository - [![](https://img.shields.io/badge/Kashish%20Shah-Black.svg?style=flat)](https://www.linkedin.com/in/Floydimus)
 
-I have tried to best of my ability to link content to original soruce and mention credits wherever possible. To err is to human and there can be flaws in this repo too. So do write to me [![](https://img.shields.io/badge/-hello%40prismo.net-Black.svg?style=flat)](mailto:hello@prismo.net?subject=Product%20Management%20Repository) for any of the below incidents:
-- Add content (by you or something cool and helpful you came across on internet)
-- Notify me about any broken link
+I have tried to best of my ability to link content to original soruce and mention credits wherever possible. To err is to human and there can be flaws in this repo too. So do write to me at [![](https://img.shields.io/badge/-hello%40prismo.net-Black.svg?style=flat)](mailto:hello@prismo.net?subject=Product%20Management%20Repository) for any of the below incidents:
+- Add content (something cool and helpful you came across on internet)
+- Feature yourself (your original content)
+- Encountered a broken link
 - Outdated content
 - Missing source or credits
 - Typos and/or formatting mistakes
 
-
 Thank you and happy learning! :)
-
-<a href="#top">⮝</a>
-
-# Resume guide
-
-1. [Product Manager Resume - Sample and Complete Guide](https://bit.ly/2kKJ9FU)
-
-<a href="#top">⮝</a>
-
-# Interview approach
-
-1. Find the company/product you would like to work for/build
-2. Connect with insiders
-3. Target hiring manager/HR with cover letter
-4. Prepare as per the job description
-5. Know about the interviewer
-6. Use the product and try to understand the metrics used by the product
-
-<a href="#top">⮝</a>
-
-# Interview questions
-
-## My top picks
-
-1. [Cole Mercer](https://www.colemercer.com/pmquestions)  
-2. [Product Management Exercises](https://productmanagementexercises.com)  
-3. [Product Management Interview](https://thepminterview.com)  
-4. [Some notes of product manager hiring by Diwakar Kaushik](https://bit.ly/2O0TtoE)
-5. How to crush product management case interviews by Sarthak Handa [Part 1/2](https://bit.ly/36AgxkI) and [Part 2/2](https://bit.ly/2GslFN6)
-6. [How to prepare for Product Management interviews?](https://bit.ly/3blTPAo)
-7. [Pramp: Practive Live Interviews](https://bit.ly/2uDSxQ0)
-8. [Associate Product Manager (APM) programs](https://bit.ly/30UMtyI)
-9. [Perfect PM Interview Practice — Ryan Hill, Founder of APMList](https://bit.ly/37FL5mt)
-10. [11 Revealing Product Manager Interview Questions](https://bit.ly/2GsNuEN)
-11. [Product Design question on Twitter by Sriram Krishnan](https://bit.ly/2viwdM9)
-12. [Some engineering hot takes](https://bit.ly/39jwDRu)
-13. [Breakout List 2019: Great Companies To Apply To](https://bit.ly/3bkSJEX)
-
-
-## Type of questions
-
-1. General
-2. Behavioural
-3. Estimations
-4. Product Design
-5. Strategy
-
-## General background
-
-Most interviews start with some general questions. The purpose of these questions is for the interviewer to learn more about you and why you applied for the product management position.
-1. Tell me about yourself.
-2. How did you hear about this role?
-3. What interests you about this role?
-4. What are you looking for in a new position?
-5. Why do you want to leave your current job?
-6. What do you like most/least about your current job?
-7. Why do you want to work here?
-8. What are your career goals?
-9. Why should we hire you?
-10. What do you do in your spare time?
-11. Where do you see yourself in five years?
-12. What is the most difficult decision you have ever had to make?
-13. What do you need from your manager to be successful?
-14. How do you say no to people?
-15. What is one of the best ideas you have ever had?
-16. What is one of the worst ideas you have ever had?
-
-## Product management skills and experience
-
-The interviewer will want to understand how your past product management experience will translate into the new position. Expect to discuss common product management topics, such as setting strategy, creating product roadmaps, managing releases, gathering ideas, and defining features.
-
-Prepare answers to the following questions so you can effectively describe your experience:
-
-1. How would you explain product management to a stranger?
-2. Tell me about the product(s) you own.
-3. Who are the customers? How big is the customer base?
-4. What type of customer research do you conduct and how often?
-5. How do you develop product strategy?
-6. What inputs do you use to build your roadmap?
-7. How do you plan releases? What development methodology does your company follow?
-8. How often do you launch new features?
-9. Where do ideas for new features come from? How do you decide which ones to build?
-10. Take me through how you manage a feature from conception to launch.
-11. Tell me about the most successful product have managed. What made it so successful?
-12. Describe one of your failures. Why do you think it failed? What would you do differently?
-13. How do you know if a product launch is successful?
-14. Can you share a lesson from your last product launch?
-15. What aspects of product management do you find the most exciting?
-16. Tell me about a time when you had to build or motivate a team.
-17. What do you think a day to day would be like for a product manager?
-18. How do you think product managers interact with engineers?
-19. How would you explain Product Management to a 5-year-old?
-20. What aspects of product management do you find the least interesting?
-21. Tell me about your role on your team, who else you work with, and how you work with them.
-
-## Behavioural
-
-1. Tell me about a challenging issue or challenge you took on
-2. Tell me about how you interact with customers/users?
-3. Talk about how you overcame product failures/challenges or poor feedback.
-4. Tell me about a time you had to influence someone.
-5. Tell me about a mistake you made and how you handled it.
-6. One executive says that Feature A is more important and another executive says Feature B is more important.
-7. How do you choose which one to implement?
-8. Tell me about a time you used data to make a decision.
-
-## Leadership skills
-
-Successful product managers must be skilled at leading a cross-functional team. This requires the ability to make decisions, influence other people, and unite teams (such as engineering, marketing, sales, and support) around a common vision and goals. Here are a few examples of interview questions that explore your leadership skills:
-
-1. What types of people do you like to work with?
-2. Tell me how you motivate other people?
-3. What makes you angry?
-4. How frequently do you meet with cross-functional teams?
-5. Tell me about a project that required you to influence people that did not report to you.
-6. If I spoke to your co-workers, what is one word they would use to describe you?
-7. Tell me about a time when something went wrong at work and you took control.
-8. Have you ever had a disagreement with a teammate? What was the outcome?
-9. How do you communicate with executive leadership?
-10. Describe a time when you used data to make a decision.
-11. How would you describe your leadership style?
-12. Who do you respect most for their leadership ability and why?
-13. Is consensus always a good thing?
-14. What is the best way to work with executives?
-15. What is the best way to work with customers and users?
-16. What kinds of people do you like to work with?
-17. What kind of people do you have a hard time working with?
-18. What would you do to get a team to stick to a schedule?
-19. What is the difference between leadership and management?
-
-## Product
-
-1. How would you prioritize resources when you have two important things to do but can&#39;t do them both?
-2. Describe a scenario, which required you to say no to an idea or project.
-3. How do you decide what and what not to build?
-4. What is a product you currently use every day, why and how would you improve it?
-5. There is a data point that indicates that there are more Uber drop-offs at the airport than pick-ups from the airport. Why this is the case and what would you do within the product to change that?
-6. How would you improve the functionality 10x of what it is now?
-7. How would you increase adoption of Google&#39;s Fiber to the Home product?
-8. What is the key to a good user interface?
-9. While we make X product for the general public, we also have a B2B division. What is your experience with juggling both markets?
-10. How do you know if a product is well designed?
-11. How would you redesign our product?
-12. What is one improvement you would implement for our product in the next 6 months?
-13. What is a major challenge our company will face in the next 12-24 months?
-14. How would you describe our product to someone?
-15. Suggest a new feature for Amazon. What metrics would you use to measure its success?
-16. What has made X product successful?
-17. What do you dislike about our product?
-18. How do you know when to cut corners to get a product out the door?
-19. How do you think we came up with the price for X product?
-20. Who are our competitors?
-21. Tell me about a company that has great customer service, what they do and why do they do it well?
-
-## Technical
-
-1. [Designing Instagram](https://bit.ly/37upHjD)
-2. [Designing a URL Shortening service like TinyURL](https://bit.ly/36sJDSP)
-3. [General Technical questions](https://bit.ly/2Gsjk4y)
-4. [The System Design Primer](https://bit.ly/3aIDyFb)
-5. How do you ensure that market-oriented teams fully understand technical challenges?
-6. When are Bayesian methods more appropriate than &quot;Artificial Intelligence&quot; techniques for predictive analytics?
-7. Our engineering teams are pretty used to employing x methodologies. What is your opinion of them? Have you used them in the past?
-8. What is the importance of engineers and technical teams as stakeholders? How do you integrate them into the overall product vision?
-9. Can you provide an example where a technical solution you or your team designed became a commercial product?
-10. [40 Key Computer Science Concepts Explained In Layman’s Terms](https://bit.ly/2S7bILE)
-
-## Analytical
-
-1. How many people are currently online in Europe?
-2. How many windows are in New York City?
-3. How many iPads are sold in the USA every year?
-4. How much money is spent in the USA per year on GAS?
-5. How would you go about finding out the number of red cars in China?
-6. If you want to build the world&#39;s most popular mobile messaging product, and you need to estimate how much network bandwidth would be used in a year. How would you go about doing this?
-7. \_\_\_\_ metrics are down. How would you go about determining the root cause?
-
-## Miscellaneous
-
-1. When launching a new feature, how do you manage risk?
-2. How do you say no to people?
-
-Of course, it matters the context, but in product world, it typically means a request is coming from a stakeholder for a new feature or a modified interaction. Ask yourself does it align to our vision? Does it align with our market segment&#39;s needs/jobs to be done? Does it align with our company&#39;s financial targets or objectives? If the answer is no to all of those - then it is important to understand what the requestor is trying to accomplish with this request. Is it lack of understanding of the above, or do they know something you do not know? Getting to that answer will dictate how you can answer.
-
-It is important to find the underlying outcome they are driving with their request and letting them know how another feature is driving that or is planned to drive that.
-
-Best to lead conversations with empathy and know the narrative you are driving. Always be prepared to include metrics/data to support your narrative.
-
-3. Tell me about a time when you solved a problem for a user?  
-        a. What kind of data informed your decision?  
-        b. What were the alternatives you considered?  
-        c. How did you get stakeholders?  
-        d. What risks did you see?  
-        e. How did you manage them?  
-        f. How did you decide on MVP?  
-        g. How did you think about GTM?  
-        h. How did you collaborate with sales/marketing?  
-        i. Did you test with beta users? How did you measure success?  
-        j. Did anything go wrong?  
-        k. How did you respond?  
-        l. How did you collect users&#39; feedback post release?  
-        m. How did you work with design?  
-        n. How did you validate your hypothesis?  
-        o. Who was responsible for that? You or someone else?  
-4. What is your hobby? How would you make it more efficient?
-5. If an L1 suggests an enhancement to you, what is your next step?
-6. We noticed that (X metric) has dropped X%, what do you do?  
-(Really looking for the interviewee to ask me more details rather than conjure up a solution)
-7. Walk me through a time when you had to learn an industry on the job, be specific.
-8. You are working with a SME expert and suspect/confirm that that person is being withholding because they fear a process change, how do you respond? If not listed on the resume, I will ask them to walk me through metrics they were responsible for.
-10. Why our company? Why this product?
-11. I will frame up two different enhancements we may be considering and ask the interviewee which of the two they would choose and why.  
-(Again hoping they ask questions for clarity but can independently navigate this enough to prove they did some homework ahead of the interview).
-12. Which physical product did you come across recently that delighted you and why?
-13. Working of internet to your kindergarten student.  
-You will be amazed on many people cannot talk without jargons. IMO, PM should have a skill to simplify any feature or product so that any one understand.
-14. What is your favourite digital and non-digital product and why?
-15. What is more important tech or marketing?
-16. What is the best insight you learned last week?
-17. Estimate my monthly phone bill
-18. What aspect of being a product manager do you find the least interesting?
-19. What parts in your CV can you attribute totally to yourself? Explain.
-20. Can you tell me about a situation where you were thoroughly outsmarted by a person less educated/qualified than you were?
-21. What do you do outside of work?
-22. Did you innovate/execute any idea/feature that had 10+ strangers/new users writing praiseworthy messages to you within 3 days of launch? If no, select any one Product in market, &amp; mention two new features/services that will make it 100X over a period of 6 months.
-23. What would you build in 7 days (Solution &amp; Priority)  
-        a. How will you get users (Growth)  
-        b. Signals to track &amp; what will you build based on that. IF this Then that (Future thinking)
-
-## Mock problems
-
-1. [Improve restaurants search](https://bit.ly/2knkffs)
-2. [You have a choice between selling a new oven or an oven mitt. Which one do you choose and why?](https://bit.ly/2NF3R6i)
-3. [How do you know when to cut corners to get a product out the door?](https://bit.ly/32lkHez)
-4. [How do you know a product is well-designed?](https://bit.ly/2MIPG08)
-5. [How to answer the Product Manager Estimation questions](https://bit.ly/328swUA)
-6. [4 Practice Case-Studies for your Product Management interview](https://bit.ly/2t1mM3d)
-
-## Asking questions
-
-At the end of the interview, you will often be asked, &quot;What questions do you have for me?&quot; This is your opportunity to demonstrate curiosity and gather insights — so you can determine if this is a job you really want.
-
-Here are some questions you can ask to learn more about the company and the role you are applying for:
-
-1. What is the strategic vision for this product?
-2. How do you develop your product roadmap?
-3. How does product management work with executive leadership?
-4. What type of customer research do you conduct and how often?
-5. What do your customers say they [love most](https://bit.ly/30Twv8c) (and least) about the product?
-6. How are releases managed?
-7. How often are new features released?
-8. What is the best thing about being a product manager here?
-9. What is the hardest thing about being a product manager here?
-10. How do you on-board new product managers?
 
 <a href="#top">⮝</a>
 
@@ -502,7 +249,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 99.	[The Growth Handbook](https://bit.ly/31DpQiA)
 100.    Nudge theory by Cass Sunstein and Richard Thaler
 101.    Games of Strategy by Avinash Dixit and Susan Skeath
-102.    [The Product Handbook (2nd Edition) by The Product School](https://gitlab.com/Floydimus/PM/raw/master/Assets/the-product-book-2nd-edition.pdf))
+102.    [The Product Handbook (2nd Edition)](https://gitlab.com/Floydimus/PM/raw/master/Assets/the-product-book-2nd-edition.pdf) by [The Product School](https://bit.ly/2v954Ma)
 
 <a href="#top">⮝</a>
 
@@ -610,14 +357,18 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 30. [Problem Solving as a Product Manager](https://bit.ly/2SRJoNA)
 31. [The Silent Meeting Manifesto v1: Making meeting suck a little less](https://bit.ly/2PePqpu)
 32. [Finding Product Culture Fit](https://bit.ly/2HLLGY6)
+33. [How do you know a product is well-designed?](https://bit.ly/2MIPG08)
 
 <a href="#top">⮝</a>
 
 # Interesting social threads
 
-1. [Aviral Bhatnagar on Swiggy's model via Linkedin](https://bit.ly/2wFoXLg)
-2. [Aviral Bhatnagar on OYO's model via Linkedin](https://bit.ly/38XZZFi)
-3. [Dhairya Gupta on OYO's model via Linkedin](https://bit.ly/38S83Hl)
+1. [Swiggy's model](https://bit.ly/2wFoXLg)
+2. [OYO's model I](https://bit.ly/38XZZFi)
+3. [OYO's model II](https://bit.ly/38S83Hl)
+4. [Product Design question](https://bit.ly/2viwdM9)
+5. [Some engineering hot takes](https://bit.ly/39jwDRu)
+6. [Some notes of product manager hiring](https://bit.ly/2O0TtoE)
 
 <a href="#top">⮝</a>
 
@@ -772,7 +523,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 # Tips and tricks
 
-1. [Interview guides](https://bit.ly/2lCn4tc)
+1. [A Product Manager’s Guide to Saying No](https://bit.ly/37vfDXJ)
 2. Feature flags and release trains
 3. Self-service model eliminates hand offs. It is great for scaling but runs on trust. This model enables you to do things yourself. However, other teams support you.
 4. Trust > Control. You get control indirectly via trust
@@ -796,14 +547,8 @@ How do you do that?
         a. Do not make any encountered difficulties the user&#39;s fault.  
         b. Give users faith that you know what it is really like to figure out your product.  
         c. Design all aspects of the product, documentation, marketing, etc., to be in line with user&#39;s experiences.
-14. [The Ultimate Product Manager Interview Cheat Sheet](https://bit.ly/2kxFgEf)
-15. [Lewis C. Lin's 2 Week Product Management Interview Preparation Plan (Provided by Decode and Conquer: Answers to PM Interviews)](http://bit.ly/2kNrAVS)
-16. A good product roadmap is a polestar for product teams. It keeps us connected to the longer-term vision so that we don’t get lost in the day-to-day. It’s the strategic counterpart to task lists and opportunity backlogs.
-17. [Cracking the PM interview by Gayle Laakmann McDowell](https://gitlab.com/Floydimus/PM/raw/master/Assets/cracking-the-pm-interview-by-Gayle-Laakmann-McDowell.pptx)
-18. [A Product Manager’s Guide to Saying No](https://bit.ly/37vfDXJ)
-19. [Product Launches and Risk: A Tough Teacher](https://bit.ly/2SaLmbm)
-20. In Product Design or favourite Product quesstion, it is also a good idea to prepare 1/2 prodcuts tha are not well-known. If you're allowed to pick a product to discuss, it's a good idea to go for one of those - the interviewer has less information about it and it's easier for them to assess your approach as novel. Also, for well-know products, the interviewer has probably head the same ideas from dozens of candidates before, so it's hard for you to stand out.
-21. [Cracking the Product Manager Skills Cheat Sheet](https://gitlab.com/Floydimus/PM/raw/master/Assets/cracking-the-product-manager-skills-cheat-sheet.png)
+14. A good product roadmap is a polestar for product teams. It keeps us connected to the longer-term vision so that we don’t get lost in the day-to-day. It’s the strategic counterpart to task lists and opportunity backlogs.
+15. [Product Launches and Risk: A Tough Teacher](https://bit.ly/2SaLmbm)
 
 <a href="#top">⮝</a>
 
@@ -863,5 +608,265 @@ You need to build many things because you do not know what will work. So having 
 4. Identifying the problem is the genius
 5. Don&#39;t be fake Steve Jobs; iterate and talk to customers
 6. Ask a specific customer what they want and make it (if it makes sense for your KPI)
+
+<a href="#top">⮝</a>
+
+# Get a job as a Product Manager
+
+## Resume guide
+
+1. [Product Manager Resume - Sample and Complete Guide](https://bit.ly/2kKJ9FU)
+
+## Preparing for interview
+
+1. [Product Management Interview](https://bit.ly/38TVknt)  
+2. [How to prepare for Product Management interviews?](https://bit.ly/3blTPAo)  
+3. [Pramp: Practive Live Interviews](https://bit.ly/2uDSxQ0)
+4. [Perfect PM Interview Practice — Ryan Hill, Founder of APMList](https://bit.ly/37FL5mt)
+5. [11 Revealing Product Manager Interview Questions](https://bit.ly/2GsNuEN)
+6. [The Ultimate Product Manager Interview Cheat Sheet](https://bit.ly/2kxFgEf)
+7. [Interview guides](https://bit.ly/2lCn4tc)
+8. [Lewis C. Lin's 2 Week Product Management Interview Preparation Plan (Provided by Decode and Conquer: Answers to PM Interviews)](http://bit.ly/2kNrAVS)
+9. [Cracking the PM interview by Gayle Laakmann McDowell](https://gitlab.com/Floydimus/PM/raw/master/Assets/cracking-the-pm-interview-by-Gayle-Laakmann-McDowell.pptx)
+10. [Cracking the Product Manager Skills Cheat Sheet](https://gitlab.com/Floydimus/PM/raw/master/Assets/cracking-the-product-manager-skills-cheat-sheet.png)
+11. In Product Design or favourite Product quesstion, it is also a good idea to prepare 1/2 prodcuts tha are not well-known. If you're allowed to pick a product to discuss, it's a good idea to go for one of those - the interviewer has less information about it and it's easier for them to assess your approach as novel. Also, for well-know products, the interviewer has probably head the same ideas from dozens of candidates before, so it's hard for you to stand out.
+
+## Where to apply
+
+1. [Associate Product Manager (APM) programs](https://bit.ly/30UMtyI)
+2. [Breakout List 2019: Great Companies To Apply To](https://bit.ly/3bkSJEX)
+
+## How to apply
+
+1. Find the company/product you would like to work for/build
+2. Connect with insiders (HRs, Hiring Manager and C level folks via Linkedin and other social forums)
+3. Target hiring manager/HR with cover letter
+4. Prepare as per the job description
+5. Use the product and try to understand their market, business startegy, metrics and if possbile have some sample questions worked out
+6. Know about the interviewer (stalking their profile Linkedin and other social forums would help)
+
+## Type of questions
+
+1.	[Behavioural](https://bit.ly/2T7lmNF)
+2.	[Brainstorming/Problem Solving](https://bit.ly/2SRj2vf)
+3.	[Execution](https://bit.ly/2HQ5QAh)
+4.	[Estimation/Guesstimate](https://bit.ly/2HQwoBI)
+5.	Market Entry
+6.	Market Trend
+7.	[Metrics](https://bit.ly/2HOYbSQ)
+8.	[Product Design](https://bit.ly/3a1OVXt)
+9.	[Product Growth](https://bit.ly/3a1OX1x)
+10.	[Product Improvement](https://bit.ly/2HQizTL)
+11.	[Product Launch/GoTo Market (GTM) Strategy](https://bit.ly/37L5hT2)
+12.	Product Pricing
+13.	[Product Strategy](https://bit.ly/38T7UDG)
+14.	[Product Technology](https://bit.ly/37NQ8jX)
+15.	Technology Casing
+
+## General background
+
+Most interviews start with some general questions. The purpose of these questions is for the interviewer to learn more about you and why you applied for the product management position.
+1. Tell me about yourself.
+2. How did you hear about this role?
+3. What interests you about this role?
+4. What are you looking for in a new position?
+5. Why do you want to leave your current job?
+6. What do you like most/least about your current job?
+7. Why do you want to work here?
+8. What are your career goals?
+9. Why should we hire you?
+10. What do you do in your spare time?
+11. Where do you see yourself in five years?
+12. What is the most difficult decision you have ever had to make?
+13. What do you need from your manager to be successful?
+14. How do you say no to people?
+15. What is one of the best ideas you have ever had?
+16. What is one of the worst ideas you have ever had?
+
+## Product management skills and experience
+
+The interviewer will want to understand how your past product management experience will translate into the new position. Expect to discuss common product management topics, such as setting strategy, creating product roadmaps, managing releases, gathering ideas, and defining features.
+
+Prepare answers to the following questions so you can effectively describe your experience:
+
+1. How would you explain product management to a stranger?
+2. Tell me about the product(s) you own.
+3. Who are the customers? How big is the customer base?
+4. What type of customer research do you conduct and how often?
+5. How do you develop product strategy?
+6. What inputs do you use to build your roadmap?
+7. How do you plan releases? What development methodology does your company follow?
+8. How often do you launch new features?
+9. Where do ideas for new features come from? How do you decide which ones to build?
+10. Take me through how you manage a feature from conception to launch.
+11. Tell me about the most successful product have managed. What made it so successful?
+12. Describe one of your failures. Why do you think it failed? What would you do differently?
+13. How do you know if a product launch is successful?
+14. Can you share a lesson from your last product launch?
+15. What aspects of product management do you find the most exciting?
+16. Tell me about a time when you had to build or motivate a team.
+17. What do you think a day to day would be like for a product manager?
+18. How do you think product managers interact with engineers?
+19. How would you explain Product Management to a 5-year-old?
+20. What aspects of product management do you find the least interesting?
+21. Tell me about your role on your team, who else you work with, and how you work with them.
+
+## Behavioural
+
+1. Tell me about a challenging issue or challenge you took on
+2. Tell me about how you interact with customers/users?
+3. Talk about how you overcame product failures/challenges or poor feedback.
+4. Tell me about a time you had to influence someone.
+5. Tell me about a mistake you made and how you handled it.
+6. One executive says that Feature A is more important and another executive says Feature B is more important. How do you choose which one to implement?
+7. Tell me about a time you used data to make a decision.
+
+## Leadership skills
+
+Successful product managers must be skilled at leading a cross-functional team. This requires the ability to make decisions, influence other people, and unite teams (such as engineering, marketing, sales, and support) around a common vision and goals. Here are a few examples of interview questions that explore your leadership skills:
+
+1. What types of people do you like to work with?
+2. Tell me how you motivate other people?
+3. What makes you angry?
+4. How frequently do you meet with cross-functional teams?
+5. Tell me about a project that required you to influence people that did not report to you.
+6. If I spoke to your co-workers, what is one word they would use to describe you?
+7. Tell me about a time when something went wrong at work and you took control.
+8. Have you ever had a disagreement with a teammate? What was the outcome?
+9. How do you communicate with executive leadership?
+10. Describe a time when you used data to make a decision.
+11. How would you describe your leadership style?
+12. Who do you respect most for their leadership ability and why?
+13. Is consensus always a good thing?
+14. What is the best way to work with executives?
+15. What is the best way to work with customers and users?
+16. What kinds of people do you like to work with?
+17. What kind of people do you have a hard time working with?
+18. What would you do to get a team to stick to a schedule?
+19. What is the difference between leadership and management?
+
+## Product
+
+1. How would you prioritize resources when you have two important things to do but can&#39;t do them both?
+2. Describe a scenario, which required you to say no to an idea or project.
+3. How do you decide what and what not to build?
+4. What is a product you currently use every day, why and how would you improve it?
+5. There is a data point that indicates that there are more Uber drop-offs at the airport than pick-ups from the airport. Why this is the case and what would you do within the product to change that?
+6. How would you improve the functionality 10x of what it is now?
+7. How would you increase adoption of Google&#39;s Fiber to the Home product?
+8. What is the key to a good user interface?
+9. While we make X product for the general public, we also have a B2B division. What is your experience with juggling both markets?
+10. How do you know if a product is well designed?
+11. How would you redesign our product?
+12. What is one improvement you would implement for our product in the next 6 months?
+13. What is a major challenge our company will face in the next 12-24 months?
+14. How would you describe our product to someone?
+15. Suggest a new feature for Amazon. What metrics would you use to measure its success?
+16. What has made X product successful?
+17. What do you dislike about our product?
+18. How do you know when to cut corners to get a product out the door?
+19. How do you think we came up with the price for X product?
+20. Who are our competitors?
+21. Tell me about a company that has great customer service, what they do and why do they do it well?
+
+## Technical
+
+1. [Designing Instagram](https://bit.ly/37upHjD)
+2. [Designing a URL Shortening service like TinyURL](https://bit.ly/36sJDSP)
+3. [General Technical questions](https://bit.ly/2Gsjk4y)
+4. [The System Design Primer](https://bit.ly/3aIDyFb)
+5. How do you ensure that market-oriented teams fully understand technical challenges?
+6. When are Bayesian methods more appropriate than &quot;Artificial Intelligence&quot; techniques for predictive analytics?
+7. Our engineering teams are pretty used to employing x methodologies. What is your opinion of them? Have you used them in the past?
+8. What is the importance of engineers and technical teams as stakeholders? How do you integrate them into the overall product vision?
+9. Can you provide an example where a technical solution you or your team designed became a commercial product?
+10. [40 Key Computer Science Concepts Explained In Layman’s Terms](https://bit.ly/2S7bILE)
+
+## Analytical
+
+1. How many people are currently online in Europe?
+2. How many windows are in New York City?
+3. How many iPads are sold in the USA every year?
+4. How much money is spent in the USA per year on GAS?
+5. How would you go about finding out the number of red cars in China?
+6. If you want to build the world&#39;s most popular mobile messaging product, and you need to estimate how much network bandwidth would be used in a year. How would you go about doing this?
+7. \_\_\_\_ metrics are down. How would you go about determining the root cause?
+
+## Miscellaneous
+
+1. When launching a new feature, how do you manage risk?
+2. How do you say no to people?
+
+Of course, it matters the context, but in product world, it typically means a request is coming from a stakeholder for a new feature or a modified interaction. Ask yourself does it align to our vision? Does it align with our market segment&#39;s needs/jobs to be done? Does it align with our company&#39;s financial targets or objectives? If the answer is no to all of those - then it is important to understand what the requestor is trying to accomplish with this request. Is it lack of understanding of the above, or do they know something you do not know? Getting to that answer will dictate how you can answer.
+
+It is important to find the underlying outcome they are driving with their request and letting them know how another feature is driving that or is planned to drive that.
+
+Best to lead conversations with empathy and know the narrative you are driving. Always be prepared to include metrics/data to support your narrative.
+
+3. Tell me about a time when you solved a problem for a user?  
+        a. What kind of data informed your decision?  
+        b. What were the alternatives you considered?  
+        c. How did you get stakeholders?  
+        d. What risks did you see?  
+        e. How did you manage them?  
+        f. How did you decide on MVP?  
+        g. How did you think about GTM?  
+        h. How did you collaborate with sales/marketing?  
+        i. Did you test with beta users? How did you measure success?  
+        j. Did anything go wrong?  
+        k. How did you respond?  
+        l. How did you collect users&#39; feedback post release?  
+        m. How did you work with design?  
+        n. How did you validate your hypothesis?  
+        o. Who was responsible for that? You or someone else?  
+4. What is your hobby? How would you make it more efficient?
+5. If an L1 suggests an enhancement to you, what is your next step?
+6. We noticed that (X metric) has dropped X%, what do you do?  
+(Really looking for the interviewee to ask me more details rather than conjure up a solution)
+7. Walk me through a time when you had to learn an industry on the job, be specific.
+8. You are working with a SME expert and suspect/confirm that that person is being withholding because they fear a process change, how do you respond? If not listed on the resume, I will ask them to walk me through metrics they were responsible for.
+10. Why our company? Why this product?
+11. I will frame up two different enhancements we may be considering and ask the interviewee which of the two they would choose and why.  
+(Again hoping they ask questions for clarity but can independently navigate this enough to prove they did some homework ahead of the interview).
+12. Which physical product did you come across recently that delighted you and why?
+13. Working of internet to your kindergarten student.  
+You will be amazed on many people cannot talk without jargons. IMO, PM should have a skill to simplify any feature or product so that any one understand.
+14. What is your favourite digital and non-digital product and why?
+15. What is more important tech or marketing?
+16. What is the best insight you learned last week?
+17. Estimate my monthly phone bill
+18. What aspect of being a product manager do you find the least interesting?
+19. What parts in your CV can you attribute totally to yourself? Explain.
+20. Can you tell me about a situation where you were thoroughly outsmarted by a person less educated/qualified than you were?
+21. What do you do outside of work?
+22. Did you innovate/execute any idea/feature that had 10+ strangers/new users writing praiseworthy messages to you within 3 days of launch? If no, select any one Product in market, &amp; mention two new features/services that will make it 100X over a period of 6 months.
+23. What would you build in 7 days (Solution &amp; Priority)  
+        a. How will you get users (Growth)  
+        b. Signals to track &amp; what will you build based on that. IF this Then that (Future thinking)
+
+## Asking questions
+
+At the end of the interview, you will often be asked, &quot;What questions do you have for me?&quot; This is your opportunity to demonstrate curiosity and gather insights — so you can determine if this is a job you really want.
+
+Here are some questions you can ask to learn more about the company and the role you are applying for:
+
+1. What is the strategic vision for this product?
+2. How do you develop your product roadmap?
+3. How does product management work with executive leadership?
+4. What type of customer research do you conduct and how often?
+5. What do your customers say they [love most](https://bit.ly/30Twv8c) (and least) about the product?
+6. How are releases managed?
+7. How often are new features released?
+8. What is the best thing about being a product manager here?
+9. What is the hardest thing about being a product manager here?
+10. How do you on-board new product managers?
+
+## Mock problems
+
+1. [Product Management Exercises](https://bit.ly/2SSnvxN)
+2. [You have a choice between selling a new oven or an oven mitt. Which one do you choose and why?](https://bit.ly/2NF3R6i)
+3. [How to answer the Product Manager Estimation questions](https://bit.ly/328swUA)
+4. [4 Practice Case-Studies for your Product Management interview](https://bit.ly/2t1mM3d)
+5. How to crush product management case interviews [Part 1/2](https://bit.ly/36AgxkI) and [Part 2/2](https://bit.ly/2GslFN6)
 
 <a href="#top">⮝</a>
