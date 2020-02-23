@@ -502,6 +502,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 99.	[The Growth Handbook](https://bit.ly/31DpQiA)
 100.    Nudge theory by Cass Sunstein and Richard Thaler
 101.    Games of Strategy by Avinash Dixit and Susan Skeath
+102.    [The Product Handbook (2nd Edition) by The Product School](https://gitlab.com/Floydimus/PM/raw/master/Assets/the-product-book-2nd-edition.pdf))
 
 <a href="#top">⮝</a>
 
