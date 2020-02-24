@@ -60,7 +60,7 @@ I have tried to best of my ability to link content to original soruce and mentio
 
 Thank you and happy learning! :)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Courses and tutorials
 
@@ -71,7 +71,7 @@ Thank you and happy learning! :)
 5. [Learn & Become a (Better) Product Manager](https://bit.ly/36nlUn6)
 6. [Growth Loops are the New Funnels](https://bit.ly/2uzW81E)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # KPIs and Metrics
 
@@ -80,7 +80,7 @@ Thank you and happy learning! :)
 3. [Top 10 Metrics Every Product Manager Should Know &amp; Track](https://bit.ly/2lte5uo)
 4. [15 Key Product Management Metrics and KPIs](https://bit.ly/2jZJG6w)
 5. How do you monitor performance and success?
-6. [Prioritization and Stakeholder Management](https://gitlab.com/Floydimus/PM/raw/master/Assets/Prioritization-and-Stakeholder-Management.pptx) - Presentation by [Akhil Jayprakash](https://bit.ly/2rPGbmW)
+6. [Prioritization and Stakeholder Management](https://gitlab.com/Floydimus/PM/raw/master/Assets/Prioritization-and-Stakeholder-Management.pptx)
 
 A professional product manager will have a strong set of key performance indicators (KPIs) that they will monitor in order to understand their position, growth, progress and success. There are four key categories to listen for, including business metrics, product usage metrics, product development metrics, and product quality metrics. Listen for a solid selection of the following KPIs:
 
@@ -103,7 +103,7 @@ As a follow up, ask them what they did when they found a KPI that was not moving
 
 Product managers should also be using KPIs to plan for growth, perhaps in their NetOps environments or of on-boarding resources to meet more demand. Likewise, if the support and maintenance metrics are reducing, look for an adjustment of engineering resources as an appropriate data-driven management decision.
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Tools and resources
 
@@ -144,7 +144,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 35. [Building great products is hard](https://bit.ly/2SRq4jG)
 36. [Weekly schedule template for Product Managers](https://bit.ly/39U7ddl)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Books
 
@@ -251,7 +251,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 101.    Games of Strategy by Avinash Dixit and Susan Skeath
 102.    [The Product Handbook (2nd Edition)](https://gitlab.com/Floydimus/PM/raw/master/Assets/the-product-book-2nd-edition.pdf) by [The Product School](https://bit.ly/2v954Ma)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Videos
 
@@ -271,8 +271,9 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 14. [Why design should include everyone](https://bit.ly/2GqiDZF)
 15. [Design presentation from founder of Sakchi at Pune Design Festival](https://bit.ly/38EFZGY)
 16. [How to Build a Product Roadmap by Walmart Senior Product Manager](https://bit.ly/2T7o9pZ)
+17. Product Con [2018](https://bit.ly/2VkqKj1) and [2019](https://bit.ly/2SRz9sw)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Case studies and reports
 
@@ -281,12 +282,12 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 3. [Overview of the innovative B2C business models in China](https://bit.ly/2RQtiCi) via [Fung Business Intelligence](https://bit.ly/2U0f58k)
 4. [Uber Eats: How To Ethically Use Scarcity To Increase Sales](https://bit.ly/36sJ1wG) via [Growth.Design](https://bit.ly/2vpBHFc)
 5. [The State Of Startup Funding In India: DataLabs’ Annual Indian Tech Startup Funding Report Decodes It All](https://bit.ly/30UM2V6)
-6. [Story of a Feature 20200115v1](https://gitlab.com/Floydimus/PM/raw/master/Assets/story-of-a-feature-20200115v1.pdf) by [Amul Badjatya](https://bit.ly/37woloz)
+6. [Story of a Feature 20200115v1](https://gitlab.com/Floydimus/PM/raw/master/Assets/story-of-a-feature-20200115v1.pdf)
 7. [Holobase: Analysis of Chinese startups in English](https://bit.ly/2tJnQcr)
 8. [Our World in Data](https://bit.ly/38e8pI4)
 9. [Tech in 2020: Standing On The Shoulders Of Giants](https://bit.ly/39otPTb)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Blogs and Newsletters
 
@@ -305,8 +306,9 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 13. [Product Management Insider](https://bit.ly/38B8jKi)
 14. [Breakout Startups](https://bit.ly/38bIG2O)
 15. [SVPG: Silicon Valley Product Group](https://bit.ly/2HNMgVC)
+16. [A Junior VC](http://bit.ly/32lXxFT)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Podcasts
 
@@ -321,7 +323,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 9. [The Distance](https://bit.ly/1idaYO2)
 10. [This Week in Start-ups](https://bit.ly/2kK71cI)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Articles
 
@@ -359,7 +361,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 32. [Finding Product Culture Fit](https://bit.ly/2HLLGY6)
 33. [How do you know a product is well-designed?](https://bit.ly/2MIPG08)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Interesting social threads
 
@@ -370,7 +372,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 5. [Some engineering hot takes](https://bit.ly/39jwDRu)
 6. [Some notes of product manager hiring](https://bit.ly/2O0TtoE)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Communities
 
@@ -426,7 +428,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 1. [Creators of Product](https://bit.ly/2SvD1Qc)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Product Thinkers
 
@@ -500,7 +502,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 68. [Venkatesh Rao](https://bit.ly/2m5W7y8)
 69. [Mj](https://bit.ly/2SqpAzz)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Processes
 
@@ -519,7 +521,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 11. Average discount
 12. Growth (Revenue, Market Share)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Tips and tricks
 
@@ -550,7 +552,7 @@ How do you do that?
 14. A good product roadmap is a polestar for product teams. It keeps us connected to the longer-term vision so that we don’t get lost in the day-to-day. It’s the strategic counterpart to task lists and opportunity backlogs.
 15. [Product Launches and Risk: A Tough Teacher](https://bit.ly/2SaLmbm)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # How to build a product
 
@@ -609,7 +611,7 @@ You need to build many things because you do not know what will work. So having 
 5. Don&#39;t be fake Steve Jobs; iterate and talk to customers
 6. Ask a specific customer what they want and make it (if it makes sense for your KPI)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
 
 # Get a job as a Product Manager
 
@@ -638,12 +640,12 @@ You need to build many things because you do not know what will work. So having 
 
 ## How to apply
 
-1. Find the company/product you would like to work for/build
+1. Find the company/product you would like to work for/build (Job portals, Linkedin, Careers page on their site)
 2. Connect with insiders (HRs, Hiring Manager and C level folks via Linkedin and other social forums)
 3. Target hiring manager/HR with cover letter
 4. Prepare as per the job description
 5. Use the product and try to understand their market, business startegy, metrics and if possbile have some sample questions worked out
-6. Know about the interviewer (stalking their profile Linkedin and other social forums would help)
+6. Know about the interviewer (stalking their profile via Linkedin and other social forums would help)
 
 ## Type of questions
 
@@ -657,7 +659,7 @@ You need to build many things because you do not know what will work. So having 
 8.	[Product Design](https://bit.ly/3a1OVXt)
 9.	[Product Growth](https://bit.ly/3a1OX1x)
 10.	[Product Improvement](https://bit.ly/2HQizTL)
-11.	[Product Launch/GoTo Market (GTM) Strategy](https://bit.ly/37L5hT2)
+11.	[Product Launch/Go to Market Strategy (GTM)](https://bit.ly/37L5hT2)
 12.	Product Pricing
 13.	[Product Strategy](https://bit.ly/38T7UDG)
 14.	[Product Technology](https://bit.ly/37NQ8jX)
@@ -860,6 +862,8 @@ Here are some questions you can ask to learn more about the company and the role
 8. What is the best thing about being a product manager here?
 9. What is the hardest thing about being a product manager here?
 10. How do you on-board new product managers?
+11. Is there anything about my profile that concerns you?
+12. What kind of ideal candidate you are looking for?
 
 ## Mock problems
 
@@ -869,4 +873,4 @@ Here are some questions you can ask to learn more about the company and the role
 4. [4 Practice Case-Studies for your Product Management interview](https://bit.ly/2t1mM3d)
 5. How to crush product management case interviews [Part 1/2](https://bit.ly/36AgxkI) and [Part 2/2](https://bit.ly/2GslFN6)
 
-<a href="#top">⮝</a>
+<a href="#top">⮝ Top</a>
