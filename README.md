@@ -1,4 +1,5 @@
 # Table of contents:
+
 - [About](#about)
 - [Courses and Tutorials](#courses-and-tutorials)
 - [KPIs and Metrics](#kpis-and-metrics)
@@ -11,46 +12,48 @@
 - [Articles](#articles)
 - [Interesting social threads](#interesting-social-threads)
 - [Communities](#communities)
-    - [Websites](#websites)
-    - [Facebook](#facebook)
-    - [LinkedIn](#linkedin)
-    - [Medium](#medium)
-    - [Quora](#quora)
-    - [Reddit](#reddit)
-    - [Slack](#slack)
-    - [Telegram](#telegram)
+  - [Websites](#websites)
+  - [Facebook](#facebook)
+  - [LinkedIn](#linkedin)
+  - [Medium](#medium)
+  - [Quora](#quora)
+  - [Reddit](#reddit)
+  - [Slack](#slack)
+  - [Telegram](#telegram)
+  - [Offline communities and meetups](#offline-communities-and-meetups)
 - [Product Thinkers](#product-thinkers)
 - [Processes](#processes)
 - [Tips and tricks](#tips-and-tricks)
 - [How to build a product](#how-to-build-a-product)
-    - [The business works because](#the-business-works-because)
-    - [Ask yourself](#ask-yourself)
-    - [Metrics](#metrics)
-    - [Dev cycles](#dev-cycles)
-    - [Pivot or iterate](#pivot-or-iterate)
+  - [The business works because](#the-business-works-because)
+  - [Ask yourself](#ask-yourself)
+  - [Metrics](#metrics)
+  - [Dev cycles](#dev-cycles)
+  - [Pivot or iterate](#pivot-or-iterate)
 - [Get a job as a Product Manager](#get-a-job-as-a-product-manager)
-    - [Resume guide](#resume-guide)
-    - [Preparing for interview](#preparing-for-interview)
-    - [Where to apply](#where-to-apply)
-    - [How to apply](#how-to-apply)
-    - [Type of questions](#type-of-questions)
-    - [General background](#general-background)
-    - [Product management skills and experience](#product-management-skills-and-experience)
-    - [Behavioural](#behavioural)
-    - [Leadership skills](#leadership-skills)
-    - [Product ](#product)
-    - [Technical](#technical)
-    - [Analytical](#analytical)
-    - [Miscellaneous](#miscellaneous)
-    - [Asking questions](#asking-questions)
-    - [Mock problems](#mock-problems)
-<a name="headers"/>
+  - [Resume guide](#resume-guide)
+  - [Preparing for interview](#preparing-for-interview)
+  - [Where to apply](#where-to-apply)
+  - [How to apply](#how-to-apply)
+  - [Type of questions](#type-of-questions)
+  - [General background](#general-background)
+  - [Product management skills and experience](#product-management-skills-and-experience)
+  - [Behavioural](#behavioural)
+  - [Leadership skills](#leadership-skills)
+  - [Product ](#product)
+  - [Technical](#technical)
+  - [Analytical](#analytical)
+  - [Miscellaneous](#miscellaneous)
+  - [Asking questions](#asking-questions)
+  - [Mock problems](#mock-problems)
+    <a name="headers"/>
 
 # About
 
 This project is an effort to collate and publish all the knowledge, tools and resources which can help you enter and grow in the field of Product Management. Curated and managed by owner of this repository - [![](https://img.shields.io/badge/Kashish%20Shah-Black.svg?style=flat)](https://www.linkedin.com/in/Floydimus)
 
 I have tried to best of my ability to link content to original soruce and mention credits wherever possible. To err is to human and there can be flaws in this repo too. So do write to me at [![](https://img.shields.io/badge/-hello%40prismo.net-Black.svg?style=flat)](mailto:hello@prismo.net?subject=Product%20Management%20Repository) for any of the below incidents:
+
 - Add content (something cool and helpful you came across on internet)
 - Feature yourself (your original content)
 - Encountered a broken link
@@ -58,7 +61,9 @@ I have tried to best of my ability to link content to original soruce and mentio
 - Missing source or credits
 - Typos and/or formatting mistakes
 
-Thank you and happy learning! :)
+Please note that this is one of my side projects out of many and I will try my best to keep things updated. However, you can stay assured that I will revert to you and/or update this repo even if things are delayed.
+
+Thank you for checking this out and happy learning! :)
 
 <a href="#top">⮝ Top</a>
 
@@ -67,9 +72,9 @@ Thank you and happy learning! :)
 1. [Become a Product Manager | Learn the Skills & Get the Job - Cole Mercer and Evan Kimbrell](https://bit.ly/2YLNA63)
 2. [Practice Product Management interviews](https://bit.ly/2yxJH6q)
 3. [Exponent](https://bit.ly/2kZxhjg)
-4. [A Guide to Assembling a Product Roadmap](https://bit.ly/2TZwlKQ)
-5. [Learn & Become a (Better) Product Manager](https://bit.ly/36nlUn6)
-6. [Growth Loops are the New Funnels](https://bit.ly/2uzW81E)
+4. [Learn & Become a (Better) Product Manager](https://bit.ly/36nlUn6)
+5. [Growth Loops are the New Funnels](https://bit.ly/2uzW81E)
+6. [Software Product Management Specialization by University of Alberta](https://bit.ly/38zjcMe)
 
 <a href="#top">⮝ Top</a>
 
@@ -120,29 +125,38 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 11. [Balsamiq](https://bit.ly/1F4F67O)
 12. [Proto.io](https://bit.ly/1FfYCeL)
 13. [Zeplin.io](https://bit.ly/1y5AEEO)
-14. [Free UX resources](https://bit.ly/2lJvoXZ)
-15. [Product Management HQ](https://bit.ly/2m62kub)
-16. [The Product Management Toolkit](https://bit.ly/2Nw1e4B)
-17. [Dark UX patterns](https://bit.ly/2Fvsxt2)
-18. [User On-boarding Teardown](https://bit.ly/1tOARs5)
-19. [InVision](https://bit.ly/1WSvDtn)
-20. [Most popular product management tools](https://bit.ly/312iwwP)
-21. [Product Board](https://bit.ly/2O1oc4Z)
-22. [Template to refine the idea](https://bit.ly/36zG4ul)
-23. [The Top 10 Productivity apps to help make 2020 the best year of your life!](https://bit.ly/37sI5tu)
-24. [Moz: There's a smarter way to do SEO.](https://bit.ly/30UG3jn)
-25. [ahrefs: Tools to grow your search traffic, research your competitors and monitor your niche](http://bit.ly/36vSFP4)
-26. [Majestic: Backlink checker](http://bit.ly/30X0qw5)
-27. [KANO Model](https://gitlab.com/Floydimus/PM/raw/master/Assets/the-kano-model.png)
-28. [Product Market Fit](https://gitlab.com/Floydimus/PM/raw/master/Assets/product-market-fit.png)
-29. [Customer Journey Map PowerPoint Templates](https://bit.ly/37bbDdW)
-30. [Google Search Engine for Datasets](https://bit.ly/3bg58dj)
-31. [Guide to User Interview Questions](https://bit.ly/39tDV5h)
-32. [Open Product Management by Product Hired](https://bit.ly/2SqvbG5)
-33. [Turn great ideas into great ads. Creative hub by Facebook](https://bit.ly/377Ps8z)
-34. [Heedzy: Download app reviews from the iTunes app store & Google Play](https://bit.ly/2Vg5ESQ)
-35. [Building great products is hard](https://bit.ly/2SRq4jG)
-36. [Weekly schedule template for Product Managers](https://bit.ly/39U7ddl)
+14. [InVision](https://bit.ly/1WSvDtn)
+15. [Marvel](https://bit.ly/2xaUa9d)
+16. [Whimsical](https://bit.ly/39sktGh)
+17. [Draw.io](https://bit.ly/2VT8TQo)
+18. [Pencil Project](https://bit.ly/3aElT0H)
+19. [UserJourney.Design](https://bit.ly/2TMz3BW)
+20. [Free UX resources](https://bit.ly/2lJvoXZ)
+21. [Product Management HQ](https://bit.ly/2m62kub)
+22. [The Product Management Toolkit](https://bit.ly/2Nw1e4B)
+23. [Dark UX patterns](https://bit.ly/2Fvsxt2)
+24. [User On-boarding Teardown](https://bit.ly/1tOARs5)
+25. [Most popular product management tools](https://bit.ly/312iwwP)
+26. [Product Board](https://bit.ly/2O1oc4Z)
+27. [Template to refine the idea](https://bit.ly/36zG4ul)
+28. [The Top 10 Productivity apps to help make 2020 the best year of your life!](https://bit.ly/37sI5tu)
+29. [Moz: There's a smarter way to do SEO.](https://bit.ly/30UG3jn)
+30. [ahrefs: Tools to grow your search traffic, research your competitors and monitor your niche](http://bit.ly/36vSFP4)
+31. [Majestic: Backlink checker](http://bit.ly/30X0qw5)
+32. [KANO Model](https://gitlab.com/Floydimus/PM/raw/master/Assets/the-kano-model.png)
+33. [Product Market Fit](https://gitlab.com/Floydimus/PM/raw/master/Assets/product-market-fit.png)
+34. [Typora](https://bit.ly/2TOPgGL)
+35. [Customer Journey Map PowerPoint Templates](https://bit.ly/37bbDdW)
+36. [Google Search Engine for Datasets](https://bit.ly/3bg58dj)
+37. [Guide to User Interview Questions](https://bit.ly/39tDV5h)
+38. [Open Product Management by Product Hired](https://bit.ly/2SqvbG5)
+39. [Turn great ideas into great ads. Creative hub by Facebook](https://bit.ly/377Ps8z)
+40. [Heedzy: Download app reviews from the iTunes app store & Google Play](https://bit.ly/2Vg5ESQ)
+41. [Building great products is hard](https://bit.ly/2SRq4jG)
+42. [Weekly schedule template for Product Managers](https://bit.ly/39U7ddl)
+43. [Tableau](https://tabsoft.co/38w7XnV)
+44. [Power BI](https://bit.ly/3cEj0yF)
+45. [Looker](https://bit.ly/3aFcPZr)
 
 <a href="#top">⮝ Top</a>
 
@@ -247,9 +261,9 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 97.	[Intercom on Product Management](https://bit.ly/2U5rfgt)
 98.	The Professional Product Owner: Leveraging Scrum as a Competitive Advantage by Don McGreal and Ralph Jocham
 99.	[The Growth Handbook](https://bit.ly/31DpQiA)
-100.    Nudge theory by Cass Sunstein and Richard Thaler
-101.    Games of Strategy by Avinash Dixit and Susan Skeath
-102.    [The Product Handbook (2nd Edition)](https://gitlab.com/Floydimus/PM/raw/master/Assets/the-product-book-2nd-edition.pdf) by [The Product School](https://bit.ly/2v954Ma)
+100.	Nudge theory by Cass Sunstein and Richard Thaler
+101.	Games of Strategy by Avinash Dixit and Susan Skeath
+102.	[The Product Handbook (2nd Edition)](https://gitlab.com/Floydimus/PM/raw/master/Assets/the-product-book-2nd-edition.pdf) by [The Product School](https://bit.ly/2v954Ma)
 
 <a href="#top">⮝ Top</a>
 
@@ -272,6 +286,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 15. [Design presentation from founder of Sakchi at Pune Design Festival](https://bit.ly/38EFZGY)
 16. [How to Build a Product Roadmap by Walmart Senior Product Manager](https://bit.ly/2T7o9pZ)
 17. Product Con [2018](https://bit.ly/2VkqKj1) and [2019](https://bit.ly/2SRz9sw)
+18. [Community Building for Product Managers](https://bit.ly/2TKzInt)
+19. [Kevin Hale - Startup Pricing 101](https://bit.ly/2PV0Oah)
 
 <a href="#top">⮝ Top</a>
 
@@ -286,27 +302,29 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 7. [Holobase: Analysis of Chinese startups in English](https://bit.ly/2tJnQcr)
 8. [Our World in Data](https://bit.ly/38e8pI4)
 9. [Tech in 2020: Standing On The Shoulders Of Giants](https://bit.ly/39otPTb)
+10. [Paytm Saga](https://gitlab.com/Floydimus/PM/raw/master/Assets/paytm-saga.pdf)
 
 <a href="#top">⮝ Top</a>
 
 # Blogs and Newsletters
 
-1. [Elezea](https://bit.ly/2mfS2Yr)
-2. [Growth Hackers](https://bit.ly/1w9wPae)
-3. [Hackernoon](https://bit.ly/2ndklFe)
-4. [Lewis C. Lin](https://bit.ly/2lTYOCO)
-5. [Mind the Product](https://bit.ly/2PlxGGn)
-6. [Product Innovation Educators](https://bit.ly/2lONyYy)
-7. [Women in Product](https://bit.ly/2lQcH54)
-8. [Introduction to the Product Management Discipline](https://bit.ly/2lQWexy)
-9. [Silicon Valley Product Group | Insight blog](https://bit.ly/2lZG19e)
-10. [Xplainerr - Consume Information & Not News](https://bit.ly/38LAs1v)
-11. [Think. Share. Learn. by StellarPeers](https://bit.ly/2NZyXVk)
-12. [The Ken](https://bit.ly/2Rrw8yq)
-13. [Product Management Insider](https://bit.ly/38B8jKi)
-14. [Breakout Startups](https://bit.ly/38bIG2O)
-15. [SVPG: Silicon Valley Product Group](https://bit.ly/2HNMgVC)
-16. [A Junior VC](http://bit.ly/32lXxFT)
+1. [[A Junior VC](http://bit.ly/32lXxFT)
+2. Elezea](https://bit.ly/2mfS2Yr)
+3. [Growth Hackers](https://bit.ly/1w9wPae)
+4. [Hackernoon](https://bit.ly/2ndklFe)
+5. [Lewis C. Lin](https://bit.ly/2lTYOCO)
+6. [Mind the Product](https://bit.ly/2PlxGGn)
+7. [Product Innovation Educators](https://bit.ly/2lONyYy)
+8. [Women in Product](https://bit.ly/2lQcH54)
+9. [Introduction to the Product Management Discipline](https://bit.ly/2lQWexy)
+10. [Silicon Valley Product Group | Insight blog](https://bit.ly/2lZG19e)
+11. [Xplainerr - Consume Information & Not News](https://bit.ly/38LAs1v)
+12. [Think. Share. Learn. by StellarPeers](https://bit.ly/2NZyXVk)
+13. [The Ken](https://bit.ly/2Rrw8yq)
+14. [Product Management Insider](https://bit.ly/38B8jKi)
+15. [Breakout Startups](https://bit.ly/38bIG2O)
+16. [SVPG: Silicon Valley Product Group](https://bit.ly/2HNMgVC)
+17. [Silicon Valley Futurist](https://bit.ly/3aBND5Q)
 
 <a href="#top">⮝ Top</a>
 
@@ -322,44 +340,50 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 8. [Rocket Ship](https://bit.ly/29bwync)
 9. [The Distance](https://bit.ly/1idaYO2)
 10. [This Week in Start-ups](https://bit.ly/2kK71cI)
+11. [Use Case](https://apple.co/2ItIyRe)
 
 <a href="#top">⮝ Top</a>
 
 # Articles
 
-1. [How to measure if users love your product using cohorts and revisit rates](https://bit.ly/2SQE2CL)
-2. [How Superhuman Built an Engine to Find Product/Market Fit](https://bit.ly/2QJ5IH4)
-3. [Truecaller’s Growth Machine: Reaching 300M Users](https://bit.ly/2FlPbmU)
-4. [Best product management metrics wrong answers only](https://bit.ly/2uaPH4S)
-5. [“It Won’t Be Pretty”: How the Next Decade’s Technological Tsunami Will Change Life as We Know It](https://bit.ly/2Qr0fFX)
-6. [A product manager’s bookshelf](https://bit.ly/2sLiJYC)
-7. [So You Just Became a Product Manager…](https://bit.ly/2ZMLHU4)
-8. [How Story Telling Taught Me My First Product Management Skill?](https://bit.ly/35nJ4cu)
-9. [How Uber is driving the welfare of driver-partners](https://bit.ly/38Juzl8)
-10. [Uber zooms focus on safety; pilots new features in India including audio recording](https://bit.ly/2TX8Mm4)
-11. [India1, Avocado Startups & Product-Market Fit](https://bit.ly/2GpqRBd)
-12. [India2, English Tax and Building for the Next Billion Users](https://bit.ly/2TYpj9l)
-13. [Making Your Product A Habit: The Hook Framework](https://bit.ly/36qbpiZ)
-14. [Your first 90 days as CTO or VP Engineering](https://bit.ly/2uDRuj2)
-15. [Your Life is Driven by Network Effects](https://bit.ly/38KOtfY)
-16. [Productivity (without a good memory)](https://bit.ly/2TUhsJY)
-17. [12 Things about Product-Market Fit](https://bit.ly/2RurYWE)
-18. [Where Will the Next Big Wave of Internet Users Come From?](https://bit.ly/2uF3ZuL)
-19. [Can A ‘Doubt Button’ On WhatsApp Curb Fake News Menace?](https://bit.ly/2SrS1NB)
-20. [WhatsApp fake news detection system (UX approach)](https://bit.ly/3bo8PNS)
-21. [How to redesign, step by step guide](https://bit.ly/2H5Pe7o)
-22. [First principle approach in building startups and products](https://bit.ly/2vjTvRR)
-23. [The Deep Tech Behind Estimating Food Preparation Time](https://bit.ly/2H3ZblA)
-24. [The Future of Product Management in the 2020s](https://bit.ly/2PwQ8P5)
-25. [The Alternative to Roadmaps](https://bit.ly/2HNdHib)
-26. [Great PMs don’t spend their time on solutions](https://bit.ly/32lepwI)
-27. [Developing a Product Mindset: A story of how we built Zivame.com's next-gen eCommerce experience](https://bit.ly/37QieLd)
-28. [Google’s Approach: How to Grow to 100 Million Users](https://bit.ly/2vbAqSa)
-29. [How to Write a Painless Product Requirements Document](https://bit.ly/2SRzGLl)
-30. [Problem Solving as a Product Manager](https://bit.ly/2SRJoNA)
-31. [The Silent Meeting Manifesto v1: Making meeting suck a little less](https://bit.ly/2PePqpu)
-32. [Finding Product Culture Fit](https://bit.ly/2HLLGY6)
-33. [How do you know a product is well-designed?](https://bit.ly/2MIPG08)
+1. [[A Guide to Assembling a Product Roadmap](https://bit.ly/2TZwlKQ)
+2. [How to Write a Painless Product Requirements Document](https://bit.ly/2SRzGLl)
+3. How to measure if users love your product using cohorts and revisit rates](https://bit.ly/2SQE2CL)
+4. [How Superhuman Built an Engine to Find Product/Market Fit](https://bit.ly/2QJ5IH4)
+5. [Truecaller’s Growth Machine: Reaching 300M Users](https://bit.ly/2FlPbmU)
+6. [Best product management metrics wrong answers only](https://bit.ly/2uaPH4S)
+7. [“It Won’t Be Pretty”: How the Next Decade’s Technological Tsunami Will Change Life as We Know It](https://bit.ly/2Qr0fFX)
+8. [A product manager’s bookshelf](https://bit.ly/2sLiJYC)
+9. [So You Just Became a Product Manager…](https://bit.ly/2ZMLHU4)
+10. [How Story Telling Taught Me My First Product Management Skill?](https://bit.ly/35nJ4cu)
+11. [How Uber is driving the welfare of driver-partners](https://bit.ly/38Juzl8)
+12. [Uber zooms focus on safety; pilots new features in India including audio recording](https://bit.ly/2TX8Mm4)
+13. [India1, Avocado Startups & Product-Market Fit](https://bit.ly/2GpqRBd)
+14. [India2, English Tax and Building for the Next Billion Users](https://bit.ly/2TYpj9l)
+15. [Making Your Product A Habit: The Hook Framework](https://bit.ly/36qbpiZ)
+16. [Your first 90 days as CTO or VP Engineering](https://bit.ly/2uDRuj2)
+17. [Your Life is Driven by Network Effects](https://bit.ly/38KOtfY)
+18. [Productivity (without a good memory)](https://bit.ly/2TUhsJY)
+19. [12 Things about Product-Market Fit](https://bit.ly/2RurYWE)
+20. [Where Will the Next Big Wave of Internet Users Come From?](https://bit.ly/2uF3ZuL)
+21. [Can A ‘Doubt Button’ On WhatsApp Curb Fake News Menace?](https://bit.ly/2SrS1NB)
+22. [WhatsApp fake news detection system (UX approach)](https://bit.ly/3bo8PNS)
+23. [How to redesign, step by step guide](https://bit.ly/2H5Pe7o)
+24. [First principle approach in building startups and products](https://bit.ly/2vjTvRR)
+25. [The Deep Tech Behind Estimating Food Preparation Time](https://bit.ly/2H3ZblA)
+26. [The Future of Product Management in the 2020s](https://bit.ly/2PwQ8P5)
+27. [The Alternative to Roadmaps](https://bit.ly/2HNdHib)
+28. [Great PMs don’t spend their time on solutions](https://bit.ly/32lepwI)
+29. [Developing a Product Mindset: A story of how we built Zivame.com's next-gen eCommerce experience](https://bit.ly/37QieLd)
+30. [Google’s Approach: How to Grow to 100 Million Users](https://bit.ly/2vbAqSa)
+31. [Problem Solving as a Product Manager](https://bit.ly/2SRJoNA)
+32. [The Silent Meeting Manifesto v1: Making meeting suck a little less](https://bit.ly/2PePqpu)
+33. [Finding Product Culture Fit](https://bit.ly/2HLLGY6)
+34. [How do you know a product is well-designed?](https://bit.ly/2MIPG08)
+35. [How Practo is ruining your health](https://bit.ly/3cG8Bmb)
+36. [Product Management Skills Series— Part 1: The underrated skills](https://bit.ly/2TxAXXW)
+37. [IKEA Becomes First Retailer To Let Customers Pay Using Time](https://bit.ly/2xdQN1i)
+38. [Heuristics (hyoo·ri·stuhks) evaluation in UX](https://bit.ly/2wxUCOB)
 
 <a href="#top">⮝ Top</a>
 
@@ -428,6 +452,10 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 1. [Creators of Product](https://bit.ly/2SvD1Qc)
 
+## Offline communities and meetups
+
+1. [Zomato Huddle](https://bit.ly/2PXffui) and [key takeaways](https://gitlab.com/Floydimus/PM/raw/master/Assets/zomato-huddle.pdf)
+
 <a href="#top">⮝ Top</a>
 
 # Product Thinkers
@@ -469,38 +497,39 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 35. [Lisa Zhu](https://bit.ly/2mtlJ8w)
 36. [Louie Mantia Jr.](https://bit.ly/2m2AhvH)
 37. [Luke Wroblewski](https://bit.ly/2qPGI2U)
-38. [Maggie Crowley](https://bit.ly/2m2mt4a)
-39. [Marie Prokopets](https://bit.ly/2kxHhQO)
-40. [Marty Cagan](https://bit.ly/2kXQr9d)
-41. [Melissa Perri](https://bit.ly/2kMHFLt)
-42. [Merci Victoria Grace](https://bit.ly/2kLVOZk)
-43. [Mikael Cho](https://bit.ly/2m76Qby)
-44. [Naval](https://bit.ly/2lY6Bjb)
-45. [Nils Davis](https://bit.ly/2kt7909)
-46. [Nir Eyal](https://bit.ly/1FXruyl)
-47. [Patrick Campbell](https://bit.ly/1IO2NCx)
-48. [Patrick Collison](https://bit.ly/2kXT0rQ)
-49. [Paul Graham](https://bit.ly/21g52bb)
-50. [Prerna Singh](https://bit.ly/2msfkdM)
-51. [Product Habits](https://bit.ly/2m6UpMV)
-52. [Rahul Vohra](https://bit.ly/2kYHEnF)
-53. [Rajesh Setty](https://bit.ly/2mtXcQL)
-54. [Rich Mironov](https://bit.ly/2kV89u7)
-55. [Ryan Hoover](https://bit.ly/2ftUMxX)
-56. [Ryan Singer](https://bit.ly/2kwaTOs)
-57. [Sahil Lavingia](https://bit.ly/2kMIi7N)
-58. [Sean Ellis](https://bit.ly/1DNUkQX)
-59. [Semil](https://bit.ly/2kVyXdL)
-60. [Shilpi Roongta](https://bit.ly/2kt5BDf)
-61. [Simon Wardley](https://bit.ly/2m66vpA)
-62. [Suhail](https://bit.ly/2m5WxEI)
-63. [The Product Folks](https://bit.ly/2kw91VW)
-64. [Theresa Torres](https://bit.ly/2msf3HJ)
-65. [Tim Herbig](https://bit.ly/2m76im0)
-66. [Tobi Lütke](https://bit.ly/2pX9t0k)
-67. [Tren Griffin](https://bit.ly/2lZaQev)
-68. [Venkatesh Rao](https://bit.ly/2m5W7y8)
-69. [Mj](https://bit.ly/2SqpAzz)
+38. [Matt Barcomb](https://bit.ly/3aBx8Xu)
+39. [Maggie Crowley](https://bit.ly/2m2mt4a)
+40. [Marie Prokopets](https://bit.ly/2kxHhQO)
+41. [Marty Cagan](https://bit.ly/2kXQr9d)
+42. [Melissa Perri](https://bit.ly/2kMHFLt)
+43. [Merci Victoria Grace](https://bit.ly/2kLVOZk)
+44. [Mikael Cho](https://bit.ly/2m76Qby)
+45. [Naval](https://bit.ly/2lY6Bjb)
+46. [Nils Davis](https://bit.ly/2kt7909)
+47. [Nir Eyal](https://bit.ly/1FXruyl)
+48. [Patrick Campbell](https://bit.ly/1IO2NCx)
+49. [Patrick Collison](https://bit.ly/2kXT0rQ)
+50. [Paul Graham](https://bit.ly/21g52bb)
+51. [Prerna Singh](https://bit.ly/2msfkdM)
+52. [Product Habits](https://bit.ly/2m6UpMV)
+53. [Rahul Vohra](https://bit.ly/2kYHEnF)
+54. [Rajesh Setty](https://bit.ly/2mtXcQL)
+55. [Rich Mironov](https://bit.ly/2kV89u7)
+56. [Ryan Hoover](https://bit.ly/2ftUMxX)
+57. [Ryan Singer](https://bit.ly/2kwaTOs)
+58. [Sahil Lavingia](https://bit.ly/2kMIi7N)
+59. [Sean Ellis](https://bit.ly/1DNUkQX)
+60. [Semil](https://bit.ly/2kVyXdL)
+61. [Shilpi Roongta](https://bit.ly/2kt5BDf)
+62. [Simon Wardley](https://bit.ly/2m66vpA)
+63. [Suhail](https://bit.ly/2m5WxEI)
+64. [The Product Folks](https://bit.ly/2kw91VW)
+65. [Theresa Torres](https://bit.ly/2msf3HJ)
+66. [Tim Herbig](https://bit.ly/2m76im0)
+67. [Tobi Lütke](https://bit.ly/2pX9t0k)
+68. [Tren Griffin](https://bit.ly/2lZaQev)
+69. [Venkatesh Rao](https://bit.ly/2m5W7y8)
+70. [Mj](https://bit.ly/2SqpAzz)
 
 <a href="#top">⮝ Top</a>
 
@@ -508,8 +537,10 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 1. The product, target user and product market fit
 2. User stories  
-        a. As a \_\_\_\_\_, I want to \_\_\_\_\_, so that I can \_\_\_\_\_.  
-        b. Epics are larger story that can be further broken down into multiple smaller user stories.  
+       a. As a \_\_\_\_\_, I want to \_\_\_\_\_, so that I can \_\_\_\_\_.  
+       b. Epics are larger story that can be further broken down into multiple smaller user stories.  
+       c. Define pain points in user stories
+       d. Write contextual user stories
 3. JIRA/Trello
 4. Agile/SDLC/Kanban/Scrum
 5. Total Addressable Market and Market share
@@ -525,32 +556,37 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 # Tips and tricks
 
-1. [A Product Manager’s Guide to Saying No](https://bit.ly/37vfDXJ)
-2. Feature flags and release trains
-3. Self-service model eliminates hand offs. It is great for scaling but runs on trust. This model enables you to do things yourself. However, other teams support you.
-4. Trust > Control. You get control indirectly via trust
-5. If everything is under control then you are going too slow
-6. Limit blast radius and roll out to 1% of users so not everybody is impacted. Therefore, whatever happens happens to small part of product to a small number of users for a short period
-7. A product with zero bugs is a bad product.
-8. Healthy culture helps heal the broken process
-9. Objective decision making overpowers subjective opinions
-10. Know how to solve the problem instead of knowing it all
-11. Users are the best advocates for your product. An advocate brings other users in, resolves problems, and give you actionable feedback to improve your product.
-12. The best way to turn a user into an advocate is to enhance the user in their context.  
-E.g.: Instead of &quot;I have a good camera&quot;, let the product make the user feel &quot;I&#39;m a good photographer!&quot;  
-How do you do that?  
+1. Start Medium or a blog. Product Manager is a critical thinker and the only way for thinkers to be understood and recognized is through writing.
+2. [A Product Manager’s Guide to Saying No](https://bit.ly/37vfDXJ)
+3. Feature flags and release trains
+4. Self-service model eliminates hand offs. It is great for scaling but runs on trust. This model enables you to do things yourself. However, other teams support you.
+5. Trust > Control. You get control indirectly via trust
+6. If everything is under control then you are going too slow
+7. Limit blast radius and roll out to 1% of users so not everybody is impacted. Therefore, whatever happens happens to small part of product to a small number of users for a short period
+8. A product with zero bugs is a bad product.
+9. Healthy culture helps heal the broken process
+10. Objective decision making overpowers subjective opinions
+11. Know how to solve the problem instead of knowing it all
+12. Users are the best advocates for your product. An advocate brings other users in, resolves problems, and give you actionable feedback to improve your product.
+13. The best way to turn a user into an advocate is to enhance the user in their context.  
+    E.g.: Instead of &quot;I have a good camera&quot;, let the product make the user feel &quot;I&#39;m a good photographer!&quot;  
+    How do you do that?  
         a. Reduce cognitive load inherent in using your product.  
         b. Cognitive load is anything that the user has to learn or keep constantly in mind to use your product.  
         E.g.: A radio with lots of clearly labelled buttons is better than a radio with one streamlined button that does everything (because you have to learn/remember how it is all done).  
         c. Reduce number of choices to be made. (Related to cognitive load above).  
         d. Habits/automated tasks.  
         e. Make it easier to focus. (Get past Brain&#39;s spam filter).  
-13. Create a sympathetic product.  
+14. Create a sympathetic product.  
         a. Do not make any encountered difficulties the user&#39;s fault.  
         b. Give users faith that you know what it is really like to figure out your product.  
         c. Design all aspects of the product, documentation, marketing, etc., to be in line with user&#39;s experiences.
-14. A good product roadmap is a polestar for product teams. It keeps us connected to the longer-term vision so that we don’t get lost in the day-to-day. It’s the strategic counterpart to task lists and opportunity backlogs.
-15. [Product Launches and Risk: A Tough Teacher](https://bit.ly/2SaLmbm)
+15. A good product roadmap is a polestar for product teams. It keeps us connected to the longer-term vision so that we don’t get lost in the day-to-day. It’s the strategic counterpart to task lists and opportunity backlogs.
+16. [Product Launches and Risk: A Tough Teacher](https://bit.ly/2SaLmbm)
+17. Tracking competition by [Shashank Mehta](https://bit.ly/2wATUA7): Track their job openings. JDs tend to give an idea about their team structure, work type, area etc.
+18. Pricing strategy thoughts by [Amul Badjatya](https://bit.ly/2TOaT9U)
+    1. Elasticity curve
+    2. Customized pricing according to who the customer is, what can we bundle to upsell/cross-sell stuff, when should we target him, with what message and what medium
 
 <a href="#top">⮝ Top</a>
 
@@ -592,12 +628,12 @@ You need to build many things because you do not know what will work. So having 
 2. Have a single KPI that reflects how you are doing (Money if you charge/Usage if you do not)
 3. Ensure everyone in the company knows what the KPI is and was
 4. Brainstorm solutions (with metrics to support/destroy ideas)  
-        a. Categorise: New Features &amp; Optimisations/Bug Features/Tests  
-        b. Prioritise: Easy/Medium/Hard  
+       a. Categorise: New Features &amp; Optimisations/Bug Features/Tests  
+       b. Prioritise: Easy/Medium/Hard  
 5. Decide  
-        a. Which hard item with impact the KPI the most  
-        b. Which Medium item...  
-        c. Which Easy item...  
+       a. Which hard item with impact the KPI the most  
+       b. Which Medium item...  
+       c. Which Easy item...  
 6. Create the spec for each item
 7. Distribute tasks
 8. Meet once a week or bi-weekly, enough time to get shit done
@@ -631,7 +667,11 @@ You need to build many things because you do not know what will work. So having 
 8. [Lewis C. Lin's 2 Week Product Management Interview Preparation Plan (Provided by Decode and Conquer: Answers to PM Interviews)](http://bit.ly/2kNrAVS)
 9. [Cracking the PM interview by Gayle Laakmann McDowell](https://gitlab.com/Floydimus/PM/raw/master/Assets/cracking-the-pm-interview-by-Gayle-Laakmann-McDowell.pptx)
 10. [Cracking the Product Manager Skills Cheat Sheet](https://gitlab.com/Floydimus/PM/raw/master/Assets/cracking-the-product-manager-skills-cheat-sheet.png)
-11. In Product Design or favourite Product quesstion, it is also a good idea to prepare 1/2 prodcuts tha are not well-known. If you're allowed to pick a product to discuss, it's a good idea to go for one of those - the interviewer has less information about it and it's easier for them to assess your approach as novel. Also, for well-know products, the interviewer has probably head the same ideas from dozens of candidates before, so it's hard for you to stand out.
+11. In Product Design or favourite Product question, it is also a good idea to prepare 1/2 products that are not well-known. If you're allowed to pick a product to discuss, it's a good idea to go for one of those - the interviewer has less information about it and it's easier for them to assess your approach as novel. Also, for well-know products, the interviewer has probably head the same ideas from dozens of candidates before, so it's hard for you to stand out.
+12. Answering Product Mindset analysis questions by [Shruti Sharma](https://bit.ly/2PWaZez)
+    1. These are to be prepared for with a framework that shows your priority while using/planning and executing product.
+    2. These are also questions to showcase any unique app you have used or some across and a defining feature which makes you a diligent user.
+    3. These also showcase your personality to an extent as the interviewer is looking to grill you in case you mention something wrong with an app he/she likes a lot.
 
 ## Where to apply
 
@@ -668,6 +708,7 @@ You need to build many things because you do not know what will work. So having 
 ## General background
 
 Most interviews start with some general questions. The purpose of these questions is for the interviewer to learn more about you and why you applied for the product management position.
+
 1. Tell me about yourself.
 2. How did you hear about this role?
 3. What interests you about this role?
@@ -806,43 +847,43 @@ It is important to find the underlying outcome they are driving with their reque
 Best to lead conversations with empathy and know the narrative you are driving. Always be prepared to include metrics/data to support your narrative.
 
 3. Tell me about a time when you solved a problem for a user?  
-        a. What kind of data informed your decision?  
-        b. What were the alternatives you considered?  
-        c. How did you get stakeholders?  
-        d. What risks did you see?  
-        e. How did you manage them?  
-        f. How did you decide on MVP?  
-        g. How did you think about GTM?  
-        h. How did you collaborate with sales/marketing?  
-        i. Did you test with beta users? How did you measure success?  
-        j. Did anything go wrong?  
-        k. How did you respond?  
-        l. How did you collect users&#39; feedback post release?  
-        m. How did you work with design?  
-        n. How did you validate your hypothesis?  
-        o. Who was responsible for that? You or someone else?  
+       a. What kind of data informed your decision?  
+       b. What were the alternatives you considered?  
+       c. How did you get stakeholders?  
+       d. What risks did you see?  
+       e. How did you manage them?  
+       f. How did you decide on MVP?  
+       g. How did you think about GTM?  
+       h. How did you collaborate with sales/marketing?  
+       i. Did you test with beta users? How did you measure success?  
+       j. Did anything go wrong?  
+       k. How did you respond?  
+       l. How did you collect users&#39; feedback post release?  
+       m. How did you work with design?  
+       n. How did you validate your hypothesis?  
+       o. Who was responsible for that? You or someone else?  
 4. What is your hobby? How would you make it more efficient?
 5. If an L1 suggests an enhancement to you, what is your next step?
 6. We noticed that (X metric) has dropped X%, what do you do?  
-(Really looking for the interviewee to ask me more details rather than conjure up a solution)
+   (Really looking for the interviewee to ask me more details rather than conjure up a solution)
 7. Walk me through a time when you had to learn an industry on the job, be specific.
 8. You are working with a SME expert and suspect/confirm that that person is being withholding because they fear a process change, how do you respond? If not listed on the resume, I will ask them to walk me through metrics they were responsible for.
-10. Why our company? Why this product?
-11. I will frame up two different enhancements we may be considering and ask the interviewee which of the two they would choose and why.  
-(Again hoping they ask questions for clarity but can independently navigate this enough to prove they did some homework ahead of the interview).
-12. Which physical product did you come across recently that delighted you and why?
-13. Working of internet to your kindergarten student.  
-You will be amazed on many people cannot talk without jargons. IMO, PM should have a skill to simplify any feature or product so that any one understand.
-14. What is your favourite digital and non-digital product and why?
-15. What is more important tech or marketing?
-16. What is the best insight you learned last week?
-17. Estimate my monthly phone bill
-18. What aspect of being a product manager do you find the least interesting?
-19. What parts in your CV can you attribute totally to yourself? Explain.
-20. Can you tell me about a situation where you were thoroughly outsmarted by a person less educated/qualified than you were?
-21. What do you do outside of work?
-22. Did you innovate/execute any idea/feature that had 10+ strangers/new users writing praiseworthy messages to you within 3 days of launch? If no, select any one Product in market, &amp; mention two new features/services that will make it 100X over a period of 6 months.
-23. What would you build in 7 days (Solution &amp; Priority)  
+9. Why our company? Why this product?
+10. I will frame up two different enhancements we may be considering and ask the interviewee which of the two they would choose and why.  
+    (Again hoping they ask questions for clarity but can independently navigate this enough to prove they did some homework ahead of the interview).
+11. Which physical product did you come across recently that delighted you and why?
+12. Working of internet to your kindergarten student.  
+    You will be amazed on many people cannot talk without jargons. IMO, PM should have a skill to simplify any feature or product so that any one understand.
+13. What is your favourite digital and non-digital product and why?
+14. What is more important tech or marketing?
+15. What is the best insight you learned last week?
+16. Estimate my monthly phone bill
+17. What aspect of being a product manager do you find the least interesting?
+18. What parts in your CV can you attribute totally to yourself? Explain.
+19. Can you tell me about a situation where you were thoroughly outsmarted by a person less educated/qualified than you were?
+20. What do you do outside of work?
+21. Did you innovate/execute any idea/feature that had 10+ strangers/new users writing praiseworthy messages to you within 3 days of launch? If no, select any one Product in market, &amp; mention two new features/services that will make it 100X over a period of 6 months.
+22. What would you build in 7 days (Solution &amp; Priority)  
         a. How will you get users (Growth)  
         b. Signals to track &amp; what will you build based on that. IF this Then that (Future thinking)
 
