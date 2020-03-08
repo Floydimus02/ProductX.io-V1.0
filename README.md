@@ -159,6 +159,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 43. [Tableau](https://tabsoft.co/38w7XnV)
 44. [Power BI](https://bit.ly/3cEj0yF)
 45. [Looker](https://bit.ly/3aFcPZr)
+46. [Scrolling Roadmap Template](https://gitlab.com/Floydimus/PM/raw/master/Assets/scrolling-roadmap-template.xlsx)
 
 <a href="#top">⮝ Top</a>
 
