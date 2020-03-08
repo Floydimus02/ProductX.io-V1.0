@@ -63,6 +63,8 @@ I have tried to best of my ability to link content to original soruce and mentio
 
 Please note that this is one of my side projects out of many and I will try my best to keep things updated. However, you can stay assured that I will revert to you and/or update this repo even if things are delayed.
 
+If you like the content and want to follow this repository, drag this button to your bookmarks bar for future reference [![Product Management: Let's build cool stuff](https://img.shields.io/badge/Product%20Management:%20Let's%20build%20cool%20stuff-Black.svg?style=flat)](https://gitlab.com/Floydimus/PM/blob/master/README.md)
+
 Thank you for checking this out and happy learning! :)
 
 <a href="#top">⮝ Top</a>
@@ -309,7 +311,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 # Blogs and Newsletters
 
 1. [[A Junior VC](http://bit.ly/32lXxFT)
-2. Elezea](https://bit.ly/2mfS2Yr)
+2. [Elezea](https://bit.ly/2mfS2Yr)
 3. [Growth Hackers](https://bit.ly/1w9wPae)
 4. [Hackernoon](https://bit.ly/2ndklFe)
 5. [Lewis C. Lin](https://bit.ly/2lTYOCO)
@@ -346,9 +348,9 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 
 # Articles
 
-1. [[A Guide to Assembling a Product Roadmap](https://bit.ly/2TZwlKQ)
+1. [A Guide to Assembling a Product Roadmap](https://bit.ly/2TZwlKQ)
 2. [How to Write a Painless Product Requirements Document](https://bit.ly/2SRzGLl)
-3. How to measure if users love your product using cohorts and revisit rates](https://bit.ly/2SQE2CL)
+3. [How to measure if users love your product using cohorts and revisit rates](https://bit.ly/2SQE2CL)
 4. [How Superhuman Built an Engine to Find Product/Market Fit](https://bit.ly/2QJ5IH4)
 5. [Truecaller’s Growth Machine: Reaching 300M Users](https://bit.ly/2FlPbmU)
 6. [Best product management metrics wrong answers only](https://bit.ly/2uaPH4S)
@@ -539,7 +541,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 2. User stories  
        a. As a \_\_\_\_\_, I want to \_\_\_\_\_, so that I can \_\_\_\_\_.  
        b. Epics are larger story that can be further broken down into multiple smaller user stories.  
-       c. Define pain points in user stories
+       c. Define pain points in user stories  
        d. Write contextual user stories
 3. JIRA/Trello
 4. Agile/SDLC/Kanban/Scrum
