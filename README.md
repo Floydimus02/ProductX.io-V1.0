@@ -160,6 +160,9 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 44. [Power BI](https://bit.ly/3cEj0yF)
 45. [Looker](https://bit.ly/3aFcPZr)
 46. [Scrolling Roadmap Template](https://gitlab.com/Floydimus/PM/raw/master/Assets/scrolling-roadmap-template.xlsx)
+47. [NoCode.Tech](https://bit.ly/2xH3Zw1) and [No Code Founders](https://bit.ly/2Ql5w1j)
+48. [Announcing TensorFlow Quantum: An Open Source Library for Quantum Machine Learning by Google](https://bit.ly/2wYTPqh)
+49. [Scratch - Imagine, Program and Share by MIT.edu](https://bit.ly/39WG9uy)
 
 <a href="#top">⮝ Top</a>
 
@@ -267,6 +270,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 100.	Nudge theory by Cass Sunstein and Richard Thaler
 101.	Games of Strategy by Avinash Dixit and Susan Skeath
 102.	[The Product Handbook (2nd Edition)](https://gitlab.com/Floydimus/PM/raw/master/Assets/the-product-book-2nd-edition.pdf) by [The Product School](https://bit.ly/2v954Ma)
+103.	The CEO Factory: Management Lessons from Hindustan Unilever by Sudhir Sitapati
 
 <a href="#top">⮝ Top</a>
 
@@ -288,7 +292,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 14. [Why design should include everyone](https://bit.ly/2GqiDZF)
 15. [Design presentation from founder of Sakchi at Pune Design Festival](https://bit.ly/38EFZGY)
 16. [How to Build a Product Roadmap by Walmart Senior Product Manager](https://bit.ly/2T7o9pZ)
-17. Product Con [2018](https://bit.ly/2VkqKj1) and [2019](https://bit.ly/2SRz9sw)
+17. Product Con [2018](https://bit.ly/2VkqKj1), [2019](https://bit.ly/2SRz9sw) and [2020](https://bit.ly/38OyxZr)
 18. [Community Building for Product Managers](https://bit.ly/2TKzInt)
 19. [Kevin Hale - Startup Pricing 101](https://bit.ly/2PV0Oah)
 
@@ -306,6 +310,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 8. [Our World in Data](https://bit.ly/38e8pI4)
 9. [Tech in 2020: Standing On The Shoulders Of Giants](https://bit.ly/39otPTb)
 10. [Paytm Saga](https://gitlab.com/Floydimus/PM/raw/master/Assets/paytm-saga.pdf)
+11. [LinkedIn North Star Metric Approach](https://gitlab.com/Floydimus/PM/raw/master/Assets/linkedIn-north-star-metric-approach.pdf)
+12. [Tech in 2020: Standing on the shoulders of giants by Benedict Evans](https://bit.ly/33n1QRV)
 
 <a href="#top">⮝ Top</a>
 
@@ -328,6 +334,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 15. [Breakout Startups](https://bit.ly/38bIG2O)
 16. [SVPG: Silicon Valley Product Group](https://bit.ly/2HNMgVC)
 17. [Silicon Valley Futurist](https://bit.ly/3aBND5Q)
+18. [The Morning Context](https://bit.ly/2QglABu)
+19. [Benedict Evans](https://bit.ly/33mDDLF)
 
 <a href="#top">⮝ Top</a>
 
@@ -387,6 +395,15 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 36. [Product Management Skills Series— Part 1: The underrated skills](https://bit.ly/2TxAXXW)
 37. [IKEA Becomes First Retailer To Let Customers Pay Using Time](https://bit.ly/2xdQN1i)
 38. [Heuristics (hyoo·ri·stuhks) evaluation in UX](https://bit.ly/2wxUCOB)
+39. [What Is Automatic App Creation and How Does It Benefit You?](https://bit.ly/2wctIMh)
+40. [Kubernetes for product managers](https://bit.ly/3d1iM4F)
+41. [In Defense of Eye Candy](https://bit.ly/38Z1Gl3)
+42. [Keeping People Safe and Informed About the Coronavirus by Facebook](https://bit.ly/2UbTKHo)
+43. [Hard Questions: How Is Facebook’s Fact-Checking Program Working?](https://bit.ly/2IM4pDF)
+44. [What we learned onboarding 2 million home and apartment owners on Booking.com](https://bit.ly/3d18xgX)
+45. [Instagram vs. Tik Tok: App Battle](https://bit.ly/2xHn9BY)
+46. [Zuckerberg Explains Why TikTok Has Become Bigger Than Instagram In India](https://bit.ly/3cVfike)
+47. [Just Walk Out by Amazon](https://bit.ly/2IPQbBE)
 
 <a href="#top">⮝ Top</a>
 
@@ -398,6 +415,8 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 4. [Product Design question](https://bit.ly/2viwdM9)
 5. [Some engineering hot takes](https://bit.ly/39jwDRu)
 6. [Some notes of product manager hiring](https://bit.ly/2O0TtoE)
+7. [Contactless delivery by Zomato during CoVID-19 Pandemic](https://bit.ly/2x2gPEx)
+8. [#NoCode on Twitter](https://bit.ly/2xBTKsF)
 
 <a href="#top">⮝ Top</a>
 
@@ -675,11 +694,13 @@ You need to build many things because you do not know what will work. So having 
     1. These are to be prepared for with a framework that shows your priority while using/planning and executing product.
     2. These are also questions to showcase any unique app you have used or some across and a defining feature which makes you a diligent user.
     3. These also showcase your personality to an extent as the interviewer is looking to grill you in case you mention something wrong with an app he/she likes a lot.
+13. [PrepTick](https://bit.ly/3b22o2m)
 
 ## Where to apply
 
 1. [Associate Product Manager (APM) programs](https://bit.ly/30UMtyI)
 2. [Breakout List 2019: Great Companies To Apply To](https://bit.ly/3bkSJEX)
+3. [Most Innovative Companies of 2020 by Fast Company](https://bit.ly/2TTSFp1)
 
 ## How to apply
 
