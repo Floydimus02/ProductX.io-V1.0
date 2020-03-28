@@ -418,6 +418,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 51. [Decoding Bytedance’s strategy to tap India’s music app market](https://bit.ly/3bJ3hNF)
 52. [Why Don’t We Just Ban Targeted Advertising?](https://bit.ly/3alu02l)
 53. [Product Manager expectations by level](https://bit.ly/3bz3tPm)
+54. [Designing AI products](https://bit.ly/2yga56R)
 
 <a href="#top">⮝ Top</a>
 
