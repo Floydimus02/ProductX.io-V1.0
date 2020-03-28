@@ -163,6 +163,11 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 47. [NoCode.Tech](https://bit.ly/2xH3Zw1) and [No Code Founders](https://bit.ly/2Ql5w1j)
 48. [Announcing TensorFlow Quantum: An Open Source Library for Quantum Machine Learning by Google](https://bit.ly/2wYTPqh)
 49. [Scratch - Imagine, Program and Share by MIT.edu](https://bit.ly/39WG9uy)
+50. [Zeit](https://bit.ly/2xvsMmy)
+51. [Sample Specification document](https://bit.ly/39rFdx3)
+52. [5 steps to building our Product Roadmap](https://bit.ly/2QRcs6i)
+53. [Introduction to CIRCLES Method™ Product Design Framework](https://bit.ly/2yiHrlH)
+54. [A list of 100+ PM & Analytics Internships + Search Tips.](https://bit.ly/39qqClw)
 
 <a href="#top">⮝ Top</a>
 
@@ -271,6 +276,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 101.	Games of Strategy by Avinash Dixit and Susan Skeath
 102.	[The Product Handbook (2nd Edition)](https://gitlab.com/Floydimus/PM/raw/master/Assets/the-product-book-2nd-edition.pdf) by [The Product School](https://bit.ly/2v954Ma)
 103.	The CEO Factory: Management Lessons from Hindustan Unilever by Sudhir Sitapati
+104.	[LEVEL-UP WITH THE LATEST PRODUCT MANAGEMENT TACTICS](https://bit.ly/2UqiWeK)
 
 <a href="#top">⮝ Top</a>
 
@@ -295,6 +301,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 17. Product Con [2018](https://bit.ly/2VkqKj1), [2019](https://bit.ly/2SRz9sw) and [2020](https://bit.ly/38OyxZr)
 18. [Community Building for Product Managers](https://bit.ly/2TKzInt)
 19. [Kevin Hale - Startup Pricing 101](https://bit.ly/2PV0Oah)
+20. [Isolated Utopia: Excerpts About the Internet From 'Hypernormalization'](https://bit.ly/2UM54ut)
 
 <a href="#top">⮝ Top</a>
 
@@ -336,6 +343,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 17. [Silicon Valley Futurist](https://bit.ly/3aBND5Q)
 18. [The Morning Context](https://bit.ly/2QglABu)
 19. [Benedict Evans](https://bit.ly/33mDDLF)
+20. [GO PRACTICE: Essays on how data helps building and growing products](https://bit.ly/2UM5otb)
 
 <a href="#top">⮝ Top</a>
 
@@ -404,6 +412,12 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 45. [Instagram vs. Tik Tok: App Battle](https://bit.ly/2xHn9BY)
 46. [Zuckerberg Explains Why TikTok Has Become Bigger Than Instagram In India](https://bit.ly/3cVfike)
 47. [Just Walk Out by Amazon](https://bit.ly/2IPQbBE)
+48. [Lead Your Business Through the Coronavirus Crisis](https://gitlab.com/Floydimus/PM/raw/master/Assets/Lead-Your-Business-Through-the-Coronavirus-Crisis.pdf)
+49. [Browser-2020](https://bit.ly/2QSEAWT)
+50. [Flutter vs Native vs React-Native: Examining performance](https://bit.ly/3dA32G5)
+51. [Decoding Bytedance’s strategy to tap India’s music app market](https://bit.ly/3bJ3hNF)
+52. [Why Don’t We Just Ban Targeted Advertising?](https://bit.ly/3alu02l)
+53. [Product Manager expectations by level](https://bit.ly/3bz3tPm)
 
 <a href="#top">⮝ Top</a>
 
@@ -417,6 +431,7 @@ Product managers should also be using KPIs to plan for growth, perhaps in their 
 6. [Some notes of product manager hiring](https://bit.ly/2O0TtoE)
 7. [Contactless delivery by Zomato during CoVID-19 Pandemic](https://bit.ly/2x2gPEx)
 8. [#NoCode on Twitter](https://bit.ly/2xBTKsF)
+9. [A change in iOS 13 can put an end to Calm’s 1B valuation (and make AppStore better)](https://bit.ly/2UKOvia)
 
 <a href="#top">⮝ Top</a>
 
@@ -695,6 +710,8 @@ You need to build many things because you do not know what will work. So having 
     2. These are also questions to showcase any unique app you have used or some across and a defining feature which makes you a diligent user.
     3. These also showcase your personality to an extent as the interviewer is looking to grill you in case you mention something wrong with an app he/she likes a lot.
 13. [PrepTick](https://bit.ly/3b22o2m)
+14. [Practical Guide for Product Management Interview Prep](https://bit.ly/33Pp4jS)
+15. [How to crack the PM whiteboard interview (from the other side of the whiteboard)](https://bit.ly/3byrJBc)
 
 ## Where to apply
 
