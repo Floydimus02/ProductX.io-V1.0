@@ -1,6 +1,6 @@
 # Attention
 
-This project has been moved to www.prismo.net/now/pm
+This project has been moved to www.pm.prismo.net
 
 This repository will be soon shutdown. So please save the new link for all future references and updates. Thank you!
 
