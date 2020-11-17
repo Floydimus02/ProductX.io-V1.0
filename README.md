@@ -1,8 +1,8 @@
 # Attention
 
-This project has been moved to ProductX.io
+# This project has been moved to [ProductX.io](https://www.productx.io)
 
-This repository will be soon shutdown. So please save the new link for all future references and updates. Thank you!
+# This repository will be shutdown by 31st December 2020. So please save the new link for all future references and updates. Thank you!
 
 
 
@@ -62,7 +62,7 @@ This repository will be soon shutdown. So please save the new link for all futur
 
 This project is an effort to collate and publish all the knowledge, tools and resources which can help you enter and grow in the field of Product Management. Curated and managed by owner of this repository - [![](https://img.shields.io/badge/Floydimus-black.svg?style=flat)](https://www.Floydimus.prismo.net)
 
-I have tried to best of my ability to link content to original soruce and mention credits wherever possible. To err is to human and there can be flaws in this repo too. So do write to me at [![](https://img.shields.io/badge/-hello%40prismo.net-black.svg?style=flat)](mailto:hello@prismo.net?subject=Product%20Management%20Repository) for any of the below incidents:
+I have tried to best of my ability to link content to original soruce and mention credits wherever possible. To err is to human and there can be flaws in this repo too. So do write to me at [![](https://img.shields.io/badge/-hello%40prismo.net-black.svg?style=flat)](mailto:hello@prismo.net?subject=Product%20X) for any of the below incidents:
 
 - Add content (something cool and helpful you came across on internet)
 - Feature yourself (your original content)
@@ -73,7 +73,7 @@ I have tried to best of my ability to link content to original soruce and mentio
 
 Please note that this is one of my side projects out of many and I will try my best to keep things updated. However, you can stay assured that I will revert to you and/or update this repo even if things are delayed.
 
-If you like the content and want to follow this repository, drag this button to your bookmarks bar for future reference [![Product Management: Let's build cool stuff](https://img.shields.io/badge/Product%20Management:%20Let's%20build%20cool%20stuff-black.svg?style=flat)](https://gitlab.com/Floydimus/PM/blob/master/README.md)
+If you like the content and want to follow this repository, drag this button to your bookmarks bar for future reference [![ProductX.io](https://img.shields.io/badge/ProductX.io-black.svg?style=flat)](https://gitlab.com/Floydimus/PM/blob/master/README.md)
 
 Thank you for checking this out and happy learning! :)
 
