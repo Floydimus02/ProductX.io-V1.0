@@ -1,6 +1,6 @@
 # Attention
 
-# This project has been moved to [ProductX.io.prismo.net](https://www.productx.io.prismo.net)
+# This project has been moved to [ProductX.io.prismo.net](https://productx.io.prismo.net)
 
 # This repository will be shutdown by 31st December 2020. So please save the new link for all future references and updates. Thank you!
 
